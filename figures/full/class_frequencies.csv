@@ -1,0 +1,44 @@
+class_id,class_name,train,val,test
+0,apple black rot,43,8,12
+1,apple mosaic virus,52,8,13
+2,apple rust,62,12,22
+3,apple scab,113,18,35
+4,banana anthracnose,35,6,9
+5,banana black leaf streak,78,9,25
+6,banana bunchy top,54,9,13
+7,banana cigar end rot,21,2,9
+8,banana cordana leaf spot,19,2,8
+9,banana panama disease,33,6,10
+10,citrus canker,224,33,65
+11,citrus greening disease,66,9,18
+12,corn gray leaf spot,49,10,17
+13,corn northern leaf blight,65,9,18
+14,corn rust,84,13,23
+15,corn smut,91,14,26
+16,potato early blight,44,7,9
+17,potato late blight,51,7,18
+18,soybean bacterial blight,39,5,13
+19,soybean brown spot,36,2,10
+20,soybean downy mildew,53,6,14
+21,soybean frog eye leaf spot,108,13,28
+22,soybean mosaic,60,11,17
+23,soybean rust,45,7,14
+24,tomato bacterial leaf spot,62,8,16
+25,tomato early blight,97,16,32
+26,tomato late blight,84,14,19
+27,tomato leaf mold,71,13,18
+28,tomato mosaic virus,27,4,8
+29,tomato septoria leaf spot,62,13,18
+30,tomato yellow leaf curl virus,41,4,14
+31,wheat bacterial leaf streak (black chaff),51,10,18
+32,wheat head scab,147,23,44
+33,wheat leaf rust,49,7,14
+34,wheat loose smut,97,15,25
+35,wheat powdery mildew,118,24,35
+36,wheat septoria blotch,85,17,26
+37,wheat stem rust,52,11,22
+38,wheat stripe rust,150,24,43
+39,zucchini bacterial wilt,37,7,12
+40,zucchini downy mildew,25,3,5
+41,zucchini powdery mildew,87,15,27
+42,zucchini yellow mosaic virus,39,6,11

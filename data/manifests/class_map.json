@@ -1,0 +1,303 @@
+[
+  {
+    "class_id": 0,
+    "class_name": "apple black rot",
+    "disease": "black rot",
+    "host": "apple",
+    "source_class_id": 0
+  },
+  {
+    "class_id": 1,
+    "class_name": "apple mosaic virus",
+    "disease": "mosaic virus",
+    "host": "apple",
+    "source_class_id": 1
+  },
+  {
+    "class_id": 2,
+    "class_name": "apple rust",
+    "disease": "rust",
+    "host": "apple",
+    "source_class_id": 2
+  },
+  {
+    "class_id": 3,
+    "class_name": "apple scab",
+    "disease": "scab",
+    "host": "apple",
+    "source_class_id": 3
+  },
+  {
+    "class_id": 4,
+    "class_name": "banana anthracnose",
+    "disease": "anthracnose",
+    "host": "banana",
+    "source_class_id": 4
+  },
+  {
+    "class_id": 5,
+    "class_name": "banana black leaf streak",
+    "disease": "black leaf streak",
+    "host": "banana",
+    "source_class_id": 5
+  },
+  {
+    "class_id": 6,
+    "class_name": "banana bunchy top",
+    "disease": "bunchy top",
+    "host": "banana",
+    "source_class_id": 6
+  },
+  {
+    "class_id": 7,
+    "class_name": "banana cigar end rot",
+    "disease": "cigar end rot",
+    "host": "banana",
+    "source_class_id": 7
+  },
+  {
+    "class_id": 8,
+    "class_name": "banana cordana leaf spot",
+    "disease": "cordana leaf spot",
+    "host": "banana",
+    "source_class_id": 8
+  },
+  {
+    "class_id": 9,
+    "class_name": "banana panama disease",
+    "disease": "panama disease",
+    "host": "banana",
+    "source_class_id": 9
+  },
+  {
+    "class_id": 10,
+    "class_name": "citrus canker",
+    "disease": "canker",
+    "host": "citrus",
+    "source_class_id": 38
+  },
+  {
+    "class_id": 11,
+    "class_name": "citrus greening disease",
+    "disease": "greening disease",
+    "host": "citrus",
+    "source_class_id": 39
+  },
+  {
+    "class_id": 12,
+    "class_name": "corn gray leaf spot",
+    "disease": "gray leaf spot",
+    "host": "corn",
+    "source_class_id": 44
+  },
+  {
+    "class_id": 13,
+    "class_name": "corn northern leaf blight",
+    "disease": "northern leaf blight",
+    "host": "corn",
+    "source_class_id": 45
+  },
+  {
+    "class_id": 14,
+    "class_name": "corn rust",
+    "disease": "rust",
+    "host": "corn",
+    "source_class_id": 46
+  },
+  {
+    "class_id": 15,
+    "class_name": "corn smut",
+    "disease": "smut",
+    "host": "corn",
+    "source_class_id": 47
+  },
+  {
+    "class_id": 16,
+    "class_name": "potato early blight",
+    "disease": "early blight",
+    "host": "potato",
+    "source_class_id": 75
+  },
+  {
+    "class_id": 17,
+    "class_name": "potato late blight",
+    "disease": "late blight",
+    "host": "potato",
+    "source_class_id": 76
+  },
+  {
+    "class_id": 18,
+    "class_name": "soybean bacterial blight",
+    "disease": "bacterial blight",
+    "host": "soybean",
+    "source_class_id": 83
+  },
+  {
+    "class_id": 19,
+    "class_name": "soybean brown spot",
+    "disease": "brown spot",
+    "host": "soybean",
+    "source_class_id": 84
+  },
+  {
+    "class_id": 20,
+    "class_name": "soybean downy mildew",
+    "disease": "downy mildew",
+    "host": "soybean",
+    "source_class_id": 85
+  },
+  {
+    "class_id": 21,
+    "class_name": "soybean frog eye leaf spot",
+    "disease": "frog eye leaf spot",
+    "host": "soybean",
+    "source_class_id": 86
+  },
+  {
+    "class_id": 22,
+    "class_name": "soybean mosaic",
+    "disease": "mosaic",
+    "host": "soybean",
+    "source_class_id": 87
+  },
+  {
+    "class_id": 23,
+    "class_name": "soybean rust",
+    "disease": "rust",
+    "host": "soybean",
+    "source_class_id": 88
+  },
+  {
+    "class_id": 24,
+    "class_name": "tomato bacterial leaf spot",
+    "disease": "bacterial leaf spot",
+    "host": "tomato",
+    "source_class_id": 96
+  },
+  {
+    "class_id": 25,
+    "class_name": "tomato early blight",
+    "disease": "early blight",
+    "host": "tomato",
+    "source_class_id": 97
+  },
+  {
+    "class_id": 26,
+    "class_name": "tomato late blight",
+    "disease": "late blight",
+    "host": "tomato",
+    "source_class_id": 98
+  },
+  {
+    "class_id": 27,
+    "class_name": "tomato leaf mold",
+    "disease": "leaf mold",
+    "host": "tomato",
+    "source_class_id": 99
+  },
+  {
+    "class_id": 28,
+    "class_name": "tomato mosaic virus",
+    "disease": "mosaic virus",
+    "host": "tomato",
+    "source_class_id": 100
+  },
+  {
+    "class_id": 29,
+    "class_name": "tomato septoria leaf spot",
+    "disease": "septoria leaf spot",
+    "host": "tomato",
+    "source_class_id": 101
+  },
+  {
+    "class_id": 30,
+    "class_name": "tomato yellow leaf curl virus",
+    "disease": "yellow leaf curl virus",
+    "host": "tomato",
+    "source_class_id": 102
+  },
+  {
+    "class_id": 31,
+    "class_name": "wheat bacterial leaf streak (black chaff)",
+    "disease": "bacterial leaf streak (black chaff)",
+    "host": "wheat",
+    "source_class_id": 103
+  },
+  {
+    "class_id": 32,
+    "class_name": "wheat head scab",
+    "disease": "head scab",
+    "host": "wheat",
+    "source_class_id": 104
+  },
+  {
+    "class_id": 33,
+    "class_name": "wheat leaf rust",
+    "disease": "leaf rust",
+    "host": "wheat",
+    "source_class_id": 105
+  },
+  {
+    "class_id": 34,
+    "class_name": "wheat loose smut",
+    "disease": "loose smut",
+    "host": "wheat",
+    "source_class_id": 106
+  },
+  {
+    "class_id": 35,
+    "class_name": "wheat powdery mildew",
+    "disease": "powdery mildew",
+    "host": "wheat",
+    "source_class_id": 107
+  },
+  {
+    "class_id": 36,
+    "class_name": "wheat septoria blotch",
+    "disease": "septoria blotch",
+    "host": "wheat",
+    "source_class_id": 108
+  },
+  {
+    "class_id": 37,
+    "class_name": "wheat stem rust",
+    "disease": "stem rust",
+    "host": "wheat",
+    "source_class_id": 109
+  },
+  {
+    "class_id": 38,
+    "class_name": "wheat stripe rust",
+    "disease": "stripe rust",
+    "host": "wheat",
+    "source_class_id": 110
+  },
+  {
+    "class_id": 39,
+    "class_name": "zucchini bacterial wilt",
+    "disease": "bacterial wilt",
+    "host": "zucchini",
+    "source_class_id": 111
+  },
+  {
+    "class_id": 40,
+    "class_name": "zucchini downy mildew",
+    "disease": "downy mildew",
+    "host": "zucchini",
+    "source_class_id": 112
+  },
+  {
+    "class_id": 41,
+    "class_name": "zucchini powdery mildew",
+    "disease": "powdery mildew",
+    "host": "zucchini",
+    "source_class_id": 113
+  },
+  {
+    "class_id": 42,
+    "class_name": "zucchini yellow mosaic virus",
+    "disease": "yellow mosaic virus",
+    "host": "zucchini",
+    "source_class_id": 114
+  }
+]

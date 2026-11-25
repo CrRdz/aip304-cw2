@@ -1,0 +1,854 @@
+image_id,path,true_class_id,true_class_name,predicted_class_id,predicted_class_name,confidence,correct
+apple_black_rot_143.jpg,plantseg/images/test/apple_black_rot_143.jpg,0,apple black rot,26,tomato late blight,0.703933596611023,0
+apple_black_rot_144.jpg,plantseg/images/test/apple_black_rot_144.jpg,0,apple black rot,0,apple black rot,0.814772367477417,1
+apple_black_rot_149.jpg,plantseg/images/test/apple_black_rot_149.jpg,0,apple black rot,0,apple black rot,0.8694827556610107,1
+apple_black_rot_167.jpg,plantseg/images/test/apple_black_rot_167.jpg,0,apple black rot,3,apple scab,0.31778770685195923,0
+apple_black_rot_175.jpg,plantseg/images/test/apple_black_rot_175.jpg,0,apple black rot,26,tomato late blight,0.8247026205062866,0
+apple_black_rot_18.jpg,plantseg/images/test/apple_black_rot_18.jpg,0,apple black rot,0,apple black rot,0.5022807121276855,1
+apple_black_rot_7.jpg,plantseg/images/test/apple_black_rot_7.jpg,0,apple black rot,26,tomato late blight,0.2923685312271118,0
+apple_black_rot_google_0001.jpg,plantseg/images/test/apple_black_rot_google_0001.jpg,0,apple black rot,3,apple scab,0.3473929762840271,0
+apple_black_rot_google_0008.jpg,plantseg/images/test/apple_black_rot_google_0008.jpg,0,apple black rot,3,apple scab,0.5221083164215088,0
+apple_black_rot_google_0037.jpg,plantseg/images/test/apple_black_rot_google_0037.jpg,0,apple black rot,0,apple black rot,0.631001353263855,1
+apple_black_rot_google_0077.jpg,plantseg/images/test/apple_black_rot_google_0077.jpg,0,apple black rot,25,tomato early blight,0.39376458525657654,0
+apple_black_rot_google_0097.jpg,plantseg/images/test/apple_black_rot_google_0097.jpg,0,apple black rot,0,apple black rot,0.3812115788459778,1
+apple_mosaic_virus_100.jpg,plantseg/images/test/apple_mosaic_virus_100.jpg,1,apple mosaic virus,22,soybean mosaic,0.7435560822486877,0
+apple_mosaic_virus_16.jpg,plantseg/images/test/apple_mosaic_virus_16.jpg,1,apple mosaic virus,22,soybean mosaic,0.9394818544387817,0
+apple_mosaic_virus_18.jpg,plantseg/images/test/apple_mosaic_virus_18.jpg,1,apple mosaic virus,22,soybean mosaic,0.4160529673099518,0
+apple_mosaic_virus_31.jpg,plantseg/images/test/apple_mosaic_virus_31.jpg,1,apple mosaic virus,22,soybean mosaic,0.39185553789138794,0
+apple_mosaic_virus_34.jpg,plantseg/images/test/apple_mosaic_virus_34.jpg,1,apple mosaic virus,1,apple mosaic virus,0.22909386456012726,1
+apple_mosaic_virus_41.jpg,plantseg/images/test/apple_mosaic_virus_41.jpg,1,apple mosaic virus,10,citrus canker,0.4031446576118469,0
+apple_mosaic_virus_43.jpg,plantseg/images/test/apple_mosaic_virus_43.jpg,1,apple mosaic virus,22,soybean mosaic,0.4974023401737213,0
+apple_mosaic_virus_5.jpg,plantseg/images/test/apple_mosaic_virus_5.jpg,1,apple mosaic virus,26,tomato late blight,0.15337812900543213,0
+apple_mosaic_virus_51.jpg,plantseg/images/test/apple_mosaic_virus_51.jpg,1,apple mosaic virus,1,apple mosaic virus,0.46468818187713623,1
+apple_mosaic_virus_57.jpg,plantseg/images/test/apple_mosaic_virus_57.jpg,1,apple mosaic virus,39,zucchini bacterial wilt,0.38763517141342163,0
+apple_mosaic_virus_google_0029.jpg,plantseg/images/test/apple_mosaic_virus_google_0029.jpg,1,apple mosaic virus,42,zucchini yellow mosaic virus,0.28948739171028137,0
+apple_mosaic_virus_google_0074.jpg,plantseg/images/test/apple_mosaic_virus_google_0074.jpg,1,apple mosaic virus,11,citrus greening disease,0.31836459040641785,0
+apple_mosaic_virus_google_0084.jpg,plantseg/images/test/apple_mosaic_virus_google_0084.jpg,1,apple mosaic virus,11,citrus greening disease,0.2272031158208847,0
+apple_rust_147.jpg,plantseg/images/test/apple_rust_147.jpg,2,apple rust,2,apple rust,0.3454318940639496,1
+apple_rust_152.jpg,plantseg/images/test/apple_rust_152.jpg,2,apple rust,3,apple scab,0.7870072722434998,0
+apple_rust_177.jpg,plantseg/images/test/apple_rust_177.jpg,2,apple rust,2,apple rust,0.571819007396698,1
+apple_rust_2.jpg,plantseg/images/test/apple_rust_2.jpg,2,apple rust,3,apple scab,0.11662867665290833,0
+apple_rust_33.jpg,plantseg/images/test/apple_rust_33.jpg,2,apple rust,26,tomato late blight,0.23990093171596527,0
+apple_rust_4.jpg,plantseg/images/test/apple_rust_4.jpg,2,apple rust,22,soybean mosaic,0.2032492458820343,0
+apple_rust_49.jpg,plantseg/images/test/apple_rust_49.jpg,2,apple rust,2,apple rust,0.17518825829029083,1
+apple_rust_6.jpg,plantseg/images/test/apple_rust_6.jpg,2,apple rust,22,soybean mosaic,0.2898153066635132,0
+apple_rust_71.jpg,plantseg/images/test/apple_rust_71.jpg,2,apple rust,16,potato early blight,0.2490318864583969,0
+apple_rust_74.jpg,plantseg/images/test/apple_rust_74.jpg,2,apple rust,20,soybean downy mildew,0.23654450476169586,0
+apple_rust_95.jpg,plantseg/images/test/apple_rust_95.jpg,2,apple rust,3,apple scab,0.8329397439956665,0
+apple_rust_96.jpg,plantseg/images/test/apple_rust_96.jpg,2,apple rust,0,apple black rot,0.5781906843185425,0
+apple_rust_google_0007.jpg,plantseg/images/test/apple_rust_google_0007.jpg,2,apple rust,3,apple scab,0.36157700419425964,0
+apple_rust_google_0011.jpg,plantseg/images/test/apple_rust_google_0011.jpg,2,apple rust,10,citrus canker,0.19060300290584564,0
+apple_rust_google_0019.jpg,plantseg/images/test/apple_rust_google_0019.jpg,2,apple rust,2,apple rust,0.26266613602638245,1
+apple_rust_google_0035.jpg,plantseg/images/test/apple_rust_google_0035.jpg,2,apple rust,3,apple scab,0.5268685221672058,0
+apple_rust_google_0037.jpg,plantseg/images/test/apple_rust_google_0037.jpg,2,apple rust,10,citrus canker,0.38694825768470764,0
+apple_rust_google_0049.jpg,plantseg/images/test/apple_rust_google_0049.jpg,2,apple rust,21,soybean frog eye leaf spot,0.39428025484085083,0
+apple_rust_google_0058.jpg,plantseg/images/test/apple_rust_google_0058.jpg,2,apple rust,2,apple rust,0.6665876507759094,1
+apple_rust_google_0147.jpg,plantseg/images/test/apple_rust_google_0147.jpg,2,apple rust,2,apple rust,0.761958122253418,1
+apple_rust_google_0201.jpg,plantseg/images/test/apple_rust_google_0201.jpg,2,apple rust,2,apple rust,0.6810784339904785,1
+apple_rust_google_0215.jpg,plantseg/images/test/apple_rust_google_0215.jpg,2,apple rust,10,citrus canker,0.21307280659675598,0
+apple_scab_18.jpg,plantseg/images/test/apple_scab_18.jpg,3,apple scab,3,apple scab,0.6479107737541199,1
+apple_scab_23.jpg,plantseg/images/test/apple_scab_23.jpg,3,apple scab,3,apple scab,0.5170109272003174,1
+apple_scab_32.jpg,plantseg/images/test/apple_scab_32.jpg,3,apple scab,1,apple mosaic virus,0.25839993357658386,0
+apple_scab_50.jpg,plantseg/images/test/apple_scab_50.jpg,3,apple scab,3,apple scab,0.5694068074226379,1
+apple_scab_51.jpg,plantseg/images/test/apple_scab_51.jpg,3,apple scab,3,apple scab,0.3594435751438141,1
+apple_scab_66.jpg,plantseg/images/test/apple_scab_66.jpg,3,apple scab,3,apple scab,0.8665124177932739,1
+apple_scab_77.jpg,plantseg/images/test/apple_scab_77.jpg,3,apple scab,21,soybean frog eye leaf spot,0.2656409740447998,0
+apple_scab_8.jpg,plantseg/images/test/apple_scab_8.jpg,3,apple scab,18,soybean bacterial blight,0.12704089283943176,0
+apple_scab_85.jpg,plantseg/images/test/apple_scab_85.jpg,3,apple scab,3,apple scab,0.11836209893226624,1
+apple_scab_google_0000.jpg,plantseg/images/test/apple_scab_google_0000.jpg,3,apple scab,3,apple scab,0.5000965595245361,1
+apple_scab_google_0018.jpg,plantseg/images/test/apple_scab_google_0018.jpg,3,apple scab,26,tomato late blight,0.3703705966472626,0
+apple_scab_google_0020.jpg,plantseg/images/test/apple_scab_google_0020.jpg,3,apple scab,3,apple scab,0.9662722945213318,1
+apple_scab_google_0023.jpg,plantseg/images/test/apple_scab_google_0023.jpg,3,apple scab,2,apple rust,0.325850248336792,0
+apple_scab_google_0031.jpg,plantseg/images/test/apple_scab_google_0031.jpg,3,apple scab,3,apple scab,0.7065181732177734,1
+apple_scab_google_0037.jpg,plantseg/images/test/apple_scab_google_0037.jpg,3,apple scab,10,citrus canker,0.3190198242664337,0
+apple_scab_google_0045.jpg,plantseg/images/test/apple_scab_google_0045.jpg,3,apple scab,3,apple scab,0.6834299564361572,1
+apple_scab_google_0065.jpg,plantseg/images/test/apple_scab_google_0065.jpg,3,apple scab,3,apple scab,0.43716058135032654,1
+apple_scab_google_0106.jpg,plantseg/images/test/apple_scab_google_0106.jpg,3,apple scab,3,apple scab,0.9299908876419067,1
+apple_scab_google_0107.jpg,plantseg/images/test/apple_scab_google_0107.jpg,3,apple scab,3,apple scab,0.5616247653961182,1
+apple_scab_google_0119.jpg,plantseg/images/test/apple_scab_google_0119.jpg,3,apple scab,3,apple scab,0.6982198357582092,1
+apple_scab_google_0124.jpg,plantseg/images/test/apple_scab_google_0124.jpg,3,apple scab,3,apple scab,0.49577146768569946,1
+apple_scab_google_0130.jpg,plantseg/images/test/apple_scab_google_0130.jpg,3,apple scab,25,tomato early blight,0.22224847972393036,0
+apple_scab_google_0132.jpg,plantseg/images/test/apple_scab_google_0132.jpg,3,apple scab,3,apple scab,0.8633970618247986,1
+apple_scab_google_0153.jpg,plantseg/images/test/apple_scab_google_0153.jpg,3,apple scab,3,apple scab,0.48086461424827576,1
+apple_scab_google_0203.jpg,plantseg/images/test/apple_scab_google_0203.jpg,3,apple scab,10,citrus canker,0.5517516732215881,0
+apple_scab_google_0230.jpg,plantseg/images/test/apple_scab_google_0230.jpg,3,apple scab,26,tomato late blight,0.299194872379303,0
+apple_scab_google_0244.jpg,plantseg/images/test/apple_scab_google_0244.jpg,3,apple scab,16,potato early blight,0.3561505079269409,0
+apple_scab_google_0245.jpg,plantseg/images/test/apple_scab_google_0245.jpg,3,apple scab,3,apple scab,0.5257582068443298,1
+apple_scab_google_0247.jpg,plantseg/images/test/apple_scab_google_0247.jpg,3,apple scab,29,tomato septoria leaf spot,0.23416991531848907,0
+apple_scab_google_0270.jpg,plantseg/images/test/apple_scab_google_0270.jpg,3,apple scab,3,apple scab,0.27062827348709106,1
+apple_scab_google_0283.jpg,plantseg/images/test/apple_scab_google_0283.jpg,3,apple scab,3,apple scab,0.26122599840164185,1
+apple_scab_google_0284.jpg,plantseg/images/test/apple_scab_google_0284.jpg,3,apple scab,0,apple black rot,0.3474808931350708,0
+apple_scab_google_0297.jpg,plantseg/images/test/apple_scab_google_0297.jpg,3,apple scab,10,citrus canker,0.3743688464164734,0
+apple_scab_google_0305.jpg,plantseg/images/test/apple_scab_google_0305.jpg,3,apple scab,3,apple scab,0.3727376461029053,1
+apple_scab_google_0320.jpg,plantseg/images/test/apple_scab_google_0320.jpg,3,apple scab,0,apple black rot,0.13988494873046875,0
+banana_anthracnose_Baidu_0008.jpg,plantseg/images/test/banana_anthracnose_Baidu_0008.jpg,4,banana anthracnose,4,banana anthracnose,0.9943104982376099,1
+banana_anthracnose_Baidu_0059.jpg,plantseg/images/test/banana_anthracnose_Baidu_0059.jpg,4,banana anthracnose,4,banana anthracnose,0.7423314452171326,1
+banana_anthracnose_Bing_0005.jpg,plantseg/images/test/banana_anthracnose_Bing_0005.jpg,4,banana anthracnose,4,banana anthracnose,0.9219076037406921,1
+banana_anthracnose_Bing_0006.jpg,plantseg/images/test/banana_anthracnose_Bing_0006.jpg,4,banana anthracnose,4,banana anthracnose,0.9574127197265625,1
+banana_anthracnose_Bing_0007.jpg,plantseg/images/test/banana_anthracnose_Bing_0007.jpg,4,banana anthracnose,4,banana anthracnose,0.8869062662124634,1
+banana_anthracnose_Bing_0022.jpg,plantseg/images/test/banana_anthracnose_Bing_0022.jpg,4,banana anthracnose,4,banana anthracnose,0.6349279880523682,1
+banana_anthracnose_Bing_0025.jpg,plantseg/images/test/banana_anthracnose_Bing_0025.jpg,4,banana anthracnose,4,banana anthracnose,0.999125063419342,1
+banana_anthracnose_Bing_0032.jpg,plantseg/images/test/banana_anthracnose_Bing_0032.jpg,4,banana anthracnose,3,apple scab,0.5313516855239868,0
+banana_anthracnose_Google_0227.jpg,plantseg/images/test/banana_anthracnose_Google_0227.jpg,4,banana anthracnose,4,banana anthracnose,0.9932802319526672,1
+banana_black_leaf_streak_Baidu_0006.jpg,plantseg/images/test/banana_black_leaf_streak_Baidu_0006.jpg,5,banana black leaf streak,5,banana black leaf streak,0.9928528666496277,1
+banana_black_leaf_streak_Baidu_0026.jpg,plantseg/images/test/banana_black_leaf_streak_Baidu_0026.jpg,5,banana black leaf streak,5,banana black leaf streak,0.46579477190971375,1
+banana_black_leaf_streak_Baidu_0038.jpg,plantseg/images/test/banana_black_leaf_streak_Baidu_0038.jpg,5,banana black leaf streak,5,banana black leaf streak,0.9553422331809998,1
+banana_black_leaf_streak_Baidu_0056.jpg,plantseg/images/test/banana_black_leaf_streak_Baidu_0056.jpg,5,banana black leaf streak,5,banana black leaf streak,0.9652278423309326,1
+banana_black_leaf_streak_Baidu_0075.jpg,plantseg/images/test/banana_black_leaf_streak_Baidu_0075.jpg,5,banana black leaf streak,5,banana black leaf streak,0.7705186605453491,1
+banana_black_leaf_streak_Bing_0010.jpg,plantseg/images/test/banana_black_leaf_streak_Bing_0010.jpg,5,banana black leaf streak,5,banana black leaf streak,0.7295964956283569,1
+banana_black_leaf_streak_Bing_0015.jpg,plantseg/images/test/banana_black_leaf_streak_Bing_0015.jpg,5,banana black leaf streak,5,banana black leaf streak,0.8903709650039673,1
+banana_black_leaf_streak_Bing_0094.jpg,plantseg/images/test/banana_black_leaf_streak_Bing_0094.jpg,5,banana black leaf streak,5,banana black leaf streak,0.9114243984222412,1
+banana_black_leaf_streak_Bing_0124.jpg,plantseg/images/test/banana_black_leaf_streak_Bing_0124.jpg,5,banana black leaf streak,5,banana black leaf streak,0.7538039684295654,1
+banana_black_leaf_streak_Bing_0251.jpg,plantseg/images/test/banana_black_leaf_streak_Bing_0251.jpg,5,banana black leaf streak,5,banana black leaf streak,0.9197071194648743,1
+banana_black_leaf_streak_Bing_0358.jpg,plantseg/images/test/banana_black_leaf_streak_Bing_0358.jpg,5,banana black leaf streak,5,banana black leaf streak,0.8316165208816528,1
+banana_black_leaf_streak_banana black sigatoka (100).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (100).jpg,5,banana black leaf streak,5,banana black leaf streak,0.4774089455604553,1
+banana_black_leaf_streak_banana black sigatoka (103).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (103).jpg,5,banana black leaf streak,5,banana black leaf streak,0.9614681601524353,1
+banana_black_leaf_streak_banana black sigatoka (12).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (12).jpg,5,banana black leaf streak,5,banana black leaf streak,0.991510272026062,1
+banana_black_leaf_streak_banana black sigatoka (2).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (2).jpg,5,banana black leaf streak,5,banana black leaf streak,0.805247962474823,1
+banana_black_leaf_streak_banana black sigatoka (22).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (22).jpg,5,banana black leaf streak,5,banana black leaf streak,0.8693007826805115,1
+banana_black_leaf_streak_banana black sigatoka (26).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (26).jpg,5,banana black leaf streak,5,banana black leaf streak,0.42027199268341064,1
+banana_black_leaf_streak_banana black sigatoka (28).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (28).jpg,5,banana black leaf streak,5,banana black leaf streak,0.8903709650039673,1
+banana_black_leaf_streak_banana black sigatoka (42).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (42).jpg,5,banana black leaf streak,5,banana black leaf streak,0.9191879034042358,1
+banana_black_leaf_streak_banana black sigatoka (48).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (48).jpg,5,banana black leaf streak,5,banana black leaf streak,0.9787599444389343,1
+banana_black_leaf_streak_banana black sigatoka (5).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (5).jpg,5,banana black leaf streak,5,banana black leaf streak,0.9799478054046631,1
+banana_black_leaf_streak_banana black sigatoka (58).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (58).jpg,5,banana black leaf streak,6,banana bunchy top,0.3231142461299896,0
+banana_black_leaf_streak_banana black sigatoka (77).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (77).jpg,5,banana black leaf streak,5,banana black leaf streak,0.823255181312561,1
+banana_black_leaf_streak_banana black sigatoka (82).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (82).jpg,5,banana black leaf streak,5,banana black leaf streak,0.8002480268478394,1
+banana_black_leaf_streak_banana black sigatoka (91).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (91).jpg,5,banana black leaf streak,5,banana black leaf streak,0.990365743637085,1
+banana_bunchy_top_Baidu_0000.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0000.jpg,6,banana bunchy top,6,banana bunchy top,0.5082129240036011,1
+banana_bunchy_top_Baidu_0017.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0017.jpg,6,banana bunchy top,5,banana black leaf streak,0.8391706943511963,0
+banana_bunchy_top_Baidu_0019.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0019.jpg,6,banana bunchy top,6,banana bunchy top,0.8857654333114624,1
+banana_bunchy_top_Baidu_0034.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0034.jpg,6,banana bunchy top,39,zucchini bacterial wilt,0.3458361029624939,0
+banana_bunchy_top_Baidu_0047.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0047.jpg,6,banana bunchy top,6,banana bunchy top,0.1862066388130188,1
+banana_bunchy_top_Baidu_0056.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0056.jpg,6,banana bunchy top,19,soybean brown spot,0.1349741369485855,0
+banana_bunchy_top_Baidu_0084.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0084.jpg,6,banana bunchy top,5,banana black leaf streak,0.320735365152359,0
+banana_bunchy_top_Baidu_0140.jpg,plantseg/images/test/banana_bunchy_top_Baidu_0140.jpg,6,banana bunchy top,6,banana bunchy top,0.34705257415771484,1
+banana_bunchy_top_Bing_0105.jpg,plantseg/images/test/banana_bunchy_top_Bing_0105.jpg,6,banana bunchy top,6,banana bunchy top,0.3441509008407593,1
+banana_bunchy_top_Bing_0152.jpg,plantseg/images/test/banana_bunchy_top_Bing_0152.jpg,6,banana bunchy top,6,banana bunchy top,0.2714214026927948,1
+banana_bunchy_top_Bing_0291.jpg,plantseg/images/test/banana_bunchy_top_Bing_0291.jpg,6,banana bunchy top,6,banana bunchy top,0.7411795854568481,1
+banana_bunchy_top_Google_0037.jpg,plantseg/images/test/banana_bunchy_top_Google_0037.jpg,6,banana bunchy top,6,banana bunchy top,0.417265385389328,1
+banana_bunchy_top_Google_0096.jpg,plantseg/images/test/banana_bunchy_top_Google_0096.jpg,6,banana bunchy top,6,banana bunchy top,0.48975393176078796,1
+banana_cigar_end_rot_Bing_0002.jpg,plantseg/images/test/banana_cigar_end_rot_Bing_0002.jpg,7,banana cigar end rot,4,banana anthracnose,0.9972438812255859,0
+banana_cigar_end_rot_Bing_0007.jpg,plantseg/images/test/banana_cigar_end_rot_Bing_0007.jpg,7,banana cigar end rot,36,wheat septoria blotch,0.14923876523971558,0
+banana_cigar_end_rot_Bing_0014.jpg,plantseg/images/test/banana_cigar_end_rot_Bing_0014.jpg,7,banana cigar end rot,7,banana cigar end rot,0.9120352864265442,1
+banana_cigar_end_rot_Bing_0024.jpg,plantseg/images/test/banana_cigar_end_rot_Bing_0024.jpg,7,banana cigar end rot,4,banana anthracnose,0.2916048467159271,0
+banana_cigar_end_rot_Bing_0025.jpg,plantseg/images/test/banana_cigar_end_rot_Bing_0025.jpg,7,banana cigar end rot,10,citrus canker,0.29709795117378235,0
+banana_cigar_end_rot_Bing_0072.jpg,plantseg/images/test/banana_cigar_end_rot_Bing_0072.jpg,7,banana cigar end rot,7,banana cigar end rot,0.13804787397384644,1
+banana_cigar_end_rot_Bing_0260.jpg,plantseg/images/test/banana_cigar_end_rot_Bing_0260.jpg,7,banana cigar end rot,15,corn smut,0.2934865653514862,0
+banana_cigar_end_rot_Google_0101.jpg,plantseg/images/test/banana_cigar_end_rot_Google_0101.jpg,7,banana cigar end rot,7,banana cigar end rot,0.18317924439907074,1
+banana_cigar_end_rot_Google_0306.jpg,plantseg/images/test/banana_cigar_end_rot_Google_0306.jpg,7,banana cigar end rot,4,banana anthracnose,0.956915020942688,0
+banana_cordana_leaf_spot_Baidu_0114.jpg,plantseg/images/test/banana_cordana_leaf_spot_Baidu_0114.jpg,8,banana cordana leaf spot,8,banana cordana leaf spot,0.365095317363739,1
+banana_cordana_leaf_spot_Bing_0007.jpg,plantseg/images/test/banana_cordana_leaf_spot_Bing_0007.jpg,8,banana cordana leaf spot,8,banana cordana leaf spot,0.22657990455627441,1
+banana_cordana_leaf_spot_Bing_0021.jpg,plantseg/images/test/banana_cordana_leaf_spot_Bing_0021.jpg,8,banana cordana leaf spot,5,banana black leaf streak,0.7081002593040466,0
+banana_cordana_leaf_spot_Bing_0024.jpg,plantseg/images/test/banana_cordana_leaf_spot_Bing_0024.jpg,8,banana cordana leaf spot,8,banana cordana leaf spot,0.47969698905944824,1
+banana_cordana_leaf_spot_Bing_0026.jpg,plantseg/images/test/banana_cordana_leaf_spot_Bing_0026.jpg,8,banana cordana leaf spot,8,banana cordana leaf spot,0.3418732285499573,1
+banana_cordana_leaf_spot_Bing_0037.jpg,plantseg/images/test/banana_cordana_leaf_spot_Bing_0037.jpg,8,banana cordana leaf spot,5,banana black leaf streak,0.5484699606895447,0
+banana_cordana_leaf_spot_Bing_0093.jpg,plantseg/images/test/banana_cordana_leaf_spot_Bing_0093.jpg,8,banana cordana leaf spot,8,banana cordana leaf spot,0.4022012948989868,1
+banana_cordana_leaf_spot_Bing_0147.jpg,plantseg/images/test/banana_cordana_leaf_spot_Bing_0147.jpg,8,banana cordana leaf spot,13,corn northern leaf blight,0.26536300778388977,0
+banana_panama_disease_121.jpg,plantseg/images/test/banana_panama_disease_121.jpg,9,banana panama disease,9,banana panama disease,0.3402169346809387,1
+banana_panama_disease_126.jpg,plantseg/images/test/banana_panama_disease_126.jpg,9,banana panama disease,9,banana panama disease,0.6493067145347595,1
+banana_panama_disease_14.jpg,plantseg/images/test/banana_panama_disease_14.jpg,9,banana panama disease,9,banana panama disease,0.7994909286499023,1
+banana_panama_disease_15.jpg,plantseg/images/test/banana_panama_disease_15.jpg,9,banana panama disease,9,banana panama disease,0.8847068548202515,1
+banana_panama_disease_42.jpg,plantseg/images/test/banana_panama_disease_42.jpg,9,banana panama disease,9,banana panama disease,0.7584133148193359,1
+banana_panama_disease_6.jpg,plantseg/images/test/banana_panama_disease_6.jpg,9,banana panama disease,9,banana panama disease,0.5354775190353394,1
+banana_panama_disease_google_0003.jpg,plantseg/images/test/banana_panama_disease_google_0003.jpg,9,banana panama disease,9,banana panama disease,0.44089633226394653,1
+banana_panama_disease_google_0011.jpg,plantseg/images/test/banana_panama_disease_google_0011.jpg,9,banana panama disease,31,wheat bacterial leaf streak (black chaff),0.4196681082248688,0
+banana_panama_disease_google_0064.jpg,plantseg/images/test/banana_panama_disease_google_0064.jpg,9,banana panama disease,12,corn gray leaf spot,0.3993535339832306,0
+banana_panama_disease_google_0116.jpg,plantseg/images/test/banana_panama_disease_google_0116.jpg,9,banana panama disease,15,corn smut,0.5465749502182007,0
+citrus_canker_103.jpg,plantseg/images/test/citrus_canker_103.jpg,10,citrus canker,10,citrus canker,0.46103760600090027,1
+citrus_canker_107.jpg,plantseg/images/test/citrus_canker_107.jpg,10,citrus canker,10,citrus canker,0.7135384678840637,1
+citrus_canker_11.jpg,plantseg/images/test/citrus_canker_11.jpg,10,citrus canker,10,citrus canker,0.45849910378456116,1
+citrus_canker_125.jpg,plantseg/images/test/citrus_canker_125.jpg,10,citrus canker,16,potato early blight,0.1676420122385025,0
+citrus_canker_13.jpg,plantseg/images/test/citrus_canker_13.jpg,10,citrus canker,10,citrus canker,0.770780622959137,1
+citrus_canker_130.jpg,plantseg/images/test/citrus_canker_130.jpg,10,citrus canker,10,citrus canker,0.6838797926902771,1
+citrus_canker_147.jpg,plantseg/images/test/citrus_canker_147.jpg,10,citrus canker,10,citrus canker,0.9712844491004944,1
+citrus_canker_149.jpg,plantseg/images/test/citrus_canker_149.jpg,10,citrus canker,10,citrus canker,0.4374118447303772,1
+citrus_canker_156.jpg,plantseg/images/test/citrus_canker_156.jpg,10,citrus canker,2,apple rust,0.37157946825027466,0
+citrus_canker_159.jpg,plantseg/images/test/citrus_canker_159.jpg,10,citrus canker,10,citrus canker,0.9737831354141235,1
+citrus_canker_162.jpg,plantseg/images/test/citrus_canker_162.jpg,10,citrus canker,10,citrus canker,0.20951774716377258,1
+citrus_canker_163.jpg,plantseg/images/test/citrus_canker_163.jpg,10,citrus canker,10,citrus canker,0.5144415497779846,1
+citrus_canker_174.jpg,plantseg/images/test/citrus_canker_174.jpg,10,citrus canker,10,citrus canker,0.399009108543396,1
+citrus_canker_184.jpg,plantseg/images/test/citrus_canker_184.jpg,10,citrus canker,10,citrus canker,0.9437611699104309,1
+citrus_canker_196.jpg,plantseg/images/test/citrus_canker_196.jpg,10,citrus canker,10,citrus canker,0.7030957341194153,1
+citrus_canker_197.jpg,plantseg/images/test/citrus_canker_197.jpg,10,citrus canker,10,citrus canker,0.9473468661308289,1
+citrus_canker_21.jpg,plantseg/images/test/citrus_canker_21.jpg,10,citrus canker,10,citrus canker,0.9912301301956177,1
+citrus_canker_22.jpg,plantseg/images/test/citrus_canker_22.jpg,10,citrus canker,10,citrus canker,0.7882052063941956,1
+citrus_canker_224.jpg,plantseg/images/test/citrus_canker_224.jpg,10,citrus canker,10,citrus canker,0.5294449925422668,1
+citrus_canker_23.jpg,plantseg/images/test/citrus_canker_23.jpg,10,citrus canker,29,tomato septoria leaf spot,0.35269102454185486,0
+citrus_canker_247.jpg,plantseg/images/test/citrus_canker_247.jpg,10,citrus canker,10,citrus canker,0.3680684268474579,1
+citrus_canker_251.jpg,plantseg/images/test/citrus_canker_251.jpg,10,citrus canker,10,citrus canker,0.5829482078552246,1
+citrus_canker_255.jpg,plantseg/images/test/citrus_canker_255.jpg,10,citrus canker,10,citrus canker,0.9621719121932983,1
+citrus_canker_256.jpg,plantseg/images/test/citrus_canker_256.jpg,10,citrus canker,10,citrus canker,0.950234591960907,1
+citrus_canker_26.jpg,plantseg/images/test/citrus_canker_26.jpg,10,citrus canker,10,citrus canker,0.4971097707748413,1
+citrus_canker_264.jpg,plantseg/images/test/citrus_canker_264.jpg,10,citrus canker,26,tomato late blight,0.7329315543174744,0
+citrus_canker_27.jpg,plantseg/images/test/citrus_canker_27.jpg,10,citrus canker,10,citrus canker,0.7966489195823669,1
+citrus_canker_273.jpg,plantseg/images/test/citrus_canker_273.jpg,10,citrus canker,10,citrus canker,0.9896364808082581,1
+citrus_canker_276.jpg,plantseg/images/test/citrus_canker_276.jpg,10,citrus canker,10,citrus canker,0.3852960467338562,1
+citrus_canker_281.jpg,plantseg/images/test/citrus_canker_281.jpg,10,citrus canker,29,tomato septoria leaf spot,0.535958468914032,0
+citrus_canker_282.jpg,plantseg/images/test/citrus_canker_282.jpg,10,citrus canker,10,citrus canker,0.22201843559741974,1
+citrus_canker_285.jpg,plantseg/images/test/citrus_canker_285.jpg,10,citrus canker,11,citrus greening disease,0.3585013151168823,0
+citrus_canker_298.jpg,plantseg/images/test/citrus_canker_298.jpg,10,citrus canker,10,citrus canker,0.20039762556552887,1
+citrus_canker_314.jpg,plantseg/images/test/citrus_canker_314.jpg,10,citrus canker,10,citrus canker,0.42131298780441284,1
+citrus_canker_321.jpg,plantseg/images/test/citrus_canker_321.jpg,10,citrus canker,10,citrus canker,0.6680423617362976,1
+citrus_canker_340.jpg,plantseg/images/test/citrus_canker_340.jpg,10,citrus canker,10,citrus canker,0.6735267043113708,1
+citrus_canker_352.jpg,plantseg/images/test/citrus_canker_352.jpg,10,citrus canker,10,citrus canker,0.9176357984542847,1
+citrus_canker_354.jpg,plantseg/images/test/citrus_canker_354.jpg,10,citrus canker,10,citrus canker,0.9011567831039429,1
+citrus_canker_36.jpg,plantseg/images/test/citrus_canker_36.jpg,10,citrus canker,10,citrus canker,0.3675609230995178,1
+citrus_canker_363.jpg,plantseg/images/test/citrus_canker_363.jpg,10,citrus canker,10,citrus canker,0.9032400250434875,1
+citrus_canker_370.jpg,plantseg/images/test/citrus_canker_370.jpg,10,citrus canker,3,apple scab,0.36855554580688477,0
+citrus_canker_388.jpg,plantseg/images/test/citrus_canker_388.jpg,10,citrus canker,41,zucchini powdery mildew,0.6562547087669373,0
+citrus_canker_394.jpg,plantseg/images/test/citrus_canker_394.jpg,10,citrus canker,16,potato early blight,0.5799269676208496,0
+citrus_canker_4.jpg,plantseg/images/test/citrus_canker_4.jpg,10,citrus canker,11,citrus greening disease,0.4753246307373047,0
+citrus_canker_40.jpg,plantseg/images/test/citrus_canker_40.jpg,10,citrus canker,10,citrus canker,0.7924411296844482,1
+citrus_canker_48.jpg,plantseg/images/test/citrus_canker_48.jpg,10,citrus canker,22,soybean mosaic,0.24038654565811157,0
+citrus_canker_5.jpg,plantseg/images/test/citrus_canker_5.jpg,10,citrus canker,10,citrus canker,0.7462953329086304,1
+citrus_canker_50.jpg,plantseg/images/test/citrus_canker_50.jpg,10,citrus canker,10,citrus canker,0.7526160478591919,1
+citrus_canker_60.jpg,plantseg/images/test/citrus_canker_60.jpg,10,citrus canker,35,wheat powdery mildew,0.2845013737678528,0
+citrus_canker_62.jpg,plantseg/images/test/citrus_canker_62.jpg,10,citrus canker,10,citrus canker,0.8950930237770081,1
+citrus_canker_64.jpg,plantseg/images/test/citrus_canker_64.jpg,10,citrus canker,10,citrus canker,0.910739541053772,1
+citrus_canker_66.jpg,plantseg/images/test/citrus_canker_66.jpg,10,citrus canker,27,tomato leaf mold,0.17382879555225372,0
+citrus_canker_76.jpg,plantseg/images/test/citrus_canker_76.jpg,10,citrus canker,10,citrus canker,0.8584603667259216,1
+citrus_canker_89.jpg,plantseg/images/test/citrus_canker_89.jpg,10,citrus canker,10,citrus canker,0.5231987833976746,1
+citrus_canker_90.jpg,plantseg/images/test/citrus_canker_90.jpg,10,citrus canker,10,citrus canker,0.7940751910209656,1
+citrus_canker_google_0020.jpg,plantseg/images/test/citrus_canker_google_0020.jpg,10,citrus canker,10,citrus canker,0.674623966217041,1
+citrus_canker_google_0027.jpg,plantseg/images/test/citrus_canker_google_0027.jpg,10,citrus canker,3,apple scab,0.5588557124137878,0
+citrus_canker_google_0028.jpg,plantseg/images/test/citrus_canker_google_0028.jpg,10,citrus canker,10,citrus canker,0.8203505873680115,1
+citrus_canker_google_0029.jpg,plantseg/images/test/citrus_canker_google_0029.jpg,10,citrus canker,10,citrus canker,0.46035656332969666,1
+citrus_canker_google_0045.jpg,plantseg/images/test/citrus_canker_google_0045.jpg,10,citrus canker,10,citrus canker,0.9026632308959961,1
+citrus_canker_google_0071.jpg,plantseg/images/test/citrus_canker_google_0071.jpg,10,citrus canker,10,citrus canker,0.9833198189735413,1
+citrus_canker_google_0078.jpg,plantseg/images/test/citrus_canker_google_0078.jpg,10,citrus canker,10,citrus canker,0.4578053951263428,1
+citrus_canker_google_0085.jpg,plantseg/images/test/citrus_canker_google_0085.jpg,10,citrus canker,10,citrus canker,0.5898340940475464,1
+citrus_canker_google_0093.jpg,plantseg/images/test/citrus_canker_google_0093.jpg,10,citrus canker,10,citrus canker,0.9399063587188721,1
+citrus_canker_google_0277.jpg,plantseg/images/test/citrus_canker_google_0277.jpg,10,citrus canker,10,citrus canker,0.48903483152389526,1
+citrus_greening_disease_29.jpg,plantseg/images/test/citrus_greening_disease_29.jpg,11,citrus greening disease,11,citrus greening disease,0.8546305894851685,1
+citrus_greening_disease_48.jpg,plantseg/images/test/citrus_greening_disease_48.jpg,11,citrus greening disease,11,citrus greening disease,0.5962411761283875,1
+citrus_greening_disease_85.jpg,plantseg/images/test/citrus_greening_disease_85.jpg,11,citrus greening disease,11,citrus greening disease,0.4743889272212982,1
+citrus_greening_disease_93.jpg,plantseg/images/test/citrus_greening_disease_93.jpg,11,citrus greening disease,11,citrus greening disease,0.9199034571647644,1
+citrus_greening_disease_google_0002.jpg,plantseg/images/test/citrus_greening_disease_google_0002.jpg,11,citrus greening disease,11,citrus greening disease,0.8677302002906799,1
+citrus_greening_disease_google_0009.jpg,plantseg/images/test/citrus_greening_disease_google_0009.jpg,11,citrus greening disease,11,citrus greening disease,0.7128528356552124,1
+citrus_greening_disease_google_0022.jpg,plantseg/images/test/citrus_greening_disease_google_0022.jpg,11,citrus greening disease,11,citrus greening disease,0.9413394331932068,1
+citrus_greening_disease_google_0064.jpg,plantseg/images/test/citrus_greening_disease_google_0064.jpg,11,citrus greening disease,11,citrus greening disease,0.9456821084022522,1
+citrus_greening_disease_google_0066.jpg,plantseg/images/test/citrus_greening_disease_google_0066.jpg,11,citrus greening disease,11,citrus greening disease,0.4693668484687805,1
+citrus_greening_disease_google_0081.jpg,plantseg/images/test/citrus_greening_disease_google_0081.jpg,11,citrus greening disease,11,citrus greening disease,0.2279108762741089,1
+citrus_greening_disease_google_0086.jpg,plantseg/images/test/citrus_greening_disease_google_0086.jpg,11,citrus greening disease,26,tomato late blight,0.4105669856071472,0
+citrus_greening_disease_google_0110.jpg,plantseg/images/test/citrus_greening_disease_google_0110.jpg,11,citrus greening disease,26,tomato late blight,0.5727343559265137,0
+citrus_greening_disease_google_0120.jpg,plantseg/images/test/citrus_greening_disease_google_0120.jpg,11,citrus greening disease,11,citrus greening disease,0.9618393778800964,1
+citrus_greening_disease_google_0172.jpg,plantseg/images/test/citrus_greening_disease_google_0172.jpg,11,citrus greening disease,11,citrus greening disease,0.4710676670074463,1
+citrus_greening_disease_google_0182.jpg,plantseg/images/test/citrus_greening_disease_google_0182.jpg,11,citrus greening disease,11,citrus greening disease,0.6986361145973206,1
+citrus_greening_disease_google_0183.jpg,plantseg/images/test/citrus_greening_disease_google_0183.jpg,11,citrus greening disease,11,citrus greening disease,0.5784337520599365,1
+citrus_greening_disease_google_0221.jpg,plantseg/images/test/citrus_greening_disease_google_0221.jpg,11,citrus greening disease,11,citrus greening disease,0.8097479343414307,1
+citrus_greening_disease_google_0251.jpg,plantseg/images/test/citrus_greening_disease_google_0251.jpg,11,citrus greening disease,11,citrus greening disease,0.5424594283103943,1
+corn_gray_leaf_spot_31.jpg,plantseg/images/test/corn_gray_leaf_spot_31.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.6104009747505188,1
+corn_gray_leaf_spot_35.jpg,plantseg/images/test/corn_gray_leaf_spot_35.jpg,12,corn gray leaf spot,35,wheat powdery mildew,0.47654464840888977,0
+corn_gray_leaf_spot_42.jpg,plantseg/images/test/corn_gray_leaf_spot_42.jpg,12,corn gray leaf spot,13,corn northern leaf blight,0.45061272382736206,0
+corn_gray_leaf_spot_google_0014.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0014.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.9813302159309387,1
+corn_gray_leaf_spot_google_0015.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0015.jpg,12,corn gray leaf spot,33,wheat leaf rust,0.26695501804351807,0
+corn_gray_leaf_spot_google_0020.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0020.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.3252872824668884,1
+corn_gray_leaf_spot_google_0024.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0024.jpg,12,corn gray leaf spot,13,corn northern leaf blight,0.15647545456886292,0
+corn_gray_leaf_spot_google_0035.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0035.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.9599369764328003,1
+corn_gray_leaf_spot_google_0047.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0047.jpg,12,corn gray leaf spot,14,corn rust,0.30809372663497925,0
+corn_gray_leaf_spot_google_0053.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0053.jpg,12,corn gray leaf spot,22,soybean mosaic,0.22698397934436798,0
+corn_gray_leaf_spot_google_0061.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0061.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.7507763504981995,1
+corn_gray_leaf_spot_google_0066.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0066.jpg,12,corn gray leaf spot,36,wheat septoria blotch,0.23618640005588531,0
+corn_gray_leaf_spot_google_0074.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0074.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.8457328081130981,1
+corn_gray_leaf_spot_google_0081.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0081.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.9177751541137695,1
+corn_gray_leaf_spot_google_0089.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0089.jpg,12,corn gray leaf spot,5,banana black leaf streak,0.4148102104663849,0
+corn_gray_leaf_spot_google_0145.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0145.jpg,12,corn gray leaf spot,12,corn gray leaf spot,0.83598393201828,1
+corn_gray_leaf_spot_google_0270.jpg,plantseg/images/test/corn_gray_leaf_spot_google_0270.jpg,12,corn gray leaf spot,22,soybean mosaic,0.18989548087120056,0
+corn_northern_leaf_blight_101.jpg,plantseg/images/test/corn_northern_leaf_blight_101.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.9367389678955078,1
+corn_northern_leaf_blight_14.jpg,plantseg/images/test/corn_northern_leaf_blight_14.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.3481445014476776,1
+corn_northern_leaf_blight_2.jpg,plantseg/images/test/corn_northern_leaf_blight_2.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.3646104335784912,1
+corn_northern_leaf_blight_30.jpg,plantseg/images/test/corn_northern_leaf_blight_30.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.7008047103881836,1
+corn_northern_leaf_blight_33.jpg,plantseg/images/test/corn_northern_leaf_blight_33.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.4140189290046692,1
+corn_northern_leaf_blight_37.jpg,plantseg/images/test/corn_northern_leaf_blight_37.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.2705787420272827,1
+corn_northern_leaf_blight_49.jpg,plantseg/images/test/corn_northern_leaf_blight_49.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.7712043523788452,1
+corn_northern_leaf_blight_53.jpg,plantseg/images/test/corn_northern_leaf_blight_53.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.7653617262840271,1
+corn_northern_leaf_blight_62.jpg,plantseg/images/test/corn_northern_leaf_blight_62.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.49988505244255066,1
+corn_northern_leaf_blight_69.jpg,plantseg/images/test/corn_northern_leaf_blight_69.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.6442322731018066,1
+corn_northern_leaf_blight_81.jpg,plantseg/images/test/corn_northern_leaf_blight_81.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.2913973331451416,1
+corn_northern_leaf_blight_google_0000.jpg,plantseg/images/test/corn_northern_leaf_blight_google_0000.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.7464326620101929,1
+corn_northern_leaf_blight_google_0012.jpg,plantseg/images/test/corn_northern_leaf_blight_google_0012.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.6021590828895569,1
+corn_northern_leaf_blight_google_0018.jpg,plantseg/images/test/corn_northern_leaf_blight_google_0018.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.6247215270996094,1
+corn_northern_leaf_blight_google_0042.jpg,plantseg/images/test/corn_northern_leaf_blight_google_0042.jpg,13,corn northern leaf blight,12,corn gray leaf spot,0.4807075262069702,0
+corn_northern_leaf_blight_google_0064.jpg,plantseg/images/test/corn_northern_leaf_blight_google_0064.jpg,13,corn northern leaf blight,12,corn gray leaf spot,0.5160516500473022,0
+corn_northern_leaf_blight_google_0069.jpg,plantseg/images/test/corn_northern_leaf_blight_google_0069.jpg,13,corn northern leaf blight,13,corn northern leaf blight,0.7345017790794373,1
+corn_northern_leaf_blight_google_0101.jpg,plantseg/images/test/corn_northern_leaf_blight_google_0101.jpg,13,corn northern leaf blight,14,corn rust,0.4609902799129486,0
+corn_rust_1.jpg,plantseg/images/test/corn_rust_1.jpg,14,corn rust,12,corn gray leaf spot,0.6451100707054138,0
+corn_rust_10.jpg,plantseg/images/test/corn_rust_10.jpg,14,corn rust,37,wheat stem rust,0.17129850387573242,0
+corn_rust_15.jpg,plantseg/images/test/corn_rust_15.jpg,14,corn rust,14,corn rust,0.9411730766296387,1
+corn_rust_2.jpg,plantseg/images/test/corn_rust_2.jpg,14,corn rust,35,wheat powdery mildew,0.28305405378341675,0
+corn_rust_27.jpg,plantseg/images/test/corn_rust_27.jpg,14,corn rust,33,wheat leaf rust,0.6018941402435303,0
+corn_rust_42.jpg,plantseg/images/test/corn_rust_42.jpg,14,corn rust,14,corn rust,0.4759666323661804,1
+corn_rust_60.jpg,plantseg/images/test/corn_rust_60.jpg,14,corn rust,13,corn northern leaf blight,0.43421849608421326,0
+corn_rust_69.jpg,plantseg/images/test/corn_rust_69.jpg,14,corn rust,13,corn northern leaf blight,0.23387953639030457,0
+corn_rust_74.jpg,plantseg/images/test/corn_rust_74.jpg,14,corn rust,14,corn rust,0.6700786352157593,1
+corn_rust_80.jpg,plantseg/images/test/corn_rust_80.jpg,14,corn rust,14,corn rust,0.9528372883796692,1
+corn_rust_82.jpg,plantseg/images/test/corn_rust_82.jpg,14,corn rust,14,corn rust,0.5243610143661499,1
+corn_rust_google_0000.jpg,plantseg/images/test/corn_rust_google_0000.jpg,14,corn rust,14,corn rust,0.48148584365844727,1
+corn_rust_google_0037.jpg,plantseg/images/test/corn_rust_google_0037.jpg,14,corn rust,14,corn rust,0.49315547943115234,1
+corn_rust_google_0059.jpg,plantseg/images/test/corn_rust_google_0059.jpg,14,corn rust,12,corn gray leaf spot,0.7249857187271118,0
+corn_rust_google_0071.jpg,plantseg/images/test/corn_rust_google_0071.jpg,14,corn rust,31,wheat bacterial leaf streak (black chaff),0.29992571473121643,0
+corn_rust_google_0078.jpg,plantseg/images/test/corn_rust_google_0078.jpg,14,corn rust,12,corn gray leaf spot,0.8553363084793091,0
+corn_rust_google_0094.jpg,plantseg/images/test/corn_rust_google_0094.jpg,14,corn rust,12,corn gray leaf spot,0.23711012303829193,0
+corn_rust_google_0097.jpg,plantseg/images/test/corn_rust_google_0097.jpg,14,corn rust,13,corn northern leaf blight,0.3606679141521454,0
+corn_rust_google_0132.jpg,plantseg/images/test/corn_rust_google_0132.jpg,14,corn rust,12,corn gray leaf spot,0.8671717047691345,0
+corn_rust_google_0152.jpg,plantseg/images/test/corn_rust_google_0152.jpg,14,corn rust,33,wheat leaf rust,0.21978889405727386,0
+corn_rust_google_0156.jpg,plantseg/images/test/corn_rust_google_0156.jpg,14,corn rust,12,corn gray leaf spot,0.4211607873439789,0
+corn_rust_google_0196.jpg,plantseg/images/test/corn_rust_google_0196.jpg,14,corn rust,33,wheat leaf rust,0.19784124195575714,0
+corn_rust_google_0211.jpg,plantseg/images/test/corn_rust_google_0211.jpg,14,corn rust,14,corn rust,0.5266257524490356,1
+corn_smut_13.jpg,plantseg/images/test/corn_smut_13.jpg,15,corn smut,15,corn smut,0.9821829199790955,1
+corn_smut_16.jpg,plantseg/images/test/corn_smut_16.jpg,15,corn smut,15,corn smut,0.8517619967460632,1
+corn_smut_17.jpg,plantseg/images/test/corn_smut_17.jpg,15,corn smut,15,corn smut,0.9524365663528442,1
+corn_smut_224.jpg,plantseg/images/test/corn_smut_224.jpg,15,corn smut,15,corn smut,0.9977542757987976,1
+corn_smut_85.jpg,plantseg/images/test/corn_smut_85.jpg,15,corn smut,15,corn smut,0.9514957070350647,1
+corn_smut_google_0001.jpg,plantseg/images/test/corn_smut_google_0001.jpg,15,corn smut,15,corn smut,0.9731823205947876,1
+corn_smut_google_0002.jpg,plantseg/images/test/corn_smut_google_0002.jpg,15,corn smut,15,corn smut,0.9912168979644775,1
+corn_smut_google_0012.jpg,plantseg/images/test/corn_smut_google_0012.jpg,15,corn smut,15,corn smut,0.9525939226150513,1
+corn_smut_google_0013.jpg,plantseg/images/test/corn_smut_google_0013.jpg,15,corn smut,15,corn smut,0.9949864149093628,1
+corn_smut_google_0023.jpg,plantseg/images/test/corn_smut_google_0023.jpg,15,corn smut,15,corn smut,0.98711097240448,1
+corn_smut_google_0024.jpg,plantseg/images/test/corn_smut_google_0024.jpg,15,corn smut,15,corn smut,0.9508077502250671,1
+corn_smut_google_0025.jpg,plantseg/images/test/corn_smut_google_0025.jpg,15,corn smut,15,corn smut,0.9858086109161377,1
+corn_smut_google_0046.jpg,plantseg/images/test/corn_smut_google_0046.jpg,15,corn smut,15,corn smut,0.5217711329460144,1
+corn_smut_google_0049.jpg,plantseg/images/test/corn_smut_google_0049.jpg,15,corn smut,15,corn smut,0.8523373603820801,1
+corn_smut_google_0059.jpg,plantseg/images/test/corn_smut_google_0059.jpg,15,corn smut,15,corn smut,0.8773857355117798,1
+corn_smut_google_0063.jpg,plantseg/images/test/corn_smut_google_0063.jpg,15,corn smut,15,corn smut,0.9788797497749329,1
+corn_smut_google_0079.jpg,plantseg/images/test/corn_smut_google_0079.jpg,15,corn smut,15,corn smut,0.9986200332641602,1
+corn_smut_google_0081.jpg,plantseg/images/test/corn_smut_google_0081.jpg,15,corn smut,15,corn smut,0.9999334812164307,1
+corn_smut_google_0090.jpg,plantseg/images/test/corn_smut_google_0090.jpg,15,corn smut,15,corn smut,0.9771623015403748,1
+corn_smut_google_0099.jpg,plantseg/images/test/corn_smut_google_0099.jpg,15,corn smut,15,corn smut,0.9774819016456604,1
+corn_smut_google_0101.jpg,plantseg/images/test/corn_smut_google_0101.jpg,15,corn smut,39,zucchini bacterial wilt,0.2968445420265198,0
+corn_smut_google_0118.jpg,plantseg/images/test/corn_smut_google_0118.jpg,15,corn smut,15,corn smut,0.9998867511749268,1
+corn_smut_google_0124.jpg,plantseg/images/test/corn_smut_google_0124.jpg,15,corn smut,15,corn smut,0.9659879803657532,1
+corn_smut_google_0132.jpg,plantseg/images/test/corn_smut_google_0132.jpg,15,corn smut,15,corn smut,0.19155867397785187,1
+corn_smut_google_0169.jpg,plantseg/images/test/corn_smut_google_0169.jpg,15,corn smut,15,corn smut,0.9993798732757568,1
+corn_smut_google_0194.jpg,plantseg/images/test/corn_smut_google_0194.jpg,15,corn smut,15,corn smut,0.8450886607170105,1
+potato_early_blight_59.jpg,plantseg/images/test/potato_early_blight_59.jpg,16,potato early blight,17,potato late blight,0.14202329516410828,0
+potato_early_blight_6.jpg,plantseg/images/test/potato_early_blight_6.jpg,16,potato early blight,16,potato early blight,0.19970080256462097,1
+potato_early_blight_google_0004.jpg,plantseg/images/test/potato_early_blight_google_0004.jpg,16,potato early blight,16,potato early blight,0.8065927624702454,1
+potato_early_blight_google_0018.jpg,plantseg/images/test/potato_early_blight_google_0018.jpg,16,potato early blight,25,tomato early blight,0.5401381254196167,0
+potato_early_blight_google_0021.jpg,plantseg/images/test/potato_early_blight_google_0021.jpg,16,potato early blight,16,potato early blight,0.34889522194862366,1
+potato_early_blight_google_0063.jpg,plantseg/images/test/potato_early_blight_google_0063.jpg,16,potato early blight,16,potato early blight,0.5117446184158325,1
+potato_early_blight_google_0077.jpg,plantseg/images/test/potato_early_blight_google_0077.jpg,16,potato early blight,22,soybean mosaic,0.23371319472789764,0
+potato_early_blight_google_0095.jpg,plantseg/images/test/potato_early_blight_google_0095.jpg,16,potato early blight,16,potato early blight,0.1684226244688034,1
+potato_early_blight_google_0147.jpg,plantseg/images/test/potato_early_blight_google_0147.jpg,16,potato early blight,16,potato early blight,0.4525546431541443,1
+potato_late_blight_11.jpg,plantseg/images/test/potato_late_blight_11.jpg,17,potato late blight,17,potato late blight,0.34443193674087524,1
+potato_late_blight_36.jpg,plantseg/images/test/potato_late_blight_36.jpg,17,potato late blight,11,citrus greening disease,0.40746939182281494,0
+potato_late_blight_43.jpg,plantseg/images/test/potato_late_blight_43.jpg,17,potato late blight,17,potato late blight,0.5890455842018127,1
+potato_late_blight_6.jpg,plantseg/images/test/potato_late_blight_6.jpg,17,potato late blight,17,potato late blight,0.47473272681236267,1
+potato_late_blight_86.jpg,plantseg/images/test/potato_late_blight_86.jpg,17,potato late blight,27,tomato leaf mold,0.39677128195762634,0
+potato_late_blight_95.jpg,plantseg/images/test/potato_late_blight_95.jpg,17,potato late blight,17,potato late blight,0.32374292612075806,1
+potato_late_blight_96.jpg,plantseg/images/test/potato_late_blight_96.jpg,17,potato late blight,41,zucchini powdery mildew,0.320710152387619,0
+potato_late_blight_google_0032.jpg,plantseg/images/test/potato_late_blight_google_0032.jpg,17,potato late blight,16,potato early blight,0.3453400433063507,0
+potato_late_blight_google_0048.jpg,plantseg/images/test/potato_late_blight_google_0048.jpg,17,potato late blight,17,potato late blight,0.3280349373817444,1
+potato_late_blight_google_0053.jpg,plantseg/images/test/potato_late_blight_google_0053.jpg,17,potato late blight,27,tomato leaf mold,0.15705710649490356,0
+potato_late_blight_google_0082.jpg,plantseg/images/test/potato_late_blight_google_0082.jpg,17,potato late blight,11,citrus greening disease,0.2960841953754425,0
+potato_late_blight_google_0084.jpg,plantseg/images/test/potato_late_blight_google_0084.jpg,17,potato late blight,17,potato late blight,0.6872859597206116,1
+potato_late_blight_google_0100.jpg,plantseg/images/test/potato_late_blight_google_0100.jpg,17,potato late blight,17,potato late blight,0.3589269518852234,1
+potato_late_blight_google_0102.jpg,plantseg/images/test/potato_late_blight_google_0102.jpg,17,potato late blight,17,potato late blight,0.4011695981025696,1
+potato_late_blight_google_0107.jpg,plantseg/images/test/potato_late_blight_google_0107.jpg,17,potato late blight,15,corn smut,0.4453203082084656,0
+potato_late_blight_google_0205.jpg,plantseg/images/test/potato_late_blight_google_0205.jpg,17,potato late blight,26,tomato late blight,0.2618849277496338,0
+potato_late_blight_google_0225.jpg,plantseg/images/test/potato_late_blight_google_0225.jpg,17,potato late blight,11,citrus greening disease,0.21925759315490723,0
+potato_late_blight_google_0234.jpg,plantseg/images/test/potato_late_blight_google_0234.jpg,17,potato late blight,17,potato late blight,0.20434343814849854,1
+soybean_bacterial_blight_Bing_0009.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0009.jpg,18,soybean bacterial blight,20,soybean downy mildew,0.3928579092025757,0
+soybean_bacterial_blight_Bing_0027.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0027.jpg,18,soybean bacterial blight,19,soybean brown spot,0.26499736309051514,0
+soybean_bacterial_blight_Bing_0032.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0032.jpg,18,soybean bacterial blight,3,apple scab,0.36543649435043335,0
+soybean_bacterial_blight_Bing_0044.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0044.jpg,18,soybean bacterial blight,21,soybean frog eye leaf spot,0.5116022229194641,0
+soybean_bacterial_blight_Bing_0049.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0049.jpg,18,soybean bacterial blight,22,soybean mosaic,0.33306339383125305,0
+soybean_bacterial_blight_Bing_0055.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0055.jpg,18,soybean bacterial blight,18,soybean bacterial blight,0.5520323514938354,1
+soybean_bacterial_blight_Bing_0057.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0057.jpg,18,soybean bacterial blight,17,potato late blight,0.30553025007247925,0
+soybean_bacterial_blight_Bing_0065.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0065.jpg,18,soybean bacterial blight,5,banana black leaf streak,0.2648429572582245,0
+soybean_bacterial_blight_Bing_0066.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0066.jpg,18,soybean bacterial blight,16,potato early blight,0.20235158503055573,0
+soybean_bacterial_blight_Bing_0121.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0121.jpg,18,soybean bacterial blight,20,soybean downy mildew,0.3617388606071472,0
+soybean_bacterial_blight_Bing_0172.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0172.jpg,18,soybean bacterial blight,17,potato late blight,0.20305582880973816,0
+soybean_bacterial_blight_Bing_0227.jpg,plantseg/images/test/soybean_bacterial_blight_Bing_0227.jpg,18,soybean bacterial blight,18,soybean bacterial blight,0.24909456074237823,1
+soybean_bacterial_blight_Google_0025.jpg,plantseg/images/test/soybean_bacterial_blight_Google_0025.jpg,18,soybean bacterial blight,22,soybean mosaic,0.16797733306884766,0
+soybean_brown_spot_Baidu_0009.jpg,plantseg/images/test/soybean_brown_spot_Baidu_0009.jpg,19,soybean brown spot,29,tomato septoria leaf spot,0.1570834517478943,0
+soybean_brown_spot_Baidu_0010.jpg,plantseg/images/test/soybean_brown_spot_Baidu_0010.jpg,19,soybean brown spot,29,tomato septoria leaf spot,0.4357593059539795,0
+soybean_brown_spot_Bing_0025.jpg,plantseg/images/test/soybean_brown_spot_Bing_0025.jpg,19,soybean brown spot,18,soybean bacterial blight,0.26904863119125366,0
+soybean_brown_spot_Bing_0069.jpg,plantseg/images/test/soybean_brown_spot_Bing_0069.jpg,19,soybean brown spot,19,soybean brown spot,0.27834588289260864,1
+soybean_brown_spot_Bing_0081.jpg,plantseg/images/test/soybean_brown_spot_Bing_0081.jpg,19,soybean brown spot,0,apple black rot,0.1784665584564209,0
+soybean_brown_spot_Bing_0090.jpg,plantseg/images/test/soybean_brown_spot_Bing_0090.jpg,19,soybean brown spot,19,soybean brown spot,0.43713387846946716,1
+soybean_brown_spot_Bing_0115.jpg,plantseg/images/test/soybean_brown_spot_Bing_0115.jpg,19,soybean brown spot,19,soybean brown spot,0.8777405023574829,1
+soybean_brown_spot_Bing_0223.jpg,plantseg/images/test/soybean_brown_spot_Bing_0223.jpg,19,soybean brown spot,19,soybean brown spot,0.2573293149471283,1
+soybean_brown_spot_Bing_0353.jpg,plantseg/images/test/soybean_brown_spot_Bing_0353.jpg,19,soybean brown spot,22,soybean mosaic,0.27233701944351196,0
+soybean_brown_spot_Google_0154.jpg,plantseg/images/test/soybean_brown_spot_Google_0154.jpg,19,soybean brown spot,19,soybean brown spot,0.453502357006073,1
+soybean_downy_mildew_Baidu_0000.jpg,plantseg/images/test/soybean_downy_mildew_Baidu_0000.jpg,20,soybean downy mildew,20,soybean downy mildew,0.20065438747406006,1
+soybean_downy_mildew_Baidu_0004.jpg,plantseg/images/test/soybean_downy_mildew_Baidu_0004.jpg,20,soybean downy mildew,27,tomato leaf mold,0.39408060908317566,0
+soybean_downy_mildew_Baidu_0022.jpg,plantseg/images/test/soybean_downy_mildew_Baidu_0022.jpg,20,soybean downy mildew,17,potato late blight,0.2665965259075165,0
+soybean_downy_mildew_Baidu_0031.jpg,plantseg/images/test/soybean_downy_mildew_Baidu_0031.jpg,20,soybean downy mildew,16,potato early blight,0.40526020526885986,0
+soybean_downy_mildew_Bing_0012.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0012.jpg,20,soybean downy mildew,20,soybean downy mildew,0.9692215919494629,1
+soybean_downy_mildew_Bing_0023.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0023.jpg,20,soybean downy mildew,20,soybean downy mildew,0.8502176403999329,1
+soybean_downy_mildew_Bing_0038.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0038.jpg,20,soybean downy mildew,20,soybean downy mildew,0.6549802422523499,1
+soybean_downy_mildew_Bing_0045.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0045.jpg,20,soybean downy mildew,20,soybean downy mildew,0.8220881223678589,1
+soybean_downy_mildew_Bing_0075.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0075.jpg,20,soybean downy mildew,16,potato early blight,0.18029433488845825,0
+soybean_downy_mildew_Bing_0078.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0078.jpg,20,soybean downy mildew,20,soybean downy mildew,0.6335173845291138,1
+soybean_downy_mildew_Bing_0127.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0127.jpg,20,soybean downy mildew,20,soybean downy mildew,0.30105483531951904,1
+soybean_downy_mildew_Bing_0143.jpg,plantseg/images/test/soybean_downy_mildew_Bing_0143.jpg,20,soybean downy mildew,20,soybean downy mildew,0.5256420373916626,1
+soybean_downy_mildew_Google_0061.jpg,plantseg/images/test/soybean_downy_mildew_Google_0061.jpg,20,soybean downy mildew,21,soybean frog eye leaf spot,0.2013327181339264,0
+soybean_downy_mildew_Google_0068.jpg,plantseg/images/test/soybean_downy_mildew_Google_0068.jpg,20,soybean downy mildew,21,soybean frog eye leaf spot,0.5371896624565125,0
+soybean_frog_eye_leaf_spot_Baidu_0023.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Baidu_0023.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.38462013006210327,1
+soybean_frog_eye_leaf_spot_Bing_0003.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0003.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.8036167621612549,1
+soybean_frog_eye_leaf_spot_Bing_0004.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0004.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.7019611597061157,1
+soybean_frog_eye_leaf_spot_Bing_0006.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0006.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.8515645861625671,1
+soybean_frog_eye_leaf_spot_Bing_0012.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0012.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.9087262153625488,1
+soybean_frog_eye_leaf_spot_Bing_0016.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0016.jpg,21,soybean frog eye leaf spot,3,apple scab,0.26549893617630005,0
+soybean_frog_eye_leaf_spot_Bing_0017.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0017.jpg,21,soybean frog eye leaf spot,23,soybean rust,0.3406955599784851,0
+soybean_frog_eye_leaf_spot_Bing_0029.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0029.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.9788588285446167,1
+soybean_frog_eye_leaf_spot_Bing_0047.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0047.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.6666014790534973,1
+soybean_frog_eye_leaf_spot_Bing_0056.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0056.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.4306492805480957,1
+soybean_frog_eye_leaf_spot_Bing_0068.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0068.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.19404365122318268,1
+soybean_frog_eye_leaf_spot_Bing_0089.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0089.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.1415485143661499,1
+soybean_frog_eye_leaf_spot_Bing_0095.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0095.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.7170566916465759,1
+soybean_frog_eye_leaf_spot_Bing_0103.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0103.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.49417659640312195,1
+soybean_frog_eye_leaf_spot_Bing_0126.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0126.jpg,21,soybean frog eye leaf spot,24,tomato bacterial leaf spot,0.19824746251106262,0
+soybean_frog_eye_leaf_spot_Bing_0141.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0141.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.42533624172210693,1
+soybean_frog_eye_leaf_spot_Bing_0143.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0143.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.7390244007110596,1
+soybean_frog_eye_leaf_spot_Bing_0155.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0155.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.6874826550483704,1
+soybean_frog_eye_leaf_spot_Bing_0216.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Bing_0216.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.3464655876159668,1
+soybean_frog_eye_leaf_spot_Google_0048.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0048.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.6720083355903625,1
+soybean_frog_eye_leaf_spot_Google_0056.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0056.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.9289852976799011,1
+soybean_frog_eye_leaf_spot_Google_0057.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0057.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.8966464400291443,1
+soybean_frog_eye_leaf_spot_Google_0061.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0061.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.6044965386390686,1
+soybean_frog_eye_leaf_spot_Google_0089.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0089.jpg,21,soybean frog eye leaf spot,20,soybean downy mildew,0.40371787548065186,0
+soybean_frog_eye_leaf_spot_Google_0096.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0096.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.6419107913970947,1
+soybean_frog_eye_leaf_spot_Google_0128.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0128.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.47956860065460205,1
+soybean_frog_eye_leaf_spot_Google_0221.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0221.jpg,21,soybean frog eye leaf spot,21,soybean frog eye leaf spot,0.7437487244606018,1
+soybean_frog_eye_leaf_spot_Google_0362.jpg,plantseg/images/test/soybean_frog_eye_leaf_spot_Google_0362.jpg,21,soybean frog eye leaf spot,23,soybean rust,0.41999852657318115,0
+soybean_mosaic_Baidu_0059.jpg,plantseg/images/test/soybean_mosaic_Baidu_0059.jpg,22,soybean mosaic,25,tomato early blight,0.09798616170883179,0
+soybean_mosaic_Baidu_0089.jpg,plantseg/images/test/soybean_mosaic_Baidu_0089.jpg,22,soybean mosaic,22,soybean mosaic,0.19556643068790436,1
+soybean_mosaic_Bing_0000.jpg,plantseg/images/test/soybean_mosaic_Bing_0000.jpg,22,soybean mosaic,22,soybean mosaic,0.9446796774864197,1
+soybean_mosaic_Bing_0010.jpg,plantseg/images/test/soybean_mosaic_Bing_0010.jpg,22,soybean mosaic,22,soybean mosaic,0.2541549801826477,1
+soybean_mosaic_Bing_0013.jpg,plantseg/images/test/soybean_mosaic_Bing_0013.jpg,22,soybean mosaic,17,potato late blight,0.268451452255249,0
+soybean_mosaic_Bing_0018.jpg,plantseg/images/test/soybean_mosaic_Bing_0018.jpg,22,soybean mosaic,20,soybean downy mildew,0.20096729695796967,0
+soybean_mosaic_Bing_0036.jpg,plantseg/images/test/soybean_mosaic_Bing_0036.jpg,22,soybean mosaic,11,citrus greening disease,0.3272309899330139,0
+soybean_mosaic_Bing_0062.jpg,plantseg/images/test/soybean_mosaic_Bing_0062.jpg,22,soybean mosaic,22,soybean mosaic,0.7281948328018188,1
+soybean_mosaic_Bing_0076.jpg,plantseg/images/test/soybean_mosaic_Bing_0076.jpg,22,soybean mosaic,20,soybean downy mildew,0.4729401171207428,0
+soybean_mosaic_Bing_0105.jpg,plantseg/images/test/soybean_mosaic_Bing_0105.jpg,22,soybean mosaic,22,soybean mosaic,0.689065158367157,1
+soybean_mosaic_Bing_0108.jpg,plantseg/images/test/soybean_mosaic_Bing_0108.jpg,22,soybean mosaic,22,soybean mosaic,0.3895770311355591,1
+soybean_mosaic_Bing_0112.jpg,plantseg/images/test/soybean_mosaic_Bing_0112.jpg,22,soybean mosaic,22,soybean mosaic,0.8720360398292542,1
+soybean_mosaic_Bing_0118.jpg,plantseg/images/test/soybean_mosaic_Bing_0118.jpg,22,soybean mosaic,22,soybean mosaic,0.24001838266849518,1
+soybean_mosaic_Bing_0124.jpg,plantseg/images/test/soybean_mosaic_Bing_0124.jpg,22,soybean mosaic,22,soybean mosaic,0.9774922728538513,1
+soybean_mosaic_Bing_0231.jpg,plantseg/images/test/soybean_mosaic_Bing_0231.jpg,22,soybean mosaic,11,citrus greening disease,0.32888197898864746,0
+soybean_mosaic_Google_0010.jpg,plantseg/images/test/soybean_mosaic_Google_0010.jpg,22,soybean mosaic,22,soybean mosaic,0.9193261861801147,1
+soybean_mosaic_Google_0372.jpg,plantseg/images/test/soybean_mosaic_Google_0372.jpg,22,soybean mosaic,22,soybean mosaic,0.9110456109046936,1
+soybean_rust_Baidu_0010.jpg,plantseg/images/test/soybean_rust_Baidu_0010.jpg,23,soybean rust,6,banana bunchy top,0.10627275705337524,0
+soybean_rust_Baidu_0036.jpg,plantseg/images/test/soybean_rust_Baidu_0036.jpg,23,soybean rust,3,apple scab,0.17388956248760223,0
+soybean_rust_Bing_0001.jpg,plantseg/images/test/soybean_rust_Bing_0001.jpg,23,soybean rust,14,corn rust,0.13669122755527496,0
+soybean_rust_Bing_0008.jpg,plantseg/images/test/soybean_rust_Bing_0008.jpg,23,soybean rust,21,soybean frog eye leaf spot,0.213336780667305,0
+soybean_rust_Bing_0019.jpg,plantseg/images/test/soybean_rust_Bing_0019.jpg,23,soybean rust,16,potato early blight,0.6804680824279785,0
+soybean_rust_Bing_0022.jpg,plantseg/images/test/soybean_rust_Bing_0022.jpg,23,soybean rust,18,soybean bacterial blight,0.33868324756622314,0
+soybean_rust_Bing_0032.jpg,plantseg/images/test/soybean_rust_Bing_0032.jpg,23,soybean rust,23,soybean rust,0.4758344888687134,1
+soybean_rust_Bing_0052.jpg,plantseg/images/test/soybean_rust_Bing_0052.jpg,23,soybean rust,21,soybean frog eye leaf spot,0.6448111534118652,0
+soybean_rust_Bing_0055.jpg,plantseg/images/test/soybean_rust_Bing_0055.jpg,23,soybean rust,1,apple mosaic virus,0.2168848067522049,0
+soybean_rust_Bing_0074.jpg,plantseg/images/test/soybean_rust_Bing_0074.jpg,23,soybean rust,23,soybean rust,0.26486167311668396,1
+soybean_rust_Bing_0075.jpg,plantseg/images/test/soybean_rust_Bing_0075.jpg,23,soybean rust,23,soybean rust,0.36456871032714844,1
+soybean_rust_Bing_0096.jpg,plantseg/images/test/soybean_rust_Bing_0096.jpg,23,soybean rust,10,citrus canker,0.11296656727790833,0
+soybean_rust_Bing_0170.jpg,plantseg/images/test/soybean_rust_Bing_0170.jpg,23,soybean rust,21,soybean frog eye leaf spot,0.7102411985397339,0
+soybean_rust_Google_0067.jpg,plantseg/images/test/soybean_rust_Google_0067.jpg,23,soybean rust,19,soybean brown spot,0.20214234292507172,0
+tomato_bacterial_leaf_spot_120.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_120.jpg,24,tomato bacterial leaf spot,16,potato early blight,0.2707981765270233,0
+tomato_bacterial_leaf_spot_14.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_14.jpg,24,tomato bacterial leaf spot,1,apple mosaic virus,0.4897432327270508,0
+tomato_bacterial_leaf_spot_2.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_2.jpg,24,tomato bacterial leaf spot,3,apple scab,0.5215592980384827,0
+tomato_bacterial_leaf_spot_200.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_200.jpg,24,tomato bacterial leaf spot,16,potato early blight,0.2979048788547516,0
+tomato_bacterial_leaf_spot_31.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_31.jpg,24,tomato bacterial leaf spot,29,tomato septoria leaf spot,0.458876371383667,0
+tomato_bacterial_leaf_spot_70.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_70.jpg,24,tomato bacterial leaf spot,26,tomato late blight,0.6968516111373901,0
+tomato_bacterial_leaf_spot_71.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_71.jpg,24,tomato bacterial leaf spot,26,tomato late blight,0.7173025608062744,0
+tomato_bacterial_leaf_spot_78.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_78.jpg,24,tomato bacterial leaf spot,25,tomato early blight,0.161365807056427,0
+tomato_bacterial_leaf_spot_9.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_9.jpg,24,tomato bacterial leaf spot,11,citrus greening disease,0.4332294464111328,0
+tomato_bacterial_leaf_spot_google_0014.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_google_0014.jpg,24,tomato bacterial leaf spot,29,tomato septoria leaf spot,0.5910638570785522,0
+tomato_bacterial_leaf_spot_google_0020.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_google_0020.jpg,24,tomato bacterial leaf spot,16,potato early blight,0.2767375707626343,0
+tomato_bacterial_leaf_spot_google_0087.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_google_0087.jpg,24,tomato bacterial leaf spot,29,tomato septoria leaf spot,0.6057570576667786,0
+tomato_bacterial_leaf_spot_google_0103.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_google_0103.jpg,24,tomato bacterial leaf spot,10,citrus canker,0.08938881754875183,0
+tomato_bacterial_leaf_spot_google_0195.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_google_0195.jpg,24,tomato bacterial leaf spot,29,tomato septoria leaf spot,0.3768041431903839,0
+tomato_bacterial_leaf_spot_google_0319.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_google_0319.jpg,24,tomato bacterial leaf spot,21,soybean frog eye leaf spot,0.46444326639175415,0
+tomato_bacterial_leaf_spot_google_0405.jpg,plantseg/images/test/tomato_bacterial_leaf_spot_google_0405.jpg,24,tomato bacterial leaf spot,24,tomato bacterial leaf spot,0.5996365547180176,1
+tomato_early_blight_10.jpg,plantseg/images/test/tomato_early_blight_10.jpg,25,tomato early blight,25,tomato early blight,0.36067816615104675,1
+tomato_early_blight_118.jpg,plantseg/images/test/tomato_early_blight_118.jpg,25,tomato early blight,25,tomato early blight,0.4575107991695404,1
+tomato_early_blight_136.jpg,plantseg/images/test/tomato_early_blight_136.jpg,25,tomato early blight,25,tomato early blight,0.4002780616283417,1
+tomato_early_blight_14.jpg,plantseg/images/test/tomato_early_blight_14.jpg,25,tomato early blight,25,tomato early blight,0.2891234755516052,1
+tomato_early_blight_155.jpg,plantseg/images/test/tomato_early_blight_155.jpg,25,tomato early blight,26,tomato late blight,0.24297185242176056,0
+tomato_early_blight_159.jpg,plantseg/images/test/tomato_early_blight_159.jpg,25,tomato early blight,26,tomato late blight,0.3363930583000183,0
+tomato_early_blight_160.jpg,plantseg/images/test/tomato_early_blight_160.jpg,25,tomato early blight,25,tomato early blight,0.6629902720451355,1
+tomato_early_blight_172.jpg,plantseg/images/test/tomato_early_blight_172.jpg,25,tomato early blight,29,tomato septoria leaf spot,0.5576006770133972,0
+tomato_early_blight_173.jpg,plantseg/images/test/tomato_early_blight_173.jpg,25,tomato early blight,26,tomato late blight,0.6837728023529053,0
+tomato_early_blight_191.jpg,plantseg/images/test/tomato_early_blight_191.jpg,25,tomato early blight,21,soybean frog eye leaf spot,0.26414117217063904,0
+tomato_early_blight_202.jpg,plantseg/images/test/tomato_early_blight_202.jpg,25,tomato early blight,26,tomato late blight,0.5129103660583496,0
+tomato_early_blight_321.jpg,plantseg/images/test/tomato_early_blight_321.jpg,25,tomato early blight,25,tomato early blight,0.2577432692050934,1
+tomato_early_blight_4.jpg,plantseg/images/test/tomato_early_blight_4.jpg,25,tomato early blight,26,tomato late blight,0.520384669303894,0
+tomato_early_blight_62.jpg,plantseg/images/test/tomato_early_blight_62.jpg,25,tomato early blight,29,tomato septoria leaf spot,0.19776952266693115,0
+tomato_early_blight_671.jpg,plantseg/images/test/tomato_early_blight_671.jpg,25,tomato early blight,25,tomato early blight,0.5606216788291931,1
+tomato_early_blight_96.jpg,plantseg/images/test/tomato_early_blight_96.jpg,25,tomato early blight,22,soybean mosaic,0.45579850673675537,0
+tomato_early_blight_google_0000.jpg,plantseg/images/test/tomato_early_blight_google_0000.jpg,25,tomato early blight,25,tomato early blight,0.21095317602157593,1
+tomato_early_blight_google_0056.jpg,plantseg/images/test/tomato_early_blight_google_0056.jpg,25,tomato early blight,10,citrus canker,0.3607889413833618,0
+tomato_early_blight_google_0059.jpg,plantseg/images/test/tomato_early_blight_google_0059.jpg,25,tomato early blight,29,tomato septoria leaf spot,0.46970134973526,0
+tomato_early_blight_google_0163.jpg,plantseg/images/test/tomato_early_blight_google_0163.jpg,25,tomato early blight,17,potato late blight,0.25029614567756653,0
+tomato_early_blight_google_0188.jpg,plantseg/images/test/tomato_early_blight_google_0188.jpg,25,tomato early blight,29,tomato septoria leaf spot,0.5557112693786621,0
+tomato_early_blight_google_0198.jpg,plantseg/images/test/tomato_early_blight_google_0198.jpg,25,tomato early blight,25,tomato early blight,0.3699997067451477,1
+tomato_early_blight_google_0209.jpg,plantseg/images/test/tomato_early_blight_google_0209.jpg,25,tomato early blight,16,potato early blight,0.41613972187042236,0
+tomato_early_blight_google_0247.jpg,plantseg/images/test/tomato_early_blight_google_0247.jpg,25,tomato early blight,25,tomato early blight,0.47796493768692017,1
+tomato_early_blight_google_0249.jpg,plantseg/images/test/tomato_early_blight_google_0249.jpg,25,tomato early blight,30,tomato yellow leaf curl virus,0.3494221270084381,0
+tomato_early_blight_google_0267.jpg,plantseg/images/test/tomato_early_blight_google_0267.jpg,25,tomato early blight,16,potato early blight,0.9501542448997498,0
+tomato_early_blight_google_0273.jpg,plantseg/images/test/tomato_early_blight_google_0273.jpg,25,tomato early blight,26,tomato late blight,0.27743059396743774,0
+tomato_early_blight_google_0291.jpg,plantseg/images/test/tomato_early_blight_google_0291.jpg,25,tomato early blight,16,potato early blight,0.3611208498477936,0
+tomato_early_blight_google_0319.jpg,plantseg/images/test/tomato_early_blight_google_0319.jpg,25,tomato early blight,25,tomato early blight,0.3197531998157501,1
+tomato_early_blight_google_0326.jpg,plantseg/images/test/tomato_early_blight_google_0326.jpg,25,tomato early blight,25,tomato early blight,0.5354962348937988,1
+tomato_early_blight_google_0355.jpg,plantseg/images/test/tomato_early_blight_google_0355.jpg,25,tomato early blight,25,tomato early blight,0.3165261745452881,1
+tomato_early_blight_google_0427.jpg,plantseg/images/test/tomato_early_blight_google_0427.jpg,25,tomato early blight,3,apple scab,0.14444847404956818,0
+tomato_late_blight_10.jpg,plantseg/images/test/tomato_late_blight_10.jpg,26,tomato late blight,25,tomato early blight,0.3210630416870117,0
+tomato_late_blight_182.jpg,plantseg/images/test/tomato_late_blight_182.jpg,26,tomato late blight,26,tomato late blight,0.7958885431289673,1
+tomato_late_blight_185.jpg,plantseg/images/test/tomato_late_blight_185.jpg,26,tomato late blight,17,potato late blight,0.31604504585266113,0
+tomato_late_blight_199.jpg,plantseg/images/test/tomato_late_blight_199.jpg,26,tomato late blight,27,tomato leaf mold,0.3374181091785431,0
+tomato_late_blight_204.jpg,plantseg/images/test/tomato_late_blight_204.jpg,26,tomato late blight,27,tomato leaf mold,0.4186035692691803,0
+tomato_late_blight_205.jpg,plantseg/images/test/tomato_late_blight_205.jpg,26,tomato late blight,35,wheat powdery mildew,0.5322888493537903,0
+tomato_late_blight_207.jpg,plantseg/images/test/tomato_late_blight_207.jpg,26,tomato late blight,26,tomato late blight,0.5331325531005859,1
+tomato_late_blight_209.jpg,plantseg/images/test/tomato_late_blight_209.jpg,26,tomato late blight,26,tomato late blight,0.9318066239356995,1
+tomato_late_blight_233.jpg,plantseg/images/test/tomato_late_blight_233.jpg,26,tomato late blight,27,tomato leaf mold,0.6144537329673767,0
+tomato_late_blight_61.jpg,plantseg/images/test/tomato_late_blight_61.jpg,26,tomato late blight,26,tomato late blight,0.6638578772544861,1
+tomato_late_blight_99.jpg,plantseg/images/test/tomato_late_blight_99.jpg,26,tomato late blight,26,tomato late blight,0.2749923765659332,1
+tomato_late_blight_google_0045.jpg,plantseg/images/test/tomato_late_blight_google_0045.jpg,26,tomato late blight,26,tomato late blight,0.9040243029594421,1
+tomato_late_blight_google_0067.jpg,plantseg/images/test/tomato_late_blight_google_0067.jpg,26,tomato late blight,26,tomato late blight,0.6863937973976135,1
+tomato_late_blight_google_0080.jpg,plantseg/images/test/tomato_late_blight_google_0080.jpg,26,tomato late blight,26,tomato late blight,0.6687135696411133,1
+tomato_late_blight_google_0084.jpg,plantseg/images/test/tomato_late_blight_google_0084.jpg,26,tomato late blight,26,tomato late blight,0.6840333342552185,1
+tomato_late_blight_google_0118.jpg,plantseg/images/test/tomato_late_blight_google_0118.jpg,26,tomato late blight,26,tomato late blight,0.7060347199440002,1
+tomato_late_blight_google_0137.jpg,plantseg/images/test/tomato_late_blight_google_0137.jpg,26,tomato late blight,16,potato early blight,0.16249226033687592,0
+tomato_late_blight_google_0217.jpg,plantseg/images/test/tomato_late_blight_google_0217.jpg,26,tomato late blight,26,tomato late blight,0.4164392054080963,1
+tomato_late_blight_google_0221.jpg,plantseg/images/test/tomato_late_blight_google_0221.jpg,26,tomato late blight,26,tomato late blight,0.7665106058120728,1
+tomato_leaf_mold_10.jpg,plantseg/images/test/tomato_leaf_mold_10.jpg,27,tomato leaf mold,17,potato late blight,0.30374056100845337,0
+tomato_leaf_mold_148.jpg,plantseg/images/test/tomato_leaf_mold_148.jpg,27,tomato leaf mold,16,potato early blight,0.3037765622138977,0
+tomato_leaf_mold_150.jpg,plantseg/images/test/tomato_leaf_mold_150.jpg,27,tomato leaf mold,27,tomato leaf mold,0.3102922737598419,1
+tomato_leaf_mold_151.jpg,plantseg/images/test/tomato_leaf_mold_151.jpg,27,tomato leaf mold,11,citrus greening disease,0.11872762441635132,0
+tomato_leaf_mold_163.jpg,plantseg/images/test/tomato_leaf_mold_163.jpg,27,tomato leaf mold,2,apple rust,0.2111537903547287,0
+tomato_leaf_mold_182.jpg,plantseg/images/test/tomato_leaf_mold_182.jpg,27,tomato leaf mold,27,tomato leaf mold,0.5127894878387451,1
+tomato_leaf_mold_202.jpg,plantseg/images/test/tomato_leaf_mold_202.jpg,27,tomato leaf mold,27,tomato leaf mold,0.8723166584968567,1
+tomato_leaf_mold_203.jpg,plantseg/images/test/tomato_leaf_mold_203.jpg,27,tomato leaf mold,27,tomato leaf mold,0.9374830722808838,1
+tomato_leaf_mold_235.jpg,plantseg/images/test/tomato_leaf_mold_235.jpg,27,tomato leaf mold,24,tomato bacterial leaf spot,0.1761382520198822,0
+tomato_leaf_mold_25.jpg,plantseg/images/test/tomato_leaf_mold_25.jpg,27,tomato leaf mold,26,tomato late blight,0.5759474635124207,0
+tomato_leaf_mold_259.jpg,plantseg/images/test/tomato_leaf_mold_259.jpg,27,tomato leaf mold,27,tomato leaf mold,0.14735732972621918,1
+tomato_leaf_mold_265.jpg,plantseg/images/test/tomato_leaf_mold_265.jpg,27,tomato leaf mold,27,tomato leaf mold,0.9739981889724731,1
+tomato_leaf_mold_277.jpg,plantseg/images/test/tomato_leaf_mold_277.jpg,27,tomato leaf mold,27,tomato leaf mold,0.2969716787338257,1
+tomato_leaf_mold_31.jpg,plantseg/images/test/tomato_leaf_mold_31.jpg,27,tomato leaf mold,27,tomato leaf mold,0.5751811861991882,1
+tomato_leaf_mold_59.jpg,plantseg/images/test/tomato_leaf_mold_59.jpg,27,tomato leaf mold,27,tomato leaf mold,0.3838421702384949,1
+tomato_leaf_mold_google_0002.jpg,plantseg/images/test/tomato_leaf_mold_google_0002.jpg,27,tomato leaf mold,27,tomato leaf mold,0.47372063994407654,1
+tomato_leaf_mold_google_0024.jpg,plantseg/images/test/tomato_leaf_mold_google_0024.jpg,27,tomato leaf mold,27,tomato leaf mold,0.8168003559112549,1
+tomato_leaf_mold_google_0051.jpg,plantseg/images/test/tomato_leaf_mold_google_0051.jpg,27,tomato leaf mold,27,tomato leaf mold,0.6846731305122375,1
+tomato_mosaic_virus_15.jpg,plantseg/images/test/tomato_mosaic_virus_15.jpg,28,tomato mosaic virus,27,tomato leaf mold,0.2668841481208801,0
+tomato_mosaic_virus_16.jpg,plantseg/images/test/tomato_mosaic_virus_16.jpg,28,tomato mosaic virus,27,tomato leaf mold,0.162525475025177,0
+tomato_mosaic_virus_194.jpg,plantseg/images/test/tomato_mosaic_virus_194.jpg,28,tomato mosaic virus,1,apple mosaic virus,0.25162047147750854,0
+tomato_mosaic_virus_25.jpg,plantseg/images/test/tomato_mosaic_virus_25.jpg,28,tomato mosaic virus,25,tomato early blight,0.3986029326915741,0
+tomato_mosaic_virus_33.jpg,plantseg/images/test/tomato_mosaic_virus_33.jpg,28,tomato mosaic virus,42,zucchini yellow mosaic virus,0.34495267271995544,0
+tomato_mosaic_virus_55.jpg,plantseg/images/test/tomato_mosaic_virus_55.jpg,28,tomato mosaic virus,28,tomato mosaic virus,0.26074153184890747,1
+tomato_mosaic_virus_google_0049.jpg,plantseg/images/test/tomato_mosaic_virus_google_0049.jpg,28,tomato mosaic virus,22,soybean mosaic,0.26849716901779175,0
+tomato_mosaic_virus_google_0140.jpg,plantseg/images/test/tomato_mosaic_virus_google_0140.jpg,28,tomato mosaic virus,27,tomato leaf mold,0.14693409204483032,0
+tomato_septoria_leaf_spot_10.jpg,plantseg/images/test/tomato_septoria_leaf_spot_10.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.5143353343009949,1
+tomato_septoria_leaf_spot_18.jpg,plantseg/images/test/tomato_septoria_leaf_spot_18.jpg,29,tomato septoria leaf spot,27,tomato leaf mold,0.6403462886810303,0
+tomato_septoria_leaf_spot_20.jpg,plantseg/images/test/tomato_septoria_leaf_spot_20.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.401741623878479,1
+tomato_septoria_leaf_spot_243.jpg,plantseg/images/test/tomato_septoria_leaf_spot_243.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.40080583095550537,1
+tomato_septoria_leaf_spot_61.jpg,plantseg/images/test/tomato_septoria_leaf_spot_61.jpg,29,tomato septoria leaf spot,24,tomato bacterial leaf spot,0.4137498736381531,0
+tomato_septoria_leaf_spot_63.jpg,plantseg/images/test/tomato_septoria_leaf_spot_63.jpg,29,tomato septoria leaf spot,24,tomato bacterial leaf spot,0.2064204066991806,0
+tomato_septoria_leaf_spot_80.jpg,plantseg/images/test/tomato_septoria_leaf_spot_80.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.6038778424263,1
+tomato_septoria_leaf_spot_google_0021.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0021.jpg,29,tomato septoria leaf spot,24,tomato bacterial leaf spot,0.21684591472148895,0
+tomato_septoria_leaf_spot_google_0022.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0022.jpg,29,tomato septoria leaf spot,16,potato early blight,0.3896735906600952,0
+tomato_septoria_leaf_spot_google_0023.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0023.jpg,29,tomato septoria leaf spot,21,soybean frog eye leaf spot,0.2859199345111847,0
+tomato_septoria_leaf_spot_google_0027.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0027.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.361905962228775,1
+tomato_septoria_leaf_spot_google_0033.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0033.jpg,29,tomato septoria leaf spot,25,tomato early blight,0.4598047435283661,0
+tomato_septoria_leaf_spot_google_0045.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0045.jpg,29,tomato septoria leaf spot,11,citrus greening disease,0.27144795656204224,0
+tomato_septoria_leaf_spot_google_0051.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0051.jpg,29,tomato septoria leaf spot,3,apple scab,0.3221878409385681,0
+tomato_septoria_leaf_spot_google_0061.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0061.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.5627790093421936,1
+tomato_septoria_leaf_spot_google_0070.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0070.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.5016199946403503,1
+tomato_septoria_leaf_spot_google_0128.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0128.jpg,29,tomato septoria leaf spot,21,soybean frog eye leaf spot,0.35316815972328186,0
+tomato_septoria_leaf_spot_google_0208.jpg,plantseg/images/test/tomato_septoria_leaf_spot_google_0208.jpg,29,tomato septoria leaf spot,29,tomato septoria leaf spot,0.5952666401863098,1
+tomato_yellow_leaf_curl_virus_15.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_15.jpg,30,tomato yellow leaf curl virus,30,tomato yellow leaf curl virus,0.26233339309692383,1
+tomato_yellow_leaf_curl_virus_17.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_17.jpg,30,tomato yellow leaf curl virus,30,tomato yellow leaf curl virus,0.1813621073961258,1
+tomato_yellow_leaf_curl_virus_18.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_18.jpg,30,tomato yellow leaf curl virus,30,tomato yellow leaf curl virus,0.23350028693675995,1
+tomato_yellow_leaf_curl_virus_227.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_227.jpg,30,tomato yellow leaf curl virus,28,tomato mosaic virus,0.29450950026512146,0
+tomato_yellow_leaf_curl_virus_44.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_44.jpg,30,tomato yellow leaf curl virus,30,tomato yellow leaf curl virus,0.22760361433029175,1
+tomato_yellow_leaf_curl_virus_62.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_62.jpg,30,tomato yellow leaf curl virus,27,tomato leaf mold,0.1674051731824875,0
+tomato_yellow_leaf_curl_virus_99.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_99.jpg,30,tomato yellow leaf curl virus,30,tomato yellow leaf curl virus,0.41372716426849365,1
+tomato_yellow_leaf_curl_virus_google_0010.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_google_0010.jpg,30,tomato yellow leaf curl virus,22,soybean mosaic,0.1465504765510559,0
+tomato_yellow_leaf_curl_virus_google_0021.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_google_0021.jpg,30,tomato yellow leaf curl virus,28,tomato mosaic virus,0.21502482891082764,0
+tomato_yellow_leaf_curl_virus_google_0032.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_google_0032.jpg,30,tomato yellow leaf curl virus,1,apple mosaic virus,0.33148306608200073,0
+tomato_yellow_leaf_curl_virus_google_0037.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_google_0037.jpg,30,tomato yellow leaf curl virus,22,soybean mosaic,0.37311118841171265,0
+tomato_yellow_leaf_curl_virus_google_0061.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_google_0061.jpg,30,tomato yellow leaf curl virus,30,tomato yellow leaf curl virus,0.43048614263534546,1
+tomato_yellow_leaf_curl_virus_google_0146.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_google_0146.jpg,30,tomato yellow leaf curl virus,22,soybean mosaic,0.29583144187927246,0
+tomato_yellow_leaf_curl_virus_google_0162.jpg,plantseg/images/test/tomato_yellow_leaf_curl_virus_google_0162.jpg,30,tomato yellow leaf curl virus,28,tomato mosaic virus,0.19591784477233887,0
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0031.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0031.jpg,31,wheat bacterial leaf streak (black chaff),38,wheat stripe rust,0.40802401304244995,0
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0039.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0039.jpg,31,wheat bacterial leaf streak (black chaff),35,wheat powdery mildew,0.44446083903312683,0
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0040.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0040.jpg,31,wheat bacterial leaf streak (black chaff),35,wheat powdery mildew,0.2947683036327362,0
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0202.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0202.jpg,31,wheat bacterial leaf streak (black chaff),32,wheat head scab,0.8260383605957031,0
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0217.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0217.jpg,31,wheat bacterial leaf streak (black chaff),32,wheat head scab,0.6385139226913452,0
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0235.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0235.jpg,31,wheat bacterial leaf streak (black chaff),38,wheat stripe rust,0.3638862073421478,0
+wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0275.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0275.jpg,31,wheat bacterial leaf streak (black chaff),33,wheat leaf rust,0.47394540905952454,0
+wheat_bacterial_leaf_streak_(black_chaff)_Bing_0004.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0004.jpg,31,wheat bacterial leaf streak (black chaff),38,wheat stripe rust,0.3712249994277954,0
+wheat_bacterial_leaf_streak_(black_chaff)_Bing_0009.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0009.jpg,31,wheat bacterial leaf streak (black chaff),38,wheat stripe rust,0.23640386760234833,0
+wheat_bacterial_leaf_streak_(black_chaff)_Google_0142.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Google_0142.jpg,31,wheat bacterial leaf streak (black chaff),31,wheat bacterial leaf streak (black chaff),0.8135775923728943,1
+wheat_bacterial_leaf_streak_(black_chaff)_Google_0283.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Google_0283.jpg,31,wheat bacterial leaf streak (black chaff),36,wheat septoria blotch,0.41152137517929077,0
+wheat_bacterial_leaf_streak_(black_chaff)_Google_0314.jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_Google_0314.jpg,31,wheat bacterial leaf streak (black chaff),31,wheat bacterial leaf streak (black chaff),0.29038771986961365,1
+wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (10).jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (10).jpg,31,wheat bacterial leaf streak (black chaff),32,wheat head scab,0.46119725704193115,0
+wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (2).jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (2).jpg,31,wheat bacterial leaf streak (black chaff),34,wheat loose smut,0.9118545055389404,0
+wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (25).jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (25).jpg,31,wheat bacterial leaf streak (black chaff),38,wheat stripe rust,0.48790493607521057,0
+wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (3).jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (3).jpg,31,wheat bacterial leaf streak (black chaff),32,wheat head scab,0.6760437488555908,0
+wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (15).jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (15).jpg,31,wheat bacterial leaf streak (black chaff),32,wheat head scab,0.3796997368335724,0
+wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (5).jpg,plantseg/images/test/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (5).jpg,31,wheat bacterial leaf streak (black chaff),32,wheat head scab,0.4111764430999756,0
+wheat_head_scab_Baidu_0007.jpg,plantseg/images/test/wheat_head_scab_Baidu_0007.jpg,32,wheat head scab,32,wheat head scab,0.6019455790519714,1
+wheat_head_scab_Baidu_0018.jpg,plantseg/images/test/wheat_head_scab_Baidu_0018.jpg,32,wheat head scab,32,wheat head scab,0.6321119070053101,1
+wheat_head_scab_Baidu_0053.jpg,plantseg/images/test/wheat_head_scab_Baidu_0053.jpg,32,wheat head scab,32,wheat head scab,0.8688227534294128,1
+wheat_head_scab_Baidu_0065.jpg,plantseg/images/test/wheat_head_scab_Baidu_0065.jpg,32,wheat head scab,5,banana black leaf streak,0.2404753714799881,0
+wheat_head_scab_Baidu_0081.jpg,plantseg/images/test/wheat_head_scab_Baidu_0081.jpg,32,wheat head scab,32,wheat head scab,0.4432736337184906,1
+wheat_head_scab_Baidu_0093.jpg,plantseg/images/test/wheat_head_scab_Baidu_0093.jpg,32,wheat head scab,32,wheat head scab,0.8667020201683044,1
+wheat_head_scab_Baidu_0101.jpg,plantseg/images/test/wheat_head_scab_Baidu_0101.jpg,32,wheat head scab,32,wheat head scab,0.993344783782959,1
+wheat_head_scab_Baidu_0111.jpg,plantseg/images/test/wheat_head_scab_Baidu_0111.jpg,32,wheat head scab,32,wheat head scab,0.8033982515335083,1
+wheat_head_scab_Baidu_0127.jpg,plantseg/images/test/wheat_head_scab_Baidu_0127.jpg,32,wheat head scab,32,wheat head scab,0.28549128770828247,1
+wheat_head_scab_Baidu_0137.jpg,plantseg/images/test/wheat_head_scab_Baidu_0137.jpg,32,wheat head scab,32,wheat head scab,0.3331935703754425,1
+wheat_head_scab_Baidu_0138.jpg,plantseg/images/test/wheat_head_scab_Baidu_0138.jpg,32,wheat head scab,32,wheat head scab,0.7837916016578674,1
+wheat_head_scab_Baidu_0144.jpg,plantseg/images/test/wheat_head_scab_Baidu_0144.jpg,32,wheat head scab,32,wheat head scab,0.946608304977417,1
+wheat_head_scab_Baidu_0162.jpg,plantseg/images/test/wheat_head_scab_Baidu_0162.jpg,32,wheat head scab,15,corn smut,0.2893092632293701,0
+wheat_head_scab_Baidu_0175.jpg,plantseg/images/test/wheat_head_scab_Baidu_0175.jpg,32,wheat head scab,32,wheat head scab,0.6131998896598816,1
+wheat_head_scab_Baidu_0185.jpg,plantseg/images/test/wheat_head_scab_Baidu_0185.jpg,32,wheat head scab,32,wheat head scab,0.9914928078651428,1
+wheat_head_scab_Baidu_0264.jpg,plantseg/images/test/wheat_head_scab_Baidu_0264.jpg,32,wheat head scab,32,wheat head scab,0.7485793828964233,1
+wheat_head_scab_Baidu_0281.jpg,plantseg/images/test/wheat_head_scab_Baidu_0281.jpg,32,wheat head scab,32,wheat head scab,0.9271926879882812,1
+wheat_head_scab_Baidu_0297.jpg,plantseg/images/test/wheat_head_scab_Baidu_0297.jpg,32,wheat head scab,32,wheat head scab,0.3331935703754425,1
+wheat_head_scab_Baidu_0310.jpg,plantseg/images/test/wheat_head_scab_Baidu_0310.jpg,32,wheat head scab,32,wheat head scab,0.9872418642044067,1
+wheat_head_scab_Baidu_0332.jpg,plantseg/images/test/wheat_head_scab_Baidu_0332.jpg,32,wheat head scab,32,wheat head scab,0.9618746638298035,1
+wheat_head_scab_Baidu_0368.jpg,plantseg/images/test/wheat_head_scab_Baidu_0368.jpg,32,wheat head scab,32,wheat head scab,0.9728100299835205,1
+wheat_head_scab_Baidu_0404.jpg,plantseg/images/test/wheat_head_scab_Baidu_0404.jpg,32,wheat head scab,32,wheat head scab,0.8134942650794983,1
+wheat_head_scab_Baidu_0431.jpg,plantseg/images/test/wheat_head_scab_Baidu_0431.jpg,32,wheat head scab,32,wheat head scab,0.9537605047225952,1
+wheat_head_scab_Baidu_0434.jpg,plantseg/images/test/wheat_head_scab_Baidu_0434.jpg,32,wheat head scab,32,wheat head scab,0.8117522597312927,1
+wheat_head_scab_Baidu_0481.jpg,plantseg/images/test/wheat_head_scab_Baidu_0481.jpg,32,wheat head scab,31,wheat bacterial leaf streak (black chaff),0.3035134971141815,0
+wheat_head_scab_Bing_0023.jpg,plantseg/images/test/wheat_head_scab_Bing_0023.jpg,32,wheat head scab,32,wheat head scab,0.8114831447601318,1
+wheat_head_scab_Bing_0040.jpg,plantseg/images/test/wheat_head_scab_Bing_0040.jpg,32,wheat head scab,32,wheat head scab,0.22807438671588898,1
+wheat_head_scab_Bing_0043.jpg,plantseg/images/test/wheat_head_scab_Bing_0043.jpg,32,wheat head scab,32,wheat head scab,0.9142062067985535,1
+wheat_head_scab_Bing_0111.jpg,plantseg/images/test/wheat_head_scab_Bing_0111.jpg,32,wheat head scab,32,wheat head scab,0.8501073122024536,1
+wheat_head_scab_Bing_0138.jpg,plantseg/images/test/wheat_head_scab_Bing_0138.jpg,32,wheat head scab,32,wheat head scab,0.9638547301292419,1
+wheat_head_scab_Bing_0140.jpg,plantseg/images/test/wheat_head_scab_Bing_0140.jpg,32,wheat head scab,31,wheat bacterial leaf streak (black chaff),0.33136871457099915,0
+wheat_head_scab_Bing_0178.jpg,plantseg/images/test/wheat_head_scab_Bing_0178.jpg,32,wheat head scab,34,wheat loose smut,0.8709128499031067,0
+wheat_head_scab_Bing_0206.jpg,plantseg/images/test/wheat_head_scab_Bing_0206.jpg,32,wheat head scab,32,wheat head scab,0.9245395660400391,1
+wheat_head_scab_Bing_0219.jpg,plantseg/images/test/wheat_head_scab_Bing_0219.jpg,32,wheat head scab,32,wheat head scab,0.8789559602737427,1
+wheat_head_scab_Bing_0245.jpg,plantseg/images/test/wheat_head_scab_Bing_0245.jpg,32,wheat head scab,34,wheat loose smut,0.6414754390716553,0
+wheat_head_scab_Bing_0272.jpg,plantseg/images/test/wheat_head_scab_Bing_0272.jpg,32,wheat head scab,32,wheat head scab,0.4619680941104889,1
+wheat_head_scab_Bing_0287.jpg,plantseg/images/test/wheat_head_scab_Bing_0287.jpg,32,wheat head scab,32,wheat head scab,0.50127112865448,1
+wheat_head_scab_Bing_0288.jpg,plantseg/images/test/wheat_head_scab_Bing_0288.jpg,32,wheat head scab,32,wheat head scab,0.46544256806373596,1
+wheat_head_scab_Bing_0319.jpg,plantseg/images/test/wheat_head_scab_Bing_0319.jpg,32,wheat head scab,32,wheat head scab,0.42957934737205505,1
+wheat_head_scab_Google_0083.jpg,plantseg/images/test/wheat_head_scab_Google_0083.jpg,32,wheat head scab,32,wheat head scab,0.7780585289001465,1
+wheat_head_scab_Google_0202.jpg,plantseg/images/test/wheat_head_scab_Google_0202.jpg,32,wheat head scab,32,wheat head scab,0.6985781192779541,1
+wheat_head_scab_Google_0205.jpg,plantseg/images/test/wheat_head_scab_Google_0205.jpg,32,wheat head scab,32,wheat head scab,0.31340041756629944,1
+wheat_head_scab_Google_0309.jpg,plantseg/images/test/wheat_head_scab_Google_0309.jpg,32,wheat head scab,32,wheat head scab,0.5246622562408447,1
+wheat_head_scab_Google_0394.jpg,plantseg/images/test/wheat_head_scab_Google_0394.jpg,32,wheat head scab,35,wheat powdery mildew,0.3851543664932251,0
+wheat_leaf_rust_Baidu_0025.jpg,plantseg/images/test/wheat_leaf_rust_Baidu_0025.jpg,33,wheat leaf rust,14,corn rust,0.4560343623161316,0
+wheat_leaf_rust_Baidu_0072.jpg,plantseg/images/test/wheat_leaf_rust_Baidu_0072.jpg,33,wheat leaf rust,35,wheat powdery mildew,0.2828475534915924,0
+wheat_leaf_rust_Baidu_0263.jpg,plantseg/images/test/wheat_leaf_rust_Baidu_0263.jpg,33,wheat leaf rust,35,wheat powdery mildew,0.40325161814689636,0
+wheat_leaf_rust_Baidu_0317.jpg,plantseg/images/test/wheat_leaf_rust_Baidu_0317.jpg,33,wheat leaf rust,33,wheat leaf rust,0.6577960252761841,1
+wheat_leaf_rust_Bing_0020.jpg,plantseg/images/test/wheat_leaf_rust_Bing_0020.jpg,33,wheat leaf rust,33,wheat leaf rust,0.8730556964874268,1
+wheat_leaf_rust_Bing_0032.jpg,plantseg/images/test/wheat_leaf_rust_Bing_0032.jpg,33,wheat leaf rust,33,wheat leaf rust,0.4493194818496704,1
+wheat_leaf_rust_Bing_0034.jpg,plantseg/images/test/wheat_leaf_rust_Bing_0034.jpg,33,wheat leaf rust,33,wheat leaf rust,0.6791644096374512,1
+wheat_leaf_rust_Bing_0042.jpg,plantseg/images/test/wheat_leaf_rust_Bing_0042.jpg,33,wheat leaf rust,33,wheat leaf rust,0.38197848200798035,1
+wheat_leaf_rust_Google_0040.jpg,plantseg/images/test/wheat_leaf_rust_Google_0040.jpg,33,wheat leaf rust,33,wheat leaf rust,0.5471465587615967,1
+wheat_leaf_rust_Google_0058.jpg,plantseg/images/test/wheat_leaf_rust_Google_0058.jpg,33,wheat leaf rust,33,wheat leaf rust,0.8687406778335571,1
+wheat_leaf_rust_Google_0103.jpg,plantseg/images/test/wheat_leaf_rust_Google_0103.jpg,33,wheat leaf rust,33,wheat leaf rust,0.7211058139801025,1
+wheat_leaf_rust_Google_0328.jpg,plantseg/images/test/wheat_leaf_rust_Google_0328.jpg,33,wheat leaf rust,36,wheat septoria blotch,0.1765943318605423,0
+wheat_leaf_rust_Google_0339.jpg,plantseg/images/test/wheat_leaf_rust_Google_0339.jpg,33,wheat leaf rust,31,wheat bacterial leaf streak (black chaff),0.49934491515159607,0
+wheat_leaf_rust_Google_0358.jpg,plantseg/images/test/wheat_leaf_rust_Google_0358.jpg,33,wheat leaf rust,35,wheat powdery mildew,0.32650452852249146,0
+wheat_loose_smut_Baidu_0009.jpg,plantseg/images/test/wheat_loose_smut_Baidu_0009.jpg,34,wheat loose smut,34,wheat loose smut,0.40314292907714844,1
+wheat_loose_smut_Baidu_0023.jpg,plantseg/images/test/wheat_loose_smut_Baidu_0023.jpg,34,wheat loose smut,34,wheat loose smut,0.9891560077667236,1
+wheat_loose_smut_Baidu_0036.jpg,plantseg/images/test/wheat_loose_smut_Baidu_0036.jpg,34,wheat loose smut,34,wheat loose smut,0.6726372838020325,1
+wheat_loose_smut_Bing_0004.jpg,plantseg/images/test/wheat_loose_smut_Bing_0004.jpg,34,wheat loose smut,34,wheat loose smut,0.9939396381378174,1
+wheat_loose_smut_Bing_0008.jpg,plantseg/images/test/wheat_loose_smut_Bing_0008.jpg,34,wheat loose smut,34,wheat loose smut,0.8265955448150635,1
+wheat_loose_smut_Bing_0009.jpg,plantseg/images/test/wheat_loose_smut_Bing_0009.jpg,34,wheat loose smut,34,wheat loose smut,0.9508670568466187,1
+wheat_loose_smut_Bing_0027.jpg,plantseg/images/test/wheat_loose_smut_Bing_0027.jpg,34,wheat loose smut,34,wheat loose smut,0.43592727184295654,1
+wheat_loose_smut_Bing_0097.jpg,plantseg/images/test/wheat_loose_smut_Bing_0097.jpg,34,wheat loose smut,34,wheat loose smut,0.3542068302631378,1
+wheat_loose_smut_Bing_0109.jpg,plantseg/images/test/wheat_loose_smut_Bing_0109.jpg,34,wheat loose smut,34,wheat loose smut,0.8037782907485962,1
+wheat_loose_smut_Bing_0136.jpg,plantseg/images/test/wheat_loose_smut_Bing_0136.jpg,34,wheat loose smut,35,wheat powdery mildew,0.1591050922870636,0
+wheat_loose_smut_Bing_0176.jpg,plantseg/images/test/wheat_loose_smut_Bing_0176.jpg,34,wheat loose smut,34,wheat loose smut,0.9942498207092285,1
+wheat_loose_smut_Bing_0178.jpg,plantseg/images/test/wheat_loose_smut_Bing_0178.jpg,34,wheat loose smut,34,wheat loose smut,0.28023090958595276,1
+wheat_loose_smut_Bing_0203.jpg,plantseg/images/test/wheat_loose_smut_Bing_0203.jpg,34,wheat loose smut,34,wheat loose smut,0.9942498207092285,1
+wheat_loose_smut_Bing_0230.jpg,plantseg/images/test/wheat_loose_smut_Bing_0230.jpg,34,wheat loose smut,34,wheat loose smut,0.9881457090377808,1
+wheat_loose_smut_Bing_0245.jpg,plantseg/images/test/wheat_loose_smut_Bing_0245.jpg,34,wheat loose smut,32,wheat head scab,0.28169968724250793,0
+wheat_loose_smut_Bing_0264.jpg,plantseg/images/test/wheat_loose_smut_Bing_0264.jpg,34,wheat loose smut,34,wheat loose smut,0.26217156648635864,1
+wheat_loose_smut_Bing_0283.jpg,plantseg/images/test/wheat_loose_smut_Bing_0283.jpg,34,wheat loose smut,13,corn northern leaf blight,0.18914872407913208,0
+wheat_loose_smut_Bing_0290.jpg,plantseg/images/test/wheat_loose_smut_Bing_0290.jpg,34,wheat loose smut,1,apple mosaic virus,0.17825600504875183,0
+wheat_loose_smut_Bing_0299.jpg,plantseg/images/test/wheat_loose_smut_Bing_0299.jpg,34,wheat loose smut,32,wheat head scab,0.15490059554576874,0
+wheat_loose_smut_Bing_0305.jpg,plantseg/images/test/wheat_loose_smut_Bing_0305.jpg,34,wheat loose smut,34,wheat loose smut,0.4711361825466156,1
+wheat_loose_smut_Google_0043.jpg,plantseg/images/test/wheat_loose_smut_Google_0043.jpg,34,wheat loose smut,34,wheat loose smut,0.9618775248527527,1
+wheat_loose_smut_Google_0065.jpg,plantseg/images/test/wheat_loose_smut_Google_0065.jpg,34,wheat loose smut,34,wheat loose smut,0.7085444331169128,1
+wheat_loose_smut_Google_0079.jpg,plantseg/images/test/wheat_loose_smut_Google_0079.jpg,34,wheat loose smut,34,wheat loose smut,0.9990968704223633,1
+wheat_loose_smut_Google_0081.jpg,plantseg/images/test/wheat_loose_smut_Google_0081.jpg,34,wheat loose smut,34,wheat loose smut,0.8366498947143555,1
+wheat_loose_smut_Google_0178.jpg,plantseg/images/test/wheat_loose_smut_Google_0178.jpg,34,wheat loose smut,34,wheat loose smut,0.9473376870155334,1
+wheat_powdery_mildew_Baidu_0001.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0001.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.7094824314117432,1
+wheat_powdery_mildew_Baidu_0007.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0007.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.8761250376701355,1
+wheat_powdery_mildew_Baidu_0012.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0012.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.3017810881137848,1
+wheat_powdery_mildew_Baidu_0019.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0019.jpg,35,wheat powdery mildew,31,wheat bacterial leaf streak (black chaff),0.368745893239975,0
+wheat_powdery_mildew_Baidu_0034.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0034.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.6675464510917664,1
+wheat_powdery_mildew_Baidu_0040.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0040.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.7124408483505249,1
+wheat_powdery_mildew_Baidu_0044.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0044.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.5806733965873718,1
+wheat_powdery_mildew_Baidu_0049.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0049.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.7902209758758545,1
+wheat_powdery_mildew_Baidu_0070.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0070.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.34095385670661926,1
+wheat_powdery_mildew_Baidu_0082.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0082.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.7567628622055054,1
+wheat_powdery_mildew_Baidu_0083.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0083.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.7241291403770447,1
+wheat_powdery_mildew_Baidu_0089.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0089.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.44107165932655334,1
+wheat_powdery_mildew_Baidu_0108.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0108.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.20575650036334991,1
+wheat_powdery_mildew_Baidu_0181.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0181.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.23515388369560242,1
+wheat_powdery_mildew_Baidu_0206.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0206.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.5418314933776855,1
+wheat_powdery_mildew_Baidu_0252.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0252.jpg,35,wheat powdery mildew,12,corn gray leaf spot,0.29145359992980957,0
+wheat_powdery_mildew_Baidu_0286.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0286.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.32650038599967957,1
+wheat_powdery_mildew_Baidu_0295.jpg,plantseg/images/test/wheat_powdery_mildew_Baidu_0295.jpg,35,wheat powdery mildew,38,wheat stripe rust,0.4209538400173187,0
+wheat_powdery_mildew_Bing_0014.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0014.jpg,35,wheat powdery mildew,32,wheat head scab,0.5313849449157715,0
+wheat_powdery_mildew_Bing_0016.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0016.jpg,35,wheat powdery mildew,20,soybean downy mildew,0.16694363951683044,0
+wheat_powdery_mildew_Bing_0023.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0023.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.7858455181121826,1
+wheat_powdery_mildew_Bing_0054.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0054.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.29808732867240906,1
+wheat_powdery_mildew_Bing_0115.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0115.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.32942289113998413,1
+wheat_powdery_mildew_Bing_0163.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0163.jpg,35,wheat powdery mildew,5,banana black leaf streak,0.2362556904554367,0
+wheat_powdery_mildew_Bing_0170.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0170.jpg,35,wheat powdery mildew,31,wheat bacterial leaf streak (black chaff),0.575186014175415,0
+wheat_powdery_mildew_Bing_0214.jpg,plantseg/images/test/wheat_powdery_mildew_Bing_0214.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.5859261155128479,1
+wheat_powdery_mildew_Google_0014.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0014.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.6445825695991516,1
+wheat_powdery_mildew_Google_0051.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0051.jpg,35,wheat powdery mildew,22,soybean mosaic,0.22723203897476196,0
+wheat_powdery_mildew_Google_0056.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0056.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.39591270685195923,1
+wheat_powdery_mildew_Google_0101.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0101.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.3740721642971039,1
+wheat_powdery_mildew_Google_0115.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0115.jpg,35,wheat powdery mildew,12,corn gray leaf spot,0.37663930654525757,0
+wheat_powdery_mildew_Google_0122.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0122.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.3346747159957886,1
+wheat_powdery_mildew_Google_0263.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0263.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.6197456121444702,1
+wheat_powdery_mildew_Google_0317.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0317.jpg,35,wheat powdery mildew,36,wheat septoria blotch,0.24284577369689941,0
+wheat_powdery_mildew_Google_0329.jpg,plantseg/images/test/wheat_powdery_mildew_Google_0329.jpg,35,wheat powdery mildew,35,wheat powdery mildew,0.43439891934394836,1
+wheat_septoria_blotch_Baidu_0033.jpg,plantseg/images/test/wheat_septoria_blotch_Baidu_0033.jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.18876412510871887,1
+wheat_septoria_blotch_Baidu_0098.jpg,plantseg/images/test/wheat_septoria_blotch_Baidu_0098.jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.6580678224563599,1
+wheat_septoria_blotch_Baidu_0123.jpg,plantseg/images/test/wheat_septoria_blotch_Baidu_0123.jpg,36,wheat septoria blotch,38,wheat stripe rust,0.8347712755203247,0
+wheat_septoria_blotch_Bing_0044.jpg,plantseg/images/test/wheat_septoria_blotch_Bing_0044.jpg,36,wheat septoria blotch,12,corn gray leaf spot,0.7000724077224731,0
+wheat_septoria_blotch_Bing_0045.jpg,plantseg/images/test/wheat_septoria_blotch_Bing_0045.jpg,36,wheat septoria blotch,38,wheat stripe rust,0.6377987861633301,0
+wheat_septoria_blotch_Google_0016.jpg,plantseg/images/test/wheat_septoria_blotch_Google_0016.jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.8521755337715149,1
+wheat_septoria_blotch_Google_0021.jpg,plantseg/images/test/wheat_septoria_blotch_Google_0021.jpg,36,wheat septoria blotch,8,banana cordana leaf spot,0.2855766713619232,0
+wheat_septoria_blotch_Google_0049.jpg,plantseg/images/test/wheat_septoria_blotch_Google_0049.jpg,36,wheat septoria blotch,31,wheat bacterial leaf streak (black chaff),0.5282646417617798,0
+wheat_septoria_blotch_Google_0058.jpg,plantseg/images/test/wheat_septoria_blotch_Google_0058.jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.30017465353012085,1
+wheat_septoria_blotch_Google_0115.jpg,plantseg/images/test/wheat_septoria_blotch_Google_0115.jpg,36,wheat septoria blotch,13,corn northern leaf blight,0.5124348998069763,0
+wheat_septoria_blotch_Google_0206.jpg,plantseg/images/test/wheat_septoria_blotch_Google_0206.jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.28522711992263794,1
+wheat_septoria_blotch_Google_0309.jpg,plantseg/images/test/wheat_septoria_blotch_Google_0309.jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.2312714010477066,1
+wheat_septoria_blotch_blotch (10).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (10).jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.6846199035644531,1
+wheat_septoria_blotch_blotch (113).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (113).jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.6846199035644531,1
+wheat_septoria_blotch_blotch (12).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (12).jpg,36,wheat septoria blotch,38,wheat stripe rust,0.4455643594264984,0
+wheat_septoria_blotch_blotch (129).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (129).jpg,36,wheat septoria blotch,35,wheat powdery mildew,0.45028603076934814,0
+wheat_septoria_blotch_blotch (130).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (130).jpg,36,wheat septoria blotch,35,wheat powdery mildew,0.21877801418304443,0
+wheat_septoria_blotch_blotch (29).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (29).jpg,36,wheat septoria blotch,31,wheat bacterial leaf streak (black chaff),0.49906477332115173,0
+wheat_septoria_blotch_blotch (35).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (35).jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.31576505303382874,1
+wheat_septoria_blotch_blotch (64).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (64).jpg,36,wheat septoria blotch,12,corn gray leaf spot,0.43141573667526245,0
+wheat_septoria_blotch_blotch (69).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (69).jpg,36,wheat septoria blotch,31,wheat bacterial leaf streak (black chaff),0.4414968490600586,0
+wheat_septoria_blotch_blotch (79).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (79).jpg,36,wheat septoria blotch,34,wheat loose smut,0.21260158717632294,0
+wheat_septoria_blotch_blotch (87).jpg,plantseg/images/test/wheat_septoria_blotch_blotch (87).jpg,36,wheat septoria blotch,38,wheat stripe rust,0.4455643594264984,0
+wheat_septoria_blotch_google_septoria (18).jpg,plantseg/images/test/wheat_septoria_blotch_google_septoria (18).jpg,36,wheat septoria blotch,36,wheat septoria blotch,0.5817264914512634,1
+wheat_septoria_blotch_google_septoria (23).jpg,plantseg/images/test/wheat_septoria_blotch_google_septoria (23).jpg,36,wheat septoria blotch,35,wheat powdery mildew,0.5153300166130066,0
+wheat_septoria_blotch_google_septoria (27).jpg,plantseg/images/test/wheat_septoria_blotch_google_septoria (27).jpg,36,wheat septoria blotch,38,wheat stripe rust,0.22074787318706512,0
+wheat_stem_rust_Baidu_0001.jpg,plantseg/images/test/wheat_stem_rust_Baidu_0001.jpg,37,wheat stem rust,14,corn rust,0.29565131664276123,0
+wheat_stem_rust_Baidu_0003.jpg,plantseg/images/test/wheat_stem_rust_Baidu_0003.jpg,37,wheat stem rust,37,wheat stem rust,0.6883968114852905,1
+wheat_stem_rust_Baidu_0004.jpg,plantseg/images/test/wheat_stem_rust_Baidu_0004.jpg,37,wheat stem rust,34,wheat loose smut,0.4798445701599121,0
+wheat_stem_rust_Baidu_0007.jpg,plantseg/images/test/wheat_stem_rust_Baidu_0007.jpg,37,wheat stem rust,32,wheat head scab,0.23601283133029938,0
+wheat_stem_rust_Baidu_0127.jpg,plantseg/images/test/wheat_stem_rust_Baidu_0127.jpg,37,wheat stem rust,36,wheat septoria blotch,0.4233061969280243,0
+wheat_stem_rust_Bing_0002.jpg,plantseg/images/test/wheat_stem_rust_Bing_0002.jpg,37,wheat stem rust,37,wheat stem rust,0.80550616979599,1
+wheat_stem_rust_Bing_0011.jpg,plantseg/images/test/wheat_stem_rust_Bing_0011.jpg,37,wheat stem rust,35,wheat powdery mildew,0.4424813687801361,0
+wheat_stem_rust_Bing_0016.jpg,plantseg/images/test/wheat_stem_rust_Bing_0016.jpg,37,wheat stem rust,37,wheat stem rust,0.4479515552520752,1
+wheat_stem_rust_Bing_0018.jpg,plantseg/images/test/wheat_stem_rust_Bing_0018.jpg,37,wheat stem rust,37,wheat stem rust,0.8923004865646362,1
+wheat_stem_rust_Bing_0040.jpg,plantseg/images/test/wheat_stem_rust_Bing_0040.jpg,37,wheat stem rust,37,wheat stem rust,0.19285964965820312,1
+wheat_stem_rust_Bing_0070.jpg,plantseg/images/test/wheat_stem_rust_Bing_0070.jpg,37,wheat stem rust,37,wheat stem rust,0.6349813938140869,1
+wheat_stem_rust_Bing_0143.jpg,plantseg/images/test/wheat_stem_rust_Bing_0143.jpg,37,wheat stem rust,37,wheat stem rust,0.438104510307312,1
+wheat_stem_rust_Bing_0206.jpg,plantseg/images/test/wheat_stem_rust_Bing_0206.jpg,37,wheat stem rust,37,wheat stem rust,0.7939889430999756,1
+wheat_stem_rust_Bing_0217.jpg,plantseg/images/test/wheat_stem_rust_Bing_0217.jpg,37,wheat stem rust,31,wheat bacterial leaf streak (black chaff),0.20015782117843628,0
+wheat_stem_rust_Bing_0247.jpg,plantseg/images/test/wheat_stem_rust_Bing_0247.jpg,37,wheat stem rust,37,wheat stem rust,0.8731095790863037,1
+wheat_stem_rust_Bing_0254.jpg,plantseg/images/test/wheat_stem_rust_Bing_0254.jpg,37,wheat stem rust,34,wheat loose smut,0.5127063393592834,0
+wheat_stem_rust_Bing_0279.jpg,plantseg/images/test/wheat_stem_rust_Bing_0279.jpg,37,wheat stem rust,31,wheat bacterial leaf streak (black chaff),0.4052794575691223,0
+wheat_stem_rust_Google_0006.jpg,plantseg/images/test/wheat_stem_rust_Google_0006.jpg,37,wheat stem rust,37,wheat stem rust,0.9493484497070312,1
+wheat_stem_rust_Google_0066.jpg,plantseg/images/test/wheat_stem_rust_Google_0066.jpg,37,wheat stem rust,37,wheat stem rust,0.7988284826278687,1
+wheat_stem_rust_Google_0071.jpg,plantseg/images/test/wheat_stem_rust_Google_0071.jpg,37,wheat stem rust,37,wheat stem rust,0.9387184977531433,1
+wheat_stem_rust_Google_0140.jpg,plantseg/images/test/wheat_stem_rust_Google_0140.jpg,37,wheat stem rust,37,wheat stem rust,0.541016697883606,1
+wheat_stem_rust_Google_0274.jpg,plantseg/images/test/wheat_stem_rust_Google_0274.jpg,37,wheat stem rust,31,wheat bacterial leaf streak (black chaff),0.6357425451278687,0
+wheat_stripe_rust_Baidu_0011.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0011.jpg,38,wheat stripe rust,35,wheat powdery mildew,0.2533685266971588,0
+wheat_stripe_rust_Baidu_0029.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0029.jpg,38,wheat stripe rust,38,wheat stripe rust,0.6160451769828796,1
+wheat_stripe_rust_Baidu_0030.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0030.jpg,38,wheat stripe rust,38,wheat stripe rust,0.9663271903991699,1
+wheat_stripe_rust_Baidu_0047.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0047.jpg,38,wheat stripe rust,38,wheat stripe rust,0.4229769706726074,1
+wheat_stripe_rust_Baidu_0106.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0106.jpg,38,wheat stripe rust,38,wheat stripe rust,0.680913507938385,1
+wheat_stripe_rust_Baidu_0120.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0120.jpg,38,wheat stripe rust,38,wheat stripe rust,0.8310049176216125,1
+wheat_stripe_rust_Baidu_0143.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0143.jpg,38,wheat stripe rust,38,wheat stripe rust,0.969829797744751,1
+wheat_stripe_rust_Baidu_0158.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0158.jpg,38,wheat stripe rust,38,wheat stripe rust,0.3631133735179901,1
+wheat_stripe_rust_Baidu_0205.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0205.jpg,38,wheat stripe rust,35,wheat powdery mildew,0.5327724814414978,0
+wheat_stripe_rust_Baidu_0235.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0235.jpg,38,wheat stripe rust,31,wheat bacterial leaf streak (black chaff),0.34095463156700134,0
+wheat_stripe_rust_Baidu_0243.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0243.jpg,38,wheat stripe rust,38,wheat stripe rust,0.5368609428405762,1
+wheat_stripe_rust_Baidu_0259.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0259.jpg,38,wheat stripe rust,38,wheat stripe rust,0.4007730484008789,1
+wheat_stripe_rust_Baidu_0273.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0273.jpg,38,wheat stripe rust,6,banana bunchy top,0.3321118652820587,0
+wheat_stripe_rust_Baidu_0286.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0286.jpg,38,wheat stripe rust,38,wheat stripe rust,0.5348352193832397,1
+wheat_stripe_rust_Baidu_0317.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0317.jpg,38,wheat stripe rust,38,wheat stripe rust,0.9244702458381653,1
+wheat_stripe_rust_Baidu_0320.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0320.jpg,38,wheat stripe rust,38,wheat stripe rust,0.9494960904121399,1
+wheat_stripe_rust_Baidu_0336.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0336.jpg,38,wheat stripe rust,38,wheat stripe rust,0.721468985080719,1
+wheat_stripe_rust_Baidu_0349.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0349.jpg,38,wheat stripe rust,38,wheat stripe rust,0.7234200239181519,1
+wheat_stripe_rust_Baidu_0355.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0355.jpg,38,wheat stripe rust,35,wheat powdery mildew,0.4208155572414398,0
+wheat_stripe_rust_Baidu_0401.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0401.jpg,38,wheat stripe rust,38,wheat stripe rust,0.9319813251495361,1
+wheat_stripe_rust_Baidu_0420.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0420.jpg,38,wheat stripe rust,38,wheat stripe rust,0.843113899230957,1
+wheat_stripe_rust_Baidu_0448.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0448.jpg,38,wheat stripe rust,38,wheat stripe rust,0.7565992474555969,1
+wheat_stripe_rust_Baidu_0484.jpg,plantseg/images/test/wheat_stripe_rust_Baidu_0484.jpg,38,wheat stripe rust,38,wheat stripe rust,0.8701156973838806,1
+wheat_stripe_rust_Bing_0002.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0002.jpg,38,wheat stripe rust,38,wheat stripe rust,0.9651457667350769,1
+wheat_stripe_rust_Bing_0007.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0007.jpg,38,wheat stripe rust,38,wheat stripe rust,0.916343092918396,1
+wheat_stripe_rust_Bing_0011.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0011.jpg,38,wheat stripe rust,33,wheat leaf rust,0.6758633852005005,0
+wheat_stripe_rust_Bing_0066.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0066.jpg,38,wheat stripe rust,38,wheat stripe rust,0.5479336380958557,1
+wheat_stripe_rust_Bing_0080.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0080.jpg,38,wheat stripe rust,38,wheat stripe rust,0.545486569404602,1
+wheat_stripe_rust_Bing_0093.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0093.jpg,38,wheat stripe rust,33,wheat leaf rust,0.3649231493473053,0
+wheat_stripe_rust_Bing_0111.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0111.jpg,38,wheat stripe rust,38,wheat stripe rust,0.6779683232307434,1
+wheat_stripe_rust_Bing_0113.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0113.jpg,38,wheat stripe rust,31,wheat bacterial leaf streak (black chaff),0.4029325544834137,0
+wheat_stripe_rust_Bing_0137.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0137.jpg,38,wheat stripe rust,38,wheat stripe rust,0.5953387022018433,1
+wheat_stripe_rust_Bing_0173.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0173.jpg,38,wheat stripe rust,38,wheat stripe rust,0.7231661081314087,1
+wheat_stripe_rust_Bing_0178.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0178.jpg,38,wheat stripe rust,38,wheat stripe rust,0.2350957840681076,1
+wheat_stripe_rust_Bing_0181.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0181.jpg,38,wheat stripe rust,38,wheat stripe rust,0.8427566289901733,1
+wheat_stripe_rust_Bing_0209.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0209.jpg,38,wheat stripe rust,38,wheat stripe rust,0.7603582143783569,1
+wheat_stripe_rust_Bing_0233.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0233.jpg,38,wheat stripe rust,37,wheat stem rust,0.40807852149009705,0
+wheat_stripe_rust_Bing_0257.jpg,plantseg/images/test/wheat_stripe_rust_Bing_0257.jpg,38,wheat stripe rust,38,wheat stripe rust,0.26744934916496277,1
+wheat_stripe_rust_Google_0029.jpg,plantseg/images/test/wheat_stripe_rust_Google_0029.jpg,38,wheat stripe rust,33,wheat leaf rust,0.5361199378967285,0
+wheat_stripe_rust_Google_0045.jpg,plantseg/images/test/wheat_stripe_rust_Google_0045.jpg,38,wheat stripe rust,38,wheat stripe rust,0.9651457667350769,1
+wheat_stripe_rust_Google_0064.jpg,plantseg/images/test/wheat_stripe_rust_Google_0064.jpg,38,wheat stripe rust,38,wheat stripe rust,0.852885901927948,1
+wheat_stripe_rust_Google_0148.jpg,plantseg/images/test/wheat_stripe_rust_Google_0148.jpg,38,wheat stripe rust,38,wheat stripe rust,0.9909319877624512,1
+wheat_stripe_rust_Google_0223.jpg,plantseg/images/test/wheat_stripe_rust_Google_0223.jpg,38,wheat stripe rust,31,wheat bacterial leaf streak (black chaff),0.37347981333732605,0
+zucchini_bacterial_wilt_Bing_0003.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0003.jpg,39,zucchini bacterial wilt,39,zucchini bacterial wilt,0.6046834588050842,1
+zucchini_bacterial_wilt_Bing_0010.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0010.jpg,39,zucchini bacterial wilt,25,tomato early blight,0.24863000214099884,0
+zucchini_bacterial_wilt_Bing_0012.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0012.jpg,39,zucchini bacterial wilt,39,zucchini bacterial wilt,0.8350169062614441,1
+zucchini_bacterial_wilt_Bing_0015.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0015.jpg,39,zucchini bacterial wilt,39,zucchini bacterial wilt,0.48071005940437317,1
+zucchini_bacterial_wilt_Bing_0019.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0019.jpg,39,zucchini bacterial wilt,42,zucchini yellow mosaic virus,0.21848824620246887,0
+zucchini_bacterial_wilt_Bing_0105.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0105.jpg,39,zucchini bacterial wilt,35,wheat powdery mildew,0.5850610136985779,0
+zucchini_bacterial_wilt_Bing_0140.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0140.jpg,39,zucchini bacterial wilt,39,zucchini bacterial wilt,0.5373572111129761,1
+zucchini_bacterial_wilt_Bing_0170.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0170.jpg,39,zucchini bacterial wilt,12,corn gray leaf spot,0.2721322476863861,0
+zucchini_bacterial_wilt_Bing_0188.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0188.jpg,39,zucchini bacterial wilt,16,potato early blight,0.20634180307388306,0
+zucchini_bacterial_wilt_Bing_0260.jpg,plantseg/images/test/zucchini_bacterial_wilt_Bing_0260.jpg,39,zucchini bacterial wilt,31,wheat bacterial leaf streak (black chaff),0.17810992896556854,0
+zucchini_bacterial_wilt_Google_0060.jpg,plantseg/images/test/zucchini_bacterial_wilt_Google_0060.jpg,39,zucchini bacterial wilt,42,zucchini yellow mosaic virus,0.5362698435783386,0
+zucchini_bacterial_wilt_Google_0277.jpg,plantseg/images/test/zucchini_bacterial_wilt_Google_0277.jpg,39,zucchini bacterial wilt,26,tomato late blight,0.43601733446121216,0
+zucchini_downy_mildew_Bing_0025.jpg,plantseg/images/test/zucchini_downy_mildew_Bing_0025.jpg,40,zucchini downy mildew,16,potato early blight,0.41339144110679626,0
+zucchini_downy_mildew_Bing_0035.jpg,plantseg/images/test/zucchini_downy_mildew_Bing_0035.jpg,40,zucchini downy mildew,40,zucchini downy mildew,0.3632241487503052,1
+zucchini_downy_mildew_Bing_0084.jpg,plantseg/images/test/zucchini_downy_mildew_Bing_0084.jpg,40,zucchini downy mildew,22,soybean mosaic,0.2947602868080139,0
+zucchini_downy_mildew_Bing_0214.jpg,plantseg/images/test/zucchini_downy_mildew_Bing_0214.jpg,40,zucchini downy mildew,40,zucchini downy mildew,0.39512693881988525,1
+zucchini_downy_mildew_Bing_0259.jpg,plantseg/images/test/zucchini_downy_mildew_Bing_0259.jpg,40,zucchini downy mildew,41,zucchini powdery mildew,0.3928709924221039,0
+zucchini_powdery_mildew_Bing_0002.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0002.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.8991191387176514,1
+zucchini_powdery_mildew_Bing_0004.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0004.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.9709985852241516,1
+zucchini_powdery_mildew_Bing_0009.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0009.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.971538245677948,1
+zucchini_powdery_mildew_Bing_0010.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0010.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.9214287400245667,1
+zucchini_powdery_mildew_Bing_0020.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0020.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.9352232217788696,1
+zucchini_powdery_mildew_Bing_0046.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0046.jpg,41,zucchini powdery mildew,16,potato early blight,0.36188021302223206,0
+zucchini_powdery_mildew_Bing_0052.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0052.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.9820653796195984,1
+zucchini_powdery_mildew_Bing_0054.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0054.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.757448136806488,1
+zucchini_powdery_mildew_Bing_0109.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0109.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.7312734127044678,1
+zucchini_powdery_mildew_Bing_0155.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0155.jpg,41,zucchini powdery mildew,1,apple mosaic virus,0.4570698142051697,0
+zucchini_powdery_mildew_Bing_0170.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0170.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.7665544152259827,1
+zucchini_powdery_mildew_Bing_0194.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0194.jpg,41,zucchini powdery mildew,42,zucchini yellow mosaic virus,0.46411943435668945,0
+zucchini_powdery_mildew_Bing_0218.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0218.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.44786250591278076,1
+zucchini_powdery_mildew_Bing_0233.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0233.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.9413171410560608,1
+zucchini_powdery_mildew_Bing_0239.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0239.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.8043702244758606,1
+zucchini_powdery_mildew_Bing_0248.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0248.jpg,41,zucchini powdery mildew,35,wheat powdery mildew,0.7593830823898315,0
+zucchini_powdery_mildew_Bing_0289.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0289.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.928954541683197,1
+zucchini_powdery_mildew_Bing_0336.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0336.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.7694395184516907,1
+zucchini_powdery_mildew_Bing_0337.jpg,plantseg/images/test/zucchini_powdery_mildew_Bing_0337.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.9320970773696899,1
+zucchini_powdery_mildew_Google_0045.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0045.jpg,41,zucchini powdery mildew,30,tomato yellow leaf curl virus,0.25756144523620605,0
+zucchini_powdery_mildew_Google_0118.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0118.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.47374427318573,1
+zucchini_powdery_mildew_Google_0157.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0157.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.589313805103302,1
+zucchini_powdery_mildew_Google_0186.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0186.jpg,41,zucchini powdery mildew,16,potato early blight,0.34464946389198303,0
+zucchini_powdery_mildew_Google_0282.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0282.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.8487980365753174,1
+zucchini_powdery_mildew_Google_0314.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0314.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.8306262493133545,1
+zucchini_powdery_mildew_Google_0327.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0327.jpg,41,zucchini powdery mildew,41,zucchini powdery mildew,0.5415136218070984,1
+zucchini_powdery_mildew_Google_0389.jpg,plantseg/images/test/zucchini_powdery_mildew_Google_0389.jpg,41,zucchini powdery mildew,42,zucchini yellow mosaic virus,0.2388387769460678,0
+zucchini_yellow_mosaic_virus_11.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_11.jpg,42,zucchini yellow mosaic virus,42,zucchini yellow mosaic virus,0.32351064682006836,1
+zucchini_yellow_mosaic_virus_66.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_66.jpg,42,zucchini yellow mosaic virus,42,zucchini yellow mosaic virus,0.7811543345451355,1
+zucchini_yellow_mosaic_virus_67.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_67.jpg,42,zucchini yellow mosaic virus,42,zucchini yellow mosaic virus,0.6864935159683228,1
+zucchini_yellow_mosaic_virus_9.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_9.jpg,42,zucchini yellow mosaic virus,41,zucchini powdery mildew,0.7043713331222534,0
+zucchini_yellow_mosaic_virus_google_0033.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_google_0033.jpg,42,zucchini yellow mosaic virus,28,tomato mosaic virus,0.22405226528644562,0
+zucchini_yellow_mosaic_virus_google_0038.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_google_0038.jpg,42,zucchini yellow mosaic virus,42,zucchini yellow mosaic virus,0.43109050393104553,1
+zucchini_yellow_mosaic_virus_google_0042.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_google_0042.jpg,42,zucchini yellow mosaic virus,41,zucchini powdery mildew,0.18549077212810516,0
+zucchini_yellow_mosaic_virus_google_0067.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_google_0067.jpg,42,zucchini yellow mosaic virus,42,zucchini yellow mosaic virus,0.8474921584129333,1
+zucchini_yellow_mosaic_virus_google_0147.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_google_0147.jpg,42,zucchini yellow mosaic virus,27,tomato leaf mold,0.30153438448905945,0
+zucchini_yellow_mosaic_virus_google_0200.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_google_0200.jpg,42,zucchini yellow mosaic virus,22,soybean mosaic,0.14076848328113556,0
+zucchini_yellow_mosaic_virus_google_0239.jpg,plantseg/images/test/zucchini_yellow_mosaic_virus_google_0239.jpg,42,zucchini yellow mosaic virus,42,zucchini yellow mosaic virus,0.5960655212402344,1

@@ -1,0 +1,44 @@
+class_id,class_name,host,disease,raw_train,train,raw_val,val,raw_test,test
+0,apple black rot,apple,black rot,43,43,8,8,12,12
+1,apple mosaic virus,apple,mosaic virus,52,52,8,8,13,13
+2,apple rust,apple,rust,64,62,12,12,22,22
+3,apple scab,apple,scab,115,113,18,18,35,35
+4,banana anthracnose,banana,anthracnose,35,35,6,6,9,9
+5,banana black leaf streak,banana,black leaf streak,79,78,10,9,25,25
+6,banana bunchy top,banana,bunchy top,56,54,9,9,13,13
+7,banana cigar end rot,banana,cigar end rot,22,21,2,2,9,9
+8,banana cordana leaf spot,banana,cordana leaf spot,19,19,3,2,8,8
+9,banana panama disease,banana,panama disease,33,33,6,6,10,10
+10,citrus canker,citrus,canker,225,224,33,33,65,65
+11,citrus greening disease,citrus,greening disease,66,66,9,9,18,18
+12,corn gray leaf spot,corn,gray leaf spot,49,49,10,10,17,17
+13,corn northern leaf blight,corn,northern leaf blight,65,65,9,9,18,18
+14,corn rust,corn,rust,84,84,13,13,23,23
+15,corn smut,corn,smut,91,91,14,14,26,26
+16,potato early blight,potato,early blight,50,44,9,7,9,9
+17,potato late blight,potato,late blight,53,51,7,7,18,18
+18,soybean bacterial blight,soybean,bacterial blight,41,39,6,5,14,13
+19,soybean brown spot,soybean,brown spot,42,36,3,2,10,10
+20,soybean downy mildew,soybean,downy mildew,56,53,6,6,14,14
+21,soybean frog eye leaf spot,soybean,frog eye leaf spot,111,108,13,13,29,28
+22,soybean mosaic,soybean,mosaic,61,60,11,11,17,17
+23,soybean rust,soybean,rust,45,45,7,7,14,14
+24,tomato bacterial leaf spot,tomato,bacterial leaf spot,64,62,9,8,17,16
+25,tomato early blight,tomato,early blight,103,97,16,16,34,32
+26,tomato late blight,tomato,late blight,84,84,14,14,19,19
+27,tomato leaf mold,tomato,leaf mold,71,71,13,13,18,18
+28,tomato mosaic virus,tomato,mosaic virus,29,27,5,4,9,8
+29,tomato septoria leaf spot,tomato,septoria leaf spot,66,62,13,13,20,18
+30,tomato yellow leaf curl virus,tomato,yellow leaf curl virus,43,41,4,4,16,14
+31,wheat bacterial leaf streak (black chaff),wheat,bacterial leaf streak (black chaff),53,51,11,10,19,18
+32,wheat head scab,wheat,head scab,161,147,25,23,44,44
+33,wheat leaf rust,wheat,leaf rust,53,49,7,7,15,14
+34,wheat loose smut,wheat,loose smut,101,97,15,15,25,25
+35,wheat powdery mildew,wheat,powdery mildew,119,118,24,24,35,35
+36,wheat septoria blotch,wheat,septoria blotch,95,85,19,17,28,26
+37,wheat stem rust,wheat,stem rust,56,52,11,11,22,22
+38,wheat stripe rust,wheat,stripe rust,160,150,25,24,43,43
+39,zucchini bacterial wilt,zucchini,bacterial wilt,38,37,7,7,12,12
+40,zucchini downy mildew,zucchini,downy mildew,25,25,3,3,5,5
+41,zucchini powdery mildew,zucchini,powdery mildew,90,87,16,15,27,27
+42,zucchini yellow mosaic virus,zucchini,yellow mosaic virus,39,39,6,6,11,11

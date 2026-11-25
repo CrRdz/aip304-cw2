@@ -1,0 +1,99 @@
+{
+  "pipeline_version": "1",
+  "manifest_sha256": "f94623bf706552febe042c6ed7cd6ba2dd1d226db49a14ca01ca6dbf38a79598",
+  "implementation": {
+    "source_sha256": {
+      "model.py": "85fb205aba427ba50a150da5b1af65f2bc1a0aa38ca6a84be35668b7b4b386cc",
+      "experiment.py": "52b302a53f8eeb32ad12ca16db29676e0b6cb4f7d7d1cb62b43cb110189e2684"
+    },
+    "torch": "2.15.0",
+    "torchvision": "0.29.2"
+  },
+  "mode": "full",
+  "seed": 42,
+  "epochs": 8,
+  "batch_size": 32,
+  "image_size": 224,
+  "pretrained_weights": "torchvision.models.ResNet18_Weights.IMAGENET1K_V1",
+  "head_lr": 0.001,
+  "stage4_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "optimizer": "AdamW",
+  "configurations": [
+    {
+      "name": "frozen",
+      "fine_tune": false,
+      "class_weighting": false,
+      "augmentation": false
+    },
+    {
+      "name": "finetune",
+      "fine_tune": true,
+      "class_weighting": false,
+      "augmentation": false
+    },
+    {
+      "name": "weighted",
+      "fine_tune": true,
+      "class_weighting": true,
+      "augmentation": false
+    },
+    {
+      "name": "augmented",
+      "fine_tune": true,
+      "class_weighting": false,
+      "augmentation": true
+    }
+  ],
+  "checkpoint_selection": "maximum validation macro-F1; earliest epoch wins ties",
+  "configuration_selection": "maximum validation macro-F1; predefined configuration order wins ties",
+  "class_names": [
+    "apple black rot",
+    "apple mosaic virus",
+    "apple rust",
+    "apple scab",
+    "banana anthracnose",
+    "banana black leaf streak",
+    "banana bunchy top",
+    "banana cigar end rot",
+    "banana cordana leaf spot",
+    "banana panama disease",
+    "citrus canker",
+    "citrus greening disease",
+    "corn gray leaf spot",
+    "corn northern leaf blight",
+    "corn rust",
+    "corn smut",
+    "potato early blight",
+    "potato late blight",
+    "soybean bacterial blight",
+    "soybean brown spot",
+    "soybean downy mildew",
+    "soybean frog eye leaf spot",
+    "soybean mosaic",
+    "soybean rust",
+    "tomato bacterial leaf spot",
+    "tomato early blight",
+    "tomato late blight",
+    "tomato leaf mold",
+    "tomato mosaic virus",
+    "tomato septoria leaf spot",
+    "tomato yellow leaf curl virus",
+    "wheat bacterial leaf streak (black chaff)",
+    "wheat head scab",
+    "wheat leaf rust",
+    "wheat loose smut",
+    "wheat powdery mildew",
+    "wheat septoria blotch",
+    "wheat stem rust",
+    "wheat stripe rust",
+    "zucchini bacterial wilt",
+    "zucchini downy mildew",
+    "zucchini powdery mildew",
+    "zucchini yellow mosaic virus"
+  ],
+  "train_n": 2906,
+  "val_n": 460,
+  "cache_features": true,
+  "transform": "full-frame 224 resize (or image_size), ImageNet normalisation; no crops"
+}

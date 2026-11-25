@@ -1,0 +1,4509 @@
+{
+  "byte_duplicate_groups": [
+    [
+      "apple_rust_162.jpg",
+      "apple_scab_76.jpg"
+    ],
+    [
+      "apple_rust_78.jpg",
+      "apple_scab_65.jpg"
+    ],
+    [
+      "banana_anthracnose_Bing_0023.jpg",
+      "banana_anthracnose_Bing_0075.jpg"
+    ],
+    [
+      "banana_anthracnose_Bing_0065.jpg",
+      "banana_anthracnose_Bing_0300.jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0005.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (30).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0015.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (28).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0026.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (52).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0046.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (7).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0056.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (9).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0165.jpg",
+      "banana_cordana_leaf_spot_Bing_0097.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0026.jpg",
+      "banana_bunchy_top_Bing_0247.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0045.jpg",
+      "banana_bunchy_top_Google_0031.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0122.jpg",
+      "banana_bunchy_top_Bing_0245.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0141.jpg",
+      "banana_bunchy_top_Bing_0347.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0152.jpg",
+      "banana_bunchy_top_Bing_0189.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0242.jpg",
+      "banana_bunchy_top_Bing_0345.jpg"
+    ],
+    [
+      "banana_cigar_end_rot_Bing_0002.jpg",
+      "banana_cigar_end_rot_Google_0010.jpg"
+    ],
+    [
+      "banana_cigar_end_rot_Bing_0011.jpg",
+      "banana_cigar_end_rot_Google_0035.jpg"
+    ],
+    [
+      "banana_cordana_leaf_spot_Bing_0005.jpg",
+      "banana_cordana_leaf_spot_Google_0014.jpg"
+    ],
+    [
+      "citrus_canker_276.jpg",
+      "citrus_canker_279.jpg"
+    ],
+    [
+      "citrus_canker_306.jpg",
+      "citrus_canker_308.jpg"
+    ],
+    [
+      "potato_early_blight_100.jpg",
+      "potato_early_blight_31.jpg"
+    ],
+    [
+      "potato_early_blight_41.jpg",
+      "tomato_early_blight_246.jpg"
+    ],
+    [
+      "potato_early_blight_55.jpg",
+      "potato_late_blight_10.jpg"
+    ],
+    [
+      "potato_early_blight_google_0005.jpg",
+      "tomato_early_blight_google_0044.jpg"
+    ],
+    [
+      "potato_early_blight_google_0055.jpg",
+      "tomato_early_blight_google_0120.jpg"
+    ],
+    [
+      "potato_early_blight_google_0100.jpg",
+      "tomato_early_blight_google_0041.jpg"
+    ],
+    [
+      "potato_early_blight_google_0200.jpg",
+      "tomato_early_blight_google_0343.jpg"
+    ],
+    [
+      "potato_early_blight_google_0284.jpg",
+      "potato_late_blight_google_0035.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0000.jpg",
+      "soybean_brown_spot_Bing_0051.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0103.jpg",
+      "soybean_brown_spot_Bing_0049.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0105.jpg",
+      "soybean_brown_spot_Bing_0046.jpg",
+      "soybean_brown_spot_Bing_0070.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0119.jpg",
+      "soybean_brown_spot_Bing_0041.jpg"
+    ],
+    [
+      "soybean_brown_spot_Baidu_0031.jpg",
+      "soybean_frog_eye_leaf_spot_Baidu_0012.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0025.jpg",
+      "soybean_brown_spot_Bing_0042.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0129.jpg",
+      "soybean_brown_spot_Bing_0161.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0132.jpg",
+      "soybean_brown_spot_Bing_0160.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0241.jpg",
+      "soybean_brown_spot_Bing_0261.jpg"
+    ],
+    [
+      "soybean_downy_mildew_Bing_0020.jpg",
+      "soybean_downy_mildew_Google_0023.jpg"
+    ],
+    [
+      "soybean_downy_mildew_Bing_0071.jpg",
+      "soybean_downy_mildew_Google_0090.jpg",
+      "soybean_downy_mildew_Google_0127.jpg"
+    ],
+    [
+      "soybean_downy_mildew_Bing_0076.jpg",
+      "soybean_downy_mildew_Google_0061.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0004.jpg",
+      "soybean_frog_eye_leaf_spot_Bing_0039.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0018.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0004.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0046.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0018.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0089.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0218.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0091.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0149.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0093.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0284.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0172.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0327.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0178.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0015.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0184.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0213.jpg"
+    ],
+    [
+      "soybean_mosaic_Bing_0070.jpg",
+      "soybean_mosaic_Google_0090.jpg"
+    ],
+    [
+      "soybean_rust_Bing_0098.jpg",
+      "soybean_rust_Google_0010.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_28.jpg",
+      "tomato_septoria_leaf_spot_6.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_google_0017.jpg",
+      "tomato_septoria_leaf_spot_google_0113.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_google_0091.jpg",
+      "tomato_septoria_leaf_spot_google_0204.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_google_0163.jpg",
+      "tomato_septoria_leaf_spot_google_0052.jpg"
+    ],
+    [
+      "tomato_early_blight_google_0177.jpg",
+      "tomato_septoria_leaf_spot_google_0081.jpg"
+    ],
+    [
+      "tomato_early_blight_google_0260.jpg",
+      "tomato_septoria_leaf_spot_google_0205.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_1.jpg",
+      "tomato_yellow_leaf_curl_virus_11.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_13.jpg",
+      "tomato_yellow_leaf_curl_virus_4.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_143.jpg",
+      "tomato_yellow_leaf_curl_virus_40.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_2.jpg",
+      "tomato_yellow_leaf_curl_virus_1.jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0002.jpg",
+      "wheat_septoria_blotch_blotch (23).jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.jpg",
+      "wheat_septoria_blotch_blotch (100).jpg",
+      "wheat_septoria_blotch_blotch (22).jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Google_0141.jpg",
+      "wheat_septoria_blotch_Google_0212.jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Google_0363.jpg",
+      "wheat_septoria_blotch_Google_0174.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0065.jpg",
+      "wheat_head_scab_Baidu_0291.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0085.jpg",
+      "wheat_head_scab_Baidu_0298.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0091.jpg",
+      "wheat_head_scab_Baidu_0094.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0092.jpg",
+      "wheat_head_scab_Baidu_0095.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0131.jpg",
+      "wheat_head_scab_Baidu_0364.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0137.jpg",
+      "wheat_head_scab_Baidu_0297.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0192.jpg",
+      "wheat_head_scab_Baidu_0289.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0194.jpg",
+      "wheat_head_scab_Baidu_0296.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0197.jpg",
+      "wheat_head_scab_Baidu_0303.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0202.jpg",
+      "wheat_head_scab_Baidu_0310.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0215.jpg",
+      "wheat_head_scab_Baidu_0322.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0231.jpg",
+      "wheat_head_scab_Baidu_0344.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0247.jpg",
+      "wheat_head_scab_Baidu_0368.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0254.jpg",
+      "wheat_head_scab_Baidu_0380.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0257.jpg",
+      "wheat_head_scab_Baidu_0383.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0271.jpg",
+      "wheat_head_scab_Baidu_0394.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0276.jpg",
+      "wheat_head_scab_Baidu_0399.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0281.jpg",
+      "wheat_head_scab_Baidu_0403.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0282.jpg",
+      "wheat_head_scab_Baidu_0404.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0008.jpg",
+      "wheat_head_scab_Bing_0202.jpg",
+      "wheat_head_scab_Google_0259.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0014.jpg",
+      "wheat_head_scab_Bing_0206.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0023.jpg",
+      "wheat_head_scab_Bing_0156.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0036.jpg",
+      "wheat_head_scab_Bing_0144.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0040.jpg",
+      "wheat_head_scab_Bing_0229.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0043.jpg",
+      "wheat_head_scab_Bing_0109.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0067.jpg",
+      "wheat_head_scab_Bing_0132.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0100.jpg",
+      "wheat_head_scab_Google_0105.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0145.jpg",
+      "wheat_head_scab_Google_0083.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0175.jpg",
+      "wheat_head_scab_Google_0196.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0219.jpg",
+      "wheat_head_scab_Google_0229.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Bing_0001.jpg",
+      "wheat_leaf_rust_Google_0000.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Bing_0009.jpg",
+      "wheat_stripe_rust_Bing_0028.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Google_0066.jpg",
+      "wheat_stripe_rust_Google_0147.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Google_0355.jpg",
+      "wheat_stripe_rust_Bing_0247.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Google_0374.jpg",
+      "wheat_stripe_rust_Google_0123.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0008.jpg",
+      "wheat_loose_smut_Bing_0104.jpg",
+      "wheat_loose_smut_Bing_0129.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0014.jpg",
+      "wheat_loose_smut_Google_0002.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0015.jpg",
+      "wheat_loose_smut_Google_0041.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0023.jpg",
+      "wheat_loose_smut_Bing_0192.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0043.jpg",
+      "wheat_loose_smut_Bing_0169.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0079.jpg",
+      "wheat_loose_smut_Bing_0100.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0091.jpg",
+      "wheat_loose_smut_Google_0132.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0111.jpg",
+      "wheat_loose_smut_Bing_0145.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0176.jpg",
+      "wheat_loose_smut_Bing_0203.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0200.jpg",
+      "wheat_loose_smut_Bing_0228.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0224.jpg",
+      "wheat_loose_smut_Google_0065.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0236.jpg",
+      "wheat_loose_smut_Bing_0268.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0321.jpg",
+      "wheat_loose_smut_Bing_0384.jpg"
+    ],
+    [
+      "wheat_powdery_mildew_Bing_0059.jpg",
+      "wheat_powdery_mildew_Bing_0163.jpg"
+    ],
+    [
+      "wheat_powdery_mildew_Bing_0066.jpg",
+      "wheat_powdery_mildew_Google_0012.jpg"
+    ],
+    [
+      "wheat_powdery_mildew_Bing_0090.jpg",
+      "wheat_powdery_mildew_Google_0163.jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Bing_0017.jpg",
+      "wheat_septoria_blotch_blotch (70).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Bing_0045.jpg",
+      "wheat_septoria_blotch_blotch (105).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0005.jpg",
+      "wheat_septoria_blotch_google_septoria (1).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0016.jpg",
+      "wheat_septoria_blotch_google_septoria (6).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0058.jpg",
+      "wheat_septoria_blotch_google_septoria (10).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0206.jpg",
+      "wheat_septoria_blotch_google_septoria (13).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0309.jpg",
+      "wheat_septoria_blotch_google_septoria (21).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0338.jpg",
+      "wheat_septoria_blotch_google_septoria (25).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (10).jpg",
+      "wheat_septoria_blotch_blotch (113).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (12).jpg",
+      "wheat_septoria_blotch_blotch (87).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (14).jpg",
+      "wheat_septoria_blotch_blotch (69).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (18).jpg",
+      "wheat_septoria_blotch_blotch (41).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (30).jpg",
+      "wheat_septoria_blotch_blotch (96).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (32).jpg",
+      "wheat_septoria_blotch_blotch (68).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (33).jpg",
+      "wheat_septoria_blotch_blotch (79).jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0001.jpg",
+      "wheat_stem_rust_Bing_0111.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0002.jpg",
+      "wheat_stem_rust_Bing_0078.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0013.jpg",
+      "wheat_stem_rust_Google_0052.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0040.jpg",
+      "wheat_stem_rust_Google_0035.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0070.jpg",
+      "wheat_stem_rust_Google_0028.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0167.jpg",
+      "wheat_stem_rust_Bing_0247.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Baidu_0106.jpg",
+      "wheat_stripe_rust_Baidu_0196.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Baidu_0466.jpg",
+      "wheat_stripe_rust_Baidu_0484.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Baidu_0468.jpg",
+      "wheat_stripe_rust_Baidu_0487.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0002.jpg",
+      "wheat_stripe_rust_Google_0045.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0006.jpg",
+      "wheat_stripe_rust_Google_0029.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0029.jpg",
+      "wheat_stripe_rust_Bing_0081.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0031.jpg",
+      "wheat_stripe_rust_Bing_0173.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0037.jpg",
+      "wheat_stripe_rust_Bing_0095.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0039.jpg",
+      "wheat_stripe_rust_Bing_0096.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0048.jpg",
+      "wheat_stripe_rust_Bing_0122.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0055.jpg",
+      "wheat_stripe_rust_Bing_0137.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0063.jpg",
+      "wheat_stripe_rust_Bing_0240.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0145.jpg",
+      "wheat_stripe_rust_Google_0009.jpg"
+    ],
+    [
+      "zucchini_bacterial_wilt_Bing_0019.jpg",
+      "zucchini_bacterial_wilt_Google_0008.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0007.jpg",
+      "zucchini_powdery_mildew_Google_0187.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0281.jpg",
+      "zucchini_powdery_mildew_Bing_0321.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0282.jpg",
+      "zucchini_powdery_mildew_Bing_0322.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0283.jpg",
+      "zucchini_powdery_mildew_Bing_0324.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0289.jpg",
+      "zucchini_powdery_mildew_Bing_0330.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0297.jpg",
+      "zucchini_powdery_mildew_Bing_0337.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0298.jpg",
+      "zucchini_powdery_mildew_Bing_0341.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0336.jpg",
+      "zucchini_powdery_mildew_Bing_0357.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Google_0090.jpg",
+      "zucchini_powdery_mildew_Google_0114.jpg"
+    ]
+  ],
+  "class_count": 43,
+  "class_counts": [
+    {
+      "class_id": 0,
+      "class_name": "apple black rot",
+      "disease": "black rot",
+      "host": "apple",
+      "raw_test": 12,
+      "raw_train": 43,
+      "raw_val": 8,
+      "test": 12,
+      "train": 43,
+      "val": 8
+    },
+    {
+      "class_id": 1,
+      "class_name": "apple mosaic virus",
+      "disease": "mosaic virus",
+      "host": "apple",
+      "raw_test": 13,
+      "raw_train": 52,
+      "raw_val": 8,
+      "test": 13,
+      "train": 52,
+      "val": 8
+    },
+    {
+      "class_id": 2,
+      "class_name": "apple rust",
+      "disease": "rust",
+      "host": "apple",
+      "raw_test": 22,
+      "raw_train": 64,
+      "raw_val": 12,
+      "test": 22,
+      "train": 62,
+      "val": 12
+    },
+    {
+      "class_id": 3,
+      "class_name": "apple scab",
+      "disease": "scab",
+      "host": "apple",
+      "raw_test": 35,
+      "raw_train": 115,
+      "raw_val": 18,
+      "test": 35,
+      "train": 113,
+      "val": 18
+    },
+    {
+      "class_id": 4,
+      "class_name": "banana anthracnose",
+      "disease": "anthracnose",
+      "host": "banana",
+      "raw_test": 9,
+      "raw_train": 35,
+      "raw_val": 6,
+      "test": 9,
+      "train": 35,
+      "val": 6
+    },
+    {
+      "class_id": 5,
+      "class_name": "banana black leaf streak",
+      "disease": "black leaf streak",
+      "host": "banana",
+      "raw_test": 25,
+      "raw_train": 79,
+      "raw_val": 10,
+      "test": 25,
+      "train": 78,
+      "val": 9
+    },
+    {
+      "class_id": 6,
+      "class_name": "banana bunchy top",
+      "disease": "bunchy top",
+      "host": "banana",
+      "raw_test": 13,
+      "raw_train": 56,
+      "raw_val": 9,
+      "test": 13,
+      "train": 54,
+      "val": 9
+    },
+    {
+      "class_id": 7,
+      "class_name": "banana cigar end rot",
+      "disease": "cigar end rot",
+      "host": "banana",
+      "raw_test": 9,
+      "raw_train": 22,
+      "raw_val": 2,
+      "test": 9,
+      "train": 21,
+      "val": 2
+    },
+    {
+      "class_id": 8,
+      "class_name": "banana cordana leaf spot",
+      "disease": "cordana leaf spot",
+      "host": "banana",
+      "raw_test": 8,
+      "raw_train": 19,
+      "raw_val": 3,
+      "test": 8,
+      "train": 19,
+      "val": 2
+    },
+    {
+      "class_id": 9,
+      "class_name": "banana panama disease",
+      "disease": "panama disease",
+      "host": "banana",
+      "raw_test": 10,
+      "raw_train": 33,
+      "raw_val": 6,
+      "test": 10,
+      "train": 33,
+      "val": 6
+    },
+    {
+      "class_id": 10,
+      "class_name": "citrus canker",
+      "disease": "canker",
+      "host": "citrus",
+      "raw_test": 65,
+      "raw_train": 225,
+      "raw_val": 33,
+      "test": 65,
+      "train": 224,
+      "val": 33
+    },
+    {
+      "class_id": 11,
+      "class_name": "citrus greening disease",
+      "disease": "greening disease",
+      "host": "citrus",
+      "raw_test": 18,
+      "raw_train": 66,
+      "raw_val": 9,
+      "test": 18,
+      "train": 66,
+      "val": 9
+    },
+    {
+      "class_id": 12,
+      "class_name": "corn gray leaf spot",
+      "disease": "gray leaf spot",
+      "host": "corn",
+      "raw_test": 17,
+      "raw_train": 49,
+      "raw_val": 10,
+      "test": 17,
+      "train": 49,
+      "val": 10
+    },
+    {
+      "class_id": 13,
+      "class_name": "corn northern leaf blight",
+      "disease": "northern leaf blight",
+      "host": "corn",
+      "raw_test": 18,
+      "raw_train": 65,
+      "raw_val": 9,
+      "test": 18,
+      "train": 65,
+      "val": 9
+    },
+    {
+      "class_id": 14,
+      "class_name": "corn rust",
+      "disease": "rust",
+      "host": "corn",
+      "raw_test": 23,
+      "raw_train": 84,
+      "raw_val": 13,
+      "test": 23,
+      "train": 84,
+      "val": 13
+    },
+    {
+      "class_id": 15,
+      "class_name": "corn smut",
+      "disease": "smut",
+      "host": "corn",
+      "raw_test": 26,
+      "raw_train": 91,
+      "raw_val": 14,
+      "test": 26,
+      "train": 91,
+      "val": 14
+    },
+    {
+      "class_id": 16,
+      "class_name": "potato early blight",
+      "disease": "early blight",
+      "host": "potato",
+      "raw_test": 9,
+      "raw_train": 50,
+      "raw_val": 9,
+      "test": 9,
+      "train": 44,
+      "val": 7
+    },
+    {
+      "class_id": 17,
+      "class_name": "potato late blight",
+      "disease": "late blight",
+      "host": "potato",
+      "raw_test": 18,
+      "raw_train": 53,
+      "raw_val": 7,
+      "test": 18,
+      "train": 51,
+      "val": 7
+    },
+    {
+      "class_id": 18,
+      "class_name": "soybean bacterial blight",
+      "disease": "bacterial blight",
+      "host": "soybean",
+      "raw_test": 14,
+      "raw_train": 41,
+      "raw_val": 6,
+      "test": 13,
+      "train": 39,
+      "val": 5
+    },
+    {
+      "class_id": 19,
+      "class_name": "soybean brown spot",
+      "disease": "brown spot",
+      "host": "soybean",
+      "raw_test": 10,
+      "raw_train": 42,
+      "raw_val": 3,
+      "test": 10,
+      "train": 36,
+      "val": 2
+    },
+    {
+      "class_id": 20,
+      "class_name": "soybean downy mildew",
+      "disease": "downy mildew",
+      "host": "soybean",
+      "raw_test": 14,
+      "raw_train": 56,
+      "raw_val": 6,
+      "test": 14,
+      "train": 53,
+      "val": 6
+    },
+    {
+      "class_id": 21,
+      "class_name": "soybean frog eye leaf spot",
+      "disease": "frog eye leaf spot",
+      "host": "soybean",
+      "raw_test": 29,
+      "raw_train": 111,
+      "raw_val": 13,
+      "test": 28,
+      "train": 108,
+      "val": 13
+    },
+    {
+      "class_id": 22,
+      "class_name": "soybean mosaic",
+      "disease": "mosaic",
+      "host": "soybean",
+      "raw_test": 17,
+      "raw_train": 61,
+      "raw_val": 11,
+      "test": 17,
+      "train": 60,
+      "val": 11
+    },
+    {
+      "class_id": 23,
+      "class_name": "soybean rust",
+      "disease": "rust",
+      "host": "soybean",
+      "raw_test": 14,
+      "raw_train": 45,
+      "raw_val": 7,
+      "test": 14,
+      "train": 45,
+      "val": 7
+    },
+    {
+      "class_id": 24,
+      "class_name": "tomato bacterial leaf spot",
+      "disease": "bacterial leaf spot",
+      "host": "tomato",
+      "raw_test": 17,
+      "raw_train": 64,
+      "raw_val": 9,
+      "test": 16,
+      "train": 62,
+      "val": 8
+    },
+    {
+      "class_id": 25,
+      "class_name": "tomato early blight",
+      "disease": "early blight",
+      "host": "tomato",
+      "raw_test": 34,
+      "raw_train": 103,
+      "raw_val": 16,
+      "test": 32,
+      "train": 97,
+      "val": 16
+    },
+    {
+      "class_id": 26,
+      "class_name": "tomato late blight",
+      "disease": "late blight",
+      "host": "tomato",
+      "raw_test": 19,
+      "raw_train": 84,
+      "raw_val": 14,
+      "test": 19,
+      "train": 84,
+      "val": 14
+    },
+    {
+      "class_id": 27,
+      "class_name": "tomato leaf mold",
+      "disease": "leaf mold",
+      "host": "tomato",
+      "raw_test": 18,
+      "raw_train": 71,
+      "raw_val": 13,
+      "test": 18,
+      "train": 71,
+      "val": 13
+    },
+    {
+      "class_id": 28,
+      "class_name": "tomato mosaic virus",
+      "disease": "mosaic virus",
+      "host": "tomato",
+      "raw_test": 9,
+      "raw_train": 29,
+      "raw_val": 5,
+      "test": 8,
+      "train": 27,
+      "val": 4
+    },
+    {
+      "class_id": 29,
+      "class_name": "tomato septoria leaf spot",
+      "disease": "septoria leaf spot",
+      "host": "tomato",
+      "raw_test": 20,
+      "raw_train": 66,
+      "raw_val": 13,
+      "test": 18,
+      "train": 62,
+      "val": 13
+    },
+    {
+      "class_id": 30,
+      "class_name": "tomato yellow leaf curl virus",
+      "disease": "yellow leaf curl virus",
+      "host": "tomato",
+      "raw_test": 16,
+      "raw_train": 43,
+      "raw_val": 4,
+      "test": 14,
+      "train": 41,
+      "val": 4
+    },
+    {
+      "class_id": 31,
+      "class_name": "wheat bacterial leaf streak (black chaff)",
+      "disease": "bacterial leaf streak (black chaff)",
+      "host": "wheat",
+      "raw_test": 19,
+      "raw_train": 53,
+      "raw_val": 11,
+      "test": 18,
+      "train": 51,
+      "val": 10
+    },
+    {
+      "class_id": 32,
+      "class_name": "wheat head scab",
+      "disease": "head scab",
+      "host": "wheat",
+      "raw_test": 44,
+      "raw_train": 161,
+      "raw_val": 25,
+      "test": 44,
+      "train": 147,
+      "val": 23
+    },
+    {
+      "class_id": 33,
+      "class_name": "wheat leaf rust",
+      "disease": "leaf rust",
+      "host": "wheat",
+      "raw_test": 15,
+      "raw_train": 53,
+      "raw_val": 7,
+      "test": 14,
+      "train": 49,
+      "val": 7
+    },
+    {
+      "class_id": 34,
+      "class_name": "wheat loose smut",
+      "disease": "loose smut",
+      "host": "wheat",
+      "raw_test": 25,
+      "raw_train": 101,
+      "raw_val": 15,
+      "test": 25,
+      "train": 97,
+      "val": 15
+    },
+    {
+      "class_id": 35,
+      "class_name": "wheat powdery mildew",
+      "disease": "powdery mildew",
+      "host": "wheat",
+      "raw_test": 35,
+      "raw_train": 119,
+      "raw_val": 24,
+      "test": 35,
+      "train": 118,
+      "val": 24
+    },
+    {
+      "class_id": 36,
+      "class_name": "wheat septoria blotch",
+      "disease": "septoria blotch",
+      "host": "wheat",
+      "raw_test": 28,
+      "raw_train": 95,
+      "raw_val": 19,
+      "test": 26,
+      "train": 85,
+      "val": 17
+    },
+    {
+      "class_id": 37,
+      "class_name": "wheat stem rust",
+      "disease": "stem rust",
+      "host": "wheat",
+      "raw_test": 22,
+      "raw_train": 56,
+      "raw_val": 11,
+      "test": 22,
+      "train": 52,
+      "val": 11
+    },
+    {
+      "class_id": 38,
+      "class_name": "wheat stripe rust",
+      "disease": "stripe rust",
+      "host": "wheat",
+      "raw_test": 43,
+      "raw_train": 160,
+      "raw_val": 25,
+      "test": 43,
+      "train": 150,
+      "val": 24
+    },
+    {
+      "class_id": 39,
+      "class_name": "zucchini bacterial wilt",
+      "disease": "bacterial wilt",
+      "host": "zucchini",
+      "raw_test": 12,
+      "raw_train": 38,
+      "raw_val": 7,
+      "test": 12,
+      "train": 37,
+      "val": 7
+    },
+    {
+      "class_id": 40,
+      "class_name": "zucchini downy mildew",
+      "disease": "downy mildew",
+      "host": "zucchini",
+      "raw_test": 5,
+      "raw_train": 25,
+      "raw_val": 3,
+      "test": 5,
+      "train": 25,
+      "val": 3
+    },
+    {
+      "class_id": 41,
+      "class_name": "zucchini powdery mildew",
+      "disease": "powdery mildew",
+      "host": "zucchini",
+      "raw_test": 27,
+      "raw_train": 90,
+      "raw_val": 16,
+      "test": 27,
+      "train": 87,
+      "val": 15
+    },
+    {
+      "class_id": 42,
+      "class_name": "zucchini yellow mosaic virus",
+      "disease": "yellow mosaic virus",
+      "host": "zucchini",
+      "raw_test": 11,
+      "raw_train": 39,
+      "raw_val": 6,
+      "test": 11,
+      "train": 39,
+      "val": 6
+    }
+  ],
+  "classes_without_training_support": [],
+  "conflicting_label_group_count": 34,
+  "cross_partition_duplicate_group_count": 73,
+  "duplicate_groups": [
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "apple_rust_162.jpg",
+        "apple_scab_76.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "apple_rust_78.jpg",
+        "apple_scab_65.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_anthracnose_Bing_0023.jpg",
+        "banana_anthracnose_Bing_0075.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_anthracnose_Bing_0065.jpg",
+        "banana_anthracnose_Bing_0300.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_black_leaf_streak_Bing_0005.jpg",
+        "banana_black_leaf_streak_banana black sigatoka (30).jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_black_leaf_streak_Bing_0015.jpg",
+        "banana_black_leaf_streak_banana black sigatoka (28).jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_black_leaf_streak_Bing_0026.jpg",
+        "banana_black_leaf_streak_banana black sigatoka (52).jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_black_leaf_streak_Bing_0046.jpg",
+        "banana_black_leaf_streak_banana black sigatoka (7).jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_black_leaf_streak_Bing_0056.jpg",
+        "banana_black_leaf_streak_banana black sigatoka (9).jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "banana_black_leaf_streak_Bing_0165.jpg",
+        "banana_cordana_leaf_spot_Bing_0097.jpg"
+      ],
+      "partitions": [
+        "val"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_bunchy_top_Bing_0026.jpg",
+        "banana_bunchy_top_Bing_0247.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_bunchy_top_Bing_0045.jpg",
+        "banana_bunchy_top_Google_0031.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_bunchy_top_Bing_0122.jpg",
+        "banana_bunchy_top_Bing_0245.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_bunchy_top_Bing_0141.jpg",
+        "banana_bunchy_top_Bing_0347.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_bunchy_top_Bing_0152.jpg",
+        "banana_bunchy_top_Bing_0189.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_bunchy_top_Bing_0242.jpg",
+        "banana_bunchy_top_Bing_0345.jpg"
+      ],
+      "partitions": [
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_cigar_end_rot_Bing_0002.jpg",
+        "banana_cigar_end_rot_Google_0010.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_cigar_end_rot_Bing_0011.jpg",
+        "banana_cigar_end_rot_Google_0035.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "banana_cordana_leaf_spot_Bing_0005.jpg",
+        "banana_cordana_leaf_spot_Google_0014.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "citrus_canker_276.jpg",
+        "citrus_canker_279.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "citrus_canker_306.jpg",
+        "citrus_canker_308.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "potato_early_blight_100.jpg",
+        "potato_early_blight_31.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_41.jpg",
+        "tomato_early_blight_246.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_55.jpg",
+        "potato_late_blight_10.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_google_0005.jpg",
+        "tomato_early_blight_google_0044.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_google_0055.jpg",
+        "tomato_early_blight_google_0120.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_google_0100.jpg",
+        "tomato_early_blight_google_0041.jpg"
+      ],
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_google_0116.jpg",
+        "tomato_early_blight_google_0271.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_google_0200.jpg",
+        "tomato_early_blight_google_0343.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "potato_early_blight_google_0284.jpg",
+        "potato_late_blight_google_0035.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "soybean_bacterial_blight_Bing_0000.jpg",
+        "soybean_brown_spot_Bing_0051.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "soybean_bacterial_blight_Bing_0103.jpg",
+        "soybean_brown_spot_Bing_0049.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "soybean_bacterial_blight_Bing_0105.jpg",
+        "soybean_brown_spot_Bing_0046.jpg",
+        "soybean_brown_spot_Bing_0070.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "soybean_bacterial_blight_Bing_0119.jpg",
+        "soybean_brown_spot_Bing_0041.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "soybean_brown_spot_Baidu_0031.jpg",
+        "soybean_frog_eye_leaf_spot_Baidu_0012.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_brown_spot_Bing_0025.jpg",
+        "soybean_brown_spot_Bing_0042.jpg"
+      ],
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_brown_spot_Bing_0129.jpg",
+        "soybean_brown_spot_Bing_0161.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_brown_spot_Bing_0132.jpg",
+        "soybean_brown_spot_Bing_0160.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_brown_spot_Bing_0241.jpg",
+        "soybean_brown_spot_Bing_0261.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_downy_mildew_Bing_0020.jpg",
+        "soybean_downy_mildew_Google_0023.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_downy_mildew_Bing_0071.jpg",
+        "soybean_downy_mildew_Google_0090.jpg",
+        "soybean_downy_mildew_Google_0127.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_downy_mildew_Bing_0076.jpg",
+        "soybean_downy_mildew_Google_0061.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0004.jpg",
+        "soybean_frog_eye_leaf_spot_Bing_0039.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0018.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0004.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0046.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0018.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0089.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0218.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0091.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0149.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0093.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0284.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0172.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0327.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0178.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0015.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_frog_eye_leaf_spot_Bing_0184.jpg",
+        "soybean_frog_eye_leaf_spot_Google_0213.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_mosaic_Bing_0070.jpg",
+        "soybean_mosaic_Google_0090.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "soybean_rust_Bing_0098.jpg",
+        "soybean_rust_Google_0010.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_bacterial_leaf_spot_28.jpg",
+        "tomato_septoria_leaf_spot_6.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_bacterial_leaf_spot_google_0017.jpg",
+        "tomato_septoria_leaf_spot_google_0113.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_bacterial_leaf_spot_google_0091.jpg",
+        "tomato_septoria_leaf_spot_google_0204.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_bacterial_leaf_spot_google_0163.jpg",
+        "tomato_septoria_leaf_spot_google_0052.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_early_blight_google_0177.jpg",
+        "tomato_septoria_leaf_spot_google_0081.jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_early_blight_google_0260.jpg",
+        "tomato_septoria_leaf_spot_google_0205.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_mosaic_virus_1.jpg",
+        "tomato_yellow_leaf_curl_virus_11.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_mosaic_virus_13.jpg",
+        "tomato_yellow_leaf_curl_virus_4.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_mosaic_virus_143.jpg",
+        "tomato_yellow_leaf_curl_virus_40.jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "tomato_mosaic_virus_2.jpg",
+        "tomato_yellow_leaf_curl_virus_1.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0002.jpg",
+        "wheat_septoria_blotch_blotch (23).jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.jpg",
+        "wheat_septoria_blotch_blotch (100).jpg",
+        "wheat_septoria_blotch_blotch (22).jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_bacterial_leaf_streak_(black_chaff)_Google_0141.jpg",
+        "wheat_septoria_blotch_Google_0212.jpg"
+      ],
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_bacterial_leaf_streak_(black_chaff)_Google_0363.jpg",
+        "wheat_septoria_blotch_Google_0174.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0065.jpg",
+        "wheat_head_scab_Baidu_0291.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0085.jpg",
+        "wheat_head_scab_Baidu_0298.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0091.jpg",
+        "wheat_head_scab_Baidu_0094.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0092.jpg",
+        "wheat_head_scab_Baidu_0095.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0131.jpg",
+        "wheat_head_scab_Baidu_0364.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0137.jpg",
+        "wheat_head_scab_Baidu_0297.jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0192.jpg",
+        "wheat_head_scab_Baidu_0289.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0194.jpg",
+        "wheat_head_scab_Baidu_0296.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0197.jpg",
+        "wheat_head_scab_Baidu_0303.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0202.jpg",
+        "wheat_head_scab_Baidu_0310.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0215.jpg",
+        "wheat_head_scab_Baidu_0322.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0231.jpg",
+        "wheat_head_scab_Baidu_0344.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0247.jpg",
+        "wheat_head_scab_Baidu_0368.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0254.jpg",
+        "wheat_head_scab_Baidu_0380.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0257.jpg",
+        "wheat_head_scab_Baidu_0383.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0271.jpg",
+        "wheat_head_scab_Baidu_0394.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0276.jpg",
+        "wheat_head_scab_Baidu_0399.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0281.jpg",
+        "wheat_head_scab_Baidu_0403.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Baidu_0282.jpg",
+        "wheat_head_scab_Baidu_0404.jpg"
+      ],
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0008.jpg",
+        "wheat_head_scab_Bing_0202.jpg",
+        "wheat_head_scab_Google_0259.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0014.jpg",
+        "wheat_head_scab_Bing_0206.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0023.jpg",
+        "wheat_head_scab_Bing_0156.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0036.jpg",
+        "wheat_head_scab_Bing_0144.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0040.jpg",
+        "wheat_head_scab_Bing_0229.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0043.jpg",
+        "wheat_head_scab_Bing_0109.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0067.jpg",
+        "wheat_head_scab_Bing_0132.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0100.jpg",
+        "wheat_head_scab_Google_0105.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0145.jpg",
+        "wheat_head_scab_Google_0083.jpg"
+      ],
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0175.jpg",
+        "wheat_head_scab_Google_0196.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_head_scab_Bing_0219.jpg",
+        "wheat_head_scab_Google_0229.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_leaf_rust_Bing_0001.jpg",
+        "wheat_leaf_rust_Google_0000.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_leaf_rust_Bing_0009.jpg",
+        "wheat_stripe_rust_Bing_0028.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_leaf_rust_Google_0066.jpg",
+        "wheat_stripe_rust_Google_0147.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_leaf_rust_Google_0355.jpg",
+        "wheat_stripe_rust_Bing_0247.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": true,
+      "image_ids": [
+        "wheat_leaf_rust_Google_0374.jpg",
+        "wheat_stripe_rust_Google_0123.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": null
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0008.jpg",
+        "wheat_loose_smut_Bing_0104.jpg",
+        "wheat_loose_smut_Bing_0129.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0014.jpg",
+        "wheat_loose_smut_Google_0002.jpg"
+      ],
+      "partitions": [
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0015.jpg",
+        "wheat_loose_smut_Google_0041.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0023.jpg",
+        "wheat_loose_smut_Bing_0192.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0043.jpg",
+        "wheat_loose_smut_Bing_0169.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0079.jpg",
+        "wheat_loose_smut_Bing_0100.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0091.jpg",
+        "wheat_loose_smut_Google_0132.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0111.jpg",
+        "wheat_loose_smut_Bing_0145.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0176.jpg",
+        "wheat_loose_smut_Bing_0203.jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0200.jpg",
+        "wheat_loose_smut_Bing_0228.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0224.jpg",
+        "wheat_loose_smut_Google_0065.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0236.jpg",
+        "wheat_loose_smut_Bing_0268.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_loose_smut_Bing_0321.jpg",
+        "wheat_loose_smut_Bing_0384.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_powdery_mildew_Bing_0059.jpg",
+        "wheat_powdery_mildew_Bing_0163.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_powdery_mildew_Bing_0066.jpg",
+        "wheat_powdery_mildew_Google_0012.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_powdery_mildew_Bing_0090.jpg",
+        "wheat_powdery_mildew_Google_0163.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Bing_0017.jpg",
+        "wheat_septoria_blotch_blotch (70).jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Bing_0045.jpg",
+        "wheat_septoria_blotch_blotch (105).jpg"
+      ],
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Google_0005.jpg",
+        "wheat_septoria_blotch_google_septoria (1).jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Google_0016.jpg",
+        "wheat_septoria_blotch_google_septoria (6).jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Google_0058.jpg",
+        "wheat_septoria_blotch_google_septoria (10).jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Google_0206.jpg",
+        "wheat_septoria_blotch_google_septoria (13).jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Google_0309.jpg",
+        "wheat_septoria_blotch_google_septoria (21).jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_Google_0338.jpg",
+        "wheat_septoria_blotch_google_septoria (25).jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_blotch (10).jpg",
+        "wheat_septoria_blotch_blotch (113).jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_blotch (12).jpg",
+        "wheat_septoria_blotch_blotch (87).jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_blotch (14).jpg",
+        "wheat_septoria_blotch_blotch (69).jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_blotch (18).jpg",
+        "wheat_septoria_blotch_blotch (41).jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_blotch (30).jpg",
+        "wheat_septoria_blotch_blotch (96).jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_blotch (32).jpg",
+        "wheat_septoria_blotch_blotch (68).jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_septoria_blotch_blotch (33).jpg",
+        "wheat_septoria_blotch_blotch (79).jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stem_rust_Bing_0001.jpg",
+        "wheat_stem_rust_Bing_0111.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stem_rust_Bing_0002.jpg",
+        "wheat_stem_rust_Bing_0078.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stem_rust_Bing_0013.jpg",
+        "wheat_stem_rust_Google_0052.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stem_rust_Bing_0040.jpg",
+        "wheat_stem_rust_Google_0035.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stem_rust_Bing_0070.jpg",
+        "wheat_stem_rust_Google_0028.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stem_rust_Bing_0167.jpg",
+        "wheat_stem_rust_Bing_0247.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Baidu_0106.jpg",
+        "wheat_stripe_rust_Baidu_0196.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Baidu_0466.jpg",
+        "wheat_stripe_rust_Baidu_0484.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Baidu_0468.jpg",
+        "wheat_stripe_rust_Baidu_0487.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0002.jpg",
+        "wheat_stripe_rust_Google_0045.jpg"
+      ],
+      "partitions": [
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0006.jpg",
+        "wheat_stripe_rust_Google_0029.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0029.jpg",
+        "wheat_stripe_rust_Bing_0081.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0031.jpg",
+        "wheat_stripe_rust_Bing_0173.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0037.jpg",
+        "wheat_stripe_rust_Bing_0095.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0039.jpg",
+        "wheat_stripe_rust_Bing_0096.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0048.jpg",
+        "wheat_stripe_rust_Bing_0122.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0055.jpg",
+        "wheat_stripe_rust_Bing_0137.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0063.jpg",
+        "wheat_stripe_rust_Bing_0240.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "wheat_stripe_rust_Bing_0145.jpg",
+        "wheat_stripe_rust_Google_0009.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_bacterial_wilt_Bing_0019.jpg",
+        "zucchini_bacterial_wilt_Google_0008.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0007.jpg",
+        "zucchini_powdery_mildew_Google_0187.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0281.jpg",
+        "zucchini_powdery_mildew_Bing_0321.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0282.jpg",
+        "zucchini_powdery_mildew_Bing_0322.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0283.jpg",
+        "zucchini_powdery_mildew_Bing_0324.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0289.jpg",
+        "zucchini_powdery_mildew_Bing_0330.jpg"
+      ],
+      "partitions": [
+        "val",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0297.jpg",
+        "zucchini_powdery_mildew_Bing_0337.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0298.jpg",
+        "zucchini_powdery_mildew_Bing_0341.jpg"
+      ],
+      "partitions": [
+        "train"
+      ],
+      "retained_partition": "train"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Bing_0336.jpg",
+        "zucchini_powdery_mildew_Bing_0357.jpg"
+      ],
+      "partitions": [
+        "train",
+        "test"
+      ],
+      "retained_partition": "test"
+    },
+    {
+      "conflicting_labels": false,
+      "image_ids": [
+        "zucchini_powdery_mildew_Google_0090.jpg",
+        "zucchini_powdery_mildew_Google_0114.jpg"
+      ],
+      "partitions": [
+        "train",
+        "val"
+      ],
+      "retained_partition": "val"
+    }
+  ],
+  "duplicate_policy": "Group equal decoded RGB pixels or equal file bytes. Exclude every member of a group with conflicting class labels. Otherwise retain the original highest-priority partition (test > val > train), excluding copies in lower partitions. Keep same-label copies within that one partition. Never move images.",
+  "excluded_count": 130,
+  "exclusion_reason_counts": {
+    "conflicting_duplicate_labels": 70,
+    "cross_partition_duplicate": 60
+  },
+  "exclusions": [
+    {
+      "class_id": 2,
+      "image_id": "apple_rust_162.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 2,
+      "image_id": "apple_rust_78.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 3,
+      "image_id": "apple_scab_65.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 3,
+      "image_id": "apple_scab_76.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 5,
+      "image_id": "banana_black_leaf_streak_Bing_0046.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 5,
+      "image_id": "banana_black_leaf_streak_Bing_0165.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 6,
+      "image_id": "banana_bunchy_top_Bing_0189.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 6,
+      "image_id": "banana_bunchy_top_Bing_0245.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 7,
+      "image_id": "banana_cigar_end_rot_Google_0010.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 8,
+      "image_id": "banana_cordana_leaf_spot_Bing_0097.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 10,
+      "image_id": "citrus_canker_279.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_41.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_55.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_google_0005.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_google_0055.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_google_0100.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_google_0116.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_google_0200.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 16,
+      "image_id": "potato_early_blight_google_0284.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 17,
+      "image_id": "potato_late_blight_10.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 17,
+      "image_id": "potato_late_blight_google_0035.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 18,
+      "image_id": "soybean_bacterial_blight_Bing_0000.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 18,
+      "image_id": "soybean_bacterial_blight_Bing_0103.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 18,
+      "image_id": "soybean_bacterial_blight_Bing_0105.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 18,
+      "image_id": "soybean_bacterial_blight_Bing_0119.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 19,
+      "image_id": "soybean_brown_spot_Baidu_0031.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 19,
+      "image_id": "soybean_brown_spot_Bing_0041.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 19,
+      "image_id": "soybean_brown_spot_Bing_0042.jpg",
+      "partition": "val",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 19,
+      "image_id": "soybean_brown_spot_Bing_0046.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 19,
+      "image_id": "soybean_brown_spot_Bing_0049.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 19,
+      "image_id": "soybean_brown_spot_Bing_0051.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 19,
+      "image_id": "soybean_brown_spot_Bing_0070.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 20,
+      "image_id": "soybean_downy_mildew_Bing_0071.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 20,
+      "image_id": "soybean_downy_mildew_Bing_0076.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 20,
+      "image_id": "soybean_downy_mildew_Google_0090.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 21,
+      "image_id": "soybean_frog_eye_leaf_spot_Baidu_0012.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 21,
+      "image_id": "soybean_frog_eye_leaf_spot_Bing_0018.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 21,
+      "image_id": "soybean_frog_eye_leaf_spot_Bing_0039.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 21,
+      "image_id": "soybean_frog_eye_leaf_spot_Google_0218.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 22,
+      "image_id": "soybean_mosaic_Google_0090.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 24,
+      "image_id": "tomato_bacterial_leaf_spot_28.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 24,
+      "image_id": "tomato_bacterial_leaf_spot_google_0017.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 24,
+      "image_id": "tomato_bacterial_leaf_spot_google_0091.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 24,
+      "image_id": "tomato_bacterial_leaf_spot_google_0163.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_246.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_google_0041.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_google_0044.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_google_0120.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_google_0177.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_google_0260.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_google_0271.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 25,
+      "image_id": "tomato_early_blight_google_0343.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 28,
+      "image_id": "tomato_mosaic_virus_1.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 28,
+      "image_id": "tomato_mosaic_virus_13.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 28,
+      "image_id": "tomato_mosaic_virus_143.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 28,
+      "image_id": "tomato_mosaic_virus_2.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 29,
+      "image_id": "tomato_septoria_leaf_spot_6.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 29,
+      "image_id": "tomato_septoria_leaf_spot_google_0052.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 29,
+      "image_id": "tomato_septoria_leaf_spot_google_0081.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 29,
+      "image_id": "tomato_septoria_leaf_spot_google_0113.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 29,
+      "image_id": "tomato_septoria_leaf_spot_google_0204.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 29,
+      "image_id": "tomato_septoria_leaf_spot_google_0205.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 30,
+      "image_id": "tomato_yellow_leaf_curl_virus_1.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 30,
+      "image_id": "tomato_yellow_leaf_curl_virus_11.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 30,
+      "image_id": "tomato_yellow_leaf_curl_virus_4.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 30,
+      "image_id": "tomato_yellow_leaf_curl_virus_40.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 31,
+      "image_id": "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0002.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 31,
+      "image_id": "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 31,
+      "image_id": "wheat_bacterial_leaf_streak_(black_chaff)_Google_0141.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 31,
+      "image_id": "wheat_bacterial_leaf_streak_(black_chaff)_Google_0363.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0085.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0202.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0247.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0271.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0282.jpg",
+      "partition": "val",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0291.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0344.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Baidu_0403.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Bing_0008.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Bing_0014.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Bing_0109.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Bing_0145.jpg",
+      "partition": "val",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Bing_0156.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Bing_0202.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Bing_0229.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 32,
+      "image_id": "wheat_head_scab_Google_0229.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 33,
+      "image_id": "wheat_leaf_rust_Bing_0001.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 33,
+      "image_id": "wheat_leaf_rust_Bing_0009.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 33,
+      "image_id": "wheat_leaf_rust_Google_0066.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 33,
+      "image_id": "wheat_leaf_rust_Google_0355.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 33,
+      "image_id": "wheat_leaf_rust_Google_0374.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 34,
+      "image_id": "wheat_loose_smut_Bing_0104.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 34,
+      "image_id": "wheat_loose_smut_Bing_0129.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 34,
+      "image_id": "wheat_loose_smut_Bing_0169.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 34,
+      "image_id": "wheat_loose_smut_Bing_0224.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 35,
+      "image_id": "wheat_powdery_mildew_Bing_0059.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_Google_0174.jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_Google_0212.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_Google_0338.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_blotch (100).jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_blotch (105).jpg",
+      "partition": "val",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_blotch (14).jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_blotch (22).jpg",
+      "partition": "test",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_blotch (23).jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_blotch (33).jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_blotch (41).jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_google_septoria (10).jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_google_septoria (13).jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_google_septoria (21).jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 36,
+      "image_id": "wheat_septoria_blotch_google_septoria (6).jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 37,
+      "image_id": "wheat_stem_rust_Bing_0078.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 37,
+      "image_id": "wheat_stem_rust_Bing_0167.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 37,
+      "image_id": "wheat_stem_rust_Google_0028.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 37,
+      "image_id": "wheat_stem_rust_Google_0035.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Baidu_0196.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Baidu_0466.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Bing_0006.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Bing_0028.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Bing_0031.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Bing_0055.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Bing_0095.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Bing_0240.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Bing_0247.jpg",
+      "partition": "val",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Google_0123.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 38,
+      "image_id": "wheat_stripe_rust_Google_0147.jpg",
+      "partition": "train",
+      "reason": "conflicting_duplicate_labels"
+    },
+    {
+      "class_id": 39,
+      "image_id": "zucchini_bacterial_wilt_Google_0008.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 41,
+      "image_id": "zucchini_powdery_mildew_Bing_0297.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 41,
+      "image_id": "zucchini_powdery_mildew_Bing_0330.jpg",
+      "partition": "val",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 41,
+      "image_id": "zucchini_powdery_mildew_Bing_0357.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    },
+    {
+      "class_id": 41,
+      "image_id": "zucchini_powdery_mildew_Google_0090.jpg",
+      "partition": "train",
+      "reason": "cross_partition_duplicate"
+    }
+  ],
+  "full_dataset_metadata_count": 7774,
+  "hash_definition": "SHA256 of file bytes; SHA256 of big-endian uint32 width/height followed by EXIF-transposed RGB uint8 pixels",
+  "hosts": [
+    "apple",
+    "banana",
+    "citrus",
+    "corn",
+    "potato",
+    "soybean",
+    "tomato",
+    "wheat",
+    "zucchini"
+  ],
+  "missing_mask_count": 0,
+  "near_duplicate_limitation": "Perceptual, cropped, resized and recompressed near-duplicates are not resolved by exact byte/pixel hashing; residual leakage is possible.",
+  "pixel_duplicate_groups": [
+    [
+      "apple_rust_162.jpg",
+      "apple_scab_76.jpg"
+    ],
+    [
+      "apple_rust_78.jpg",
+      "apple_scab_65.jpg"
+    ],
+    [
+      "banana_anthracnose_Bing_0023.jpg",
+      "banana_anthracnose_Bing_0075.jpg"
+    ],
+    [
+      "banana_anthracnose_Bing_0065.jpg",
+      "banana_anthracnose_Bing_0300.jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0005.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (30).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0015.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (28).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0026.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (52).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0046.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (7).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0056.jpg",
+      "banana_black_leaf_streak_banana black sigatoka (9).jpg"
+    ],
+    [
+      "banana_black_leaf_streak_Bing_0165.jpg",
+      "banana_cordana_leaf_spot_Bing_0097.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0026.jpg",
+      "banana_bunchy_top_Bing_0247.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0045.jpg",
+      "banana_bunchy_top_Google_0031.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0122.jpg",
+      "banana_bunchy_top_Bing_0245.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0141.jpg",
+      "banana_bunchy_top_Bing_0347.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0152.jpg",
+      "banana_bunchy_top_Bing_0189.jpg"
+    ],
+    [
+      "banana_bunchy_top_Bing_0242.jpg",
+      "banana_bunchy_top_Bing_0345.jpg"
+    ],
+    [
+      "banana_cigar_end_rot_Bing_0002.jpg",
+      "banana_cigar_end_rot_Google_0010.jpg"
+    ],
+    [
+      "banana_cigar_end_rot_Bing_0011.jpg",
+      "banana_cigar_end_rot_Google_0035.jpg"
+    ],
+    [
+      "banana_cordana_leaf_spot_Bing_0005.jpg",
+      "banana_cordana_leaf_spot_Google_0014.jpg"
+    ],
+    [
+      "citrus_canker_276.jpg",
+      "citrus_canker_279.jpg"
+    ],
+    [
+      "citrus_canker_306.jpg",
+      "citrus_canker_308.jpg"
+    ],
+    [
+      "potato_early_blight_100.jpg",
+      "potato_early_blight_31.jpg"
+    ],
+    [
+      "potato_early_blight_41.jpg",
+      "tomato_early_blight_246.jpg"
+    ],
+    [
+      "potato_early_blight_55.jpg",
+      "potato_late_blight_10.jpg"
+    ],
+    [
+      "potato_early_blight_google_0005.jpg",
+      "tomato_early_blight_google_0044.jpg"
+    ],
+    [
+      "potato_early_blight_google_0055.jpg",
+      "tomato_early_blight_google_0120.jpg"
+    ],
+    [
+      "potato_early_blight_google_0100.jpg",
+      "tomato_early_blight_google_0041.jpg"
+    ],
+    [
+      "potato_early_blight_google_0116.jpg",
+      "tomato_early_blight_google_0271.jpg"
+    ],
+    [
+      "potato_early_blight_google_0200.jpg",
+      "tomato_early_blight_google_0343.jpg"
+    ],
+    [
+      "potato_early_blight_google_0284.jpg",
+      "potato_late_blight_google_0035.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0000.jpg",
+      "soybean_brown_spot_Bing_0051.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0103.jpg",
+      "soybean_brown_spot_Bing_0049.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0105.jpg",
+      "soybean_brown_spot_Bing_0046.jpg",
+      "soybean_brown_spot_Bing_0070.jpg"
+    ],
+    [
+      "soybean_bacterial_blight_Bing_0119.jpg",
+      "soybean_brown_spot_Bing_0041.jpg"
+    ],
+    [
+      "soybean_brown_spot_Baidu_0031.jpg",
+      "soybean_frog_eye_leaf_spot_Baidu_0012.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0025.jpg",
+      "soybean_brown_spot_Bing_0042.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0129.jpg",
+      "soybean_brown_spot_Bing_0161.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0132.jpg",
+      "soybean_brown_spot_Bing_0160.jpg"
+    ],
+    [
+      "soybean_brown_spot_Bing_0241.jpg",
+      "soybean_brown_spot_Bing_0261.jpg"
+    ],
+    [
+      "soybean_downy_mildew_Bing_0020.jpg",
+      "soybean_downy_mildew_Google_0023.jpg"
+    ],
+    [
+      "soybean_downy_mildew_Bing_0071.jpg",
+      "soybean_downy_mildew_Google_0090.jpg",
+      "soybean_downy_mildew_Google_0127.jpg"
+    ],
+    [
+      "soybean_downy_mildew_Bing_0076.jpg",
+      "soybean_downy_mildew_Google_0061.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0004.jpg",
+      "soybean_frog_eye_leaf_spot_Bing_0039.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0018.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0004.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0046.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0018.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0089.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0218.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0091.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0149.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0093.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0284.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0172.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0327.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0178.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0015.jpg"
+    ],
+    [
+      "soybean_frog_eye_leaf_spot_Bing_0184.jpg",
+      "soybean_frog_eye_leaf_spot_Google_0213.jpg"
+    ],
+    [
+      "soybean_mosaic_Bing_0070.jpg",
+      "soybean_mosaic_Google_0090.jpg"
+    ],
+    [
+      "soybean_rust_Bing_0098.jpg",
+      "soybean_rust_Google_0010.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_28.jpg",
+      "tomato_septoria_leaf_spot_6.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_google_0017.jpg",
+      "tomato_septoria_leaf_spot_google_0113.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_google_0091.jpg",
+      "tomato_septoria_leaf_spot_google_0204.jpg"
+    ],
+    [
+      "tomato_bacterial_leaf_spot_google_0163.jpg",
+      "tomato_septoria_leaf_spot_google_0052.jpg"
+    ],
+    [
+      "tomato_early_blight_google_0177.jpg",
+      "tomato_septoria_leaf_spot_google_0081.jpg"
+    ],
+    [
+      "tomato_early_blight_google_0260.jpg",
+      "tomato_septoria_leaf_spot_google_0205.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_1.jpg",
+      "tomato_yellow_leaf_curl_virus_11.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_13.jpg",
+      "tomato_yellow_leaf_curl_virus_4.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_143.jpg",
+      "tomato_yellow_leaf_curl_virus_40.jpg"
+    ],
+    [
+      "tomato_mosaic_virus_2.jpg",
+      "tomato_yellow_leaf_curl_virus_1.jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0002.jpg",
+      "wheat_septoria_blotch_blotch (23).jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.jpg",
+      "wheat_septoria_blotch_blotch (100).jpg",
+      "wheat_septoria_blotch_blotch (22).jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Google_0141.jpg",
+      "wheat_septoria_blotch_Google_0212.jpg"
+    ],
+    [
+      "wheat_bacterial_leaf_streak_(black_chaff)_Google_0363.jpg",
+      "wheat_septoria_blotch_Google_0174.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0065.jpg",
+      "wheat_head_scab_Baidu_0291.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0085.jpg",
+      "wheat_head_scab_Baidu_0298.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0091.jpg",
+      "wheat_head_scab_Baidu_0094.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0092.jpg",
+      "wheat_head_scab_Baidu_0095.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0131.jpg",
+      "wheat_head_scab_Baidu_0364.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0137.jpg",
+      "wheat_head_scab_Baidu_0297.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0192.jpg",
+      "wheat_head_scab_Baidu_0289.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0194.jpg",
+      "wheat_head_scab_Baidu_0296.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0197.jpg",
+      "wheat_head_scab_Baidu_0303.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0202.jpg",
+      "wheat_head_scab_Baidu_0310.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0215.jpg",
+      "wheat_head_scab_Baidu_0322.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0231.jpg",
+      "wheat_head_scab_Baidu_0344.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0247.jpg",
+      "wheat_head_scab_Baidu_0368.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0254.jpg",
+      "wheat_head_scab_Baidu_0380.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0257.jpg",
+      "wheat_head_scab_Baidu_0383.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0271.jpg",
+      "wheat_head_scab_Baidu_0394.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0276.jpg",
+      "wheat_head_scab_Baidu_0399.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0281.jpg",
+      "wheat_head_scab_Baidu_0403.jpg"
+    ],
+    [
+      "wheat_head_scab_Baidu_0282.jpg",
+      "wheat_head_scab_Baidu_0404.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0008.jpg",
+      "wheat_head_scab_Bing_0202.jpg",
+      "wheat_head_scab_Google_0259.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0014.jpg",
+      "wheat_head_scab_Bing_0206.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0023.jpg",
+      "wheat_head_scab_Bing_0156.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0036.jpg",
+      "wheat_head_scab_Bing_0144.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0040.jpg",
+      "wheat_head_scab_Bing_0229.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0043.jpg",
+      "wheat_head_scab_Bing_0109.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0067.jpg",
+      "wheat_head_scab_Bing_0132.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0100.jpg",
+      "wheat_head_scab_Google_0105.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0145.jpg",
+      "wheat_head_scab_Google_0083.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0175.jpg",
+      "wheat_head_scab_Google_0196.jpg"
+    ],
+    [
+      "wheat_head_scab_Bing_0219.jpg",
+      "wheat_head_scab_Google_0229.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Bing_0001.jpg",
+      "wheat_leaf_rust_Google_0000.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Bing_0009.jpg",
+      "wheat_stripe_rust_Bing_0028.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Google_0066.jpg",
+      "wheat_stripe_rust_Google_0147.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Google_0355.jpg",
+      "wheat_stripe_rust_Bing_0247.jpg"
+    ],
+    [
+      "wheat_leaf_rust_Google_0374.jpg",
+      "wheat_stripe_rust_Google_0123.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0008.jpg",
+      "wheat_loose_smut_Bing_0104.jpg",
+      "wheat_loose_smut_Bing_0129.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0014.jpg",
+      "wheat_loose_smut_Google_0002.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0015.jpg",
+      "wheat_loose_smut_Google_0041.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0023.jpg",
+      "wheat_loose_smut_Bing_0192.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0043.jpg",
+      "wheat_loose_smut_Bing_0169.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0079.jpg",
+      "wheat_loose_smut_Bing_0100.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0091.jpg",
+      "wheat_loose_smut_Google_0132.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0111.jpg",
+      "wheat_loose_smut_Bing_0145.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0176.jpg",
+      "wheat_loose_smut_Bing_0203.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0200.jpg",
+      "wheat_loose_smut_Bing_0228.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0224.jpg",
+      "wheat_loose_smut_Google_0065.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0236.jpg",
+      "wheat_loose_smut_Bing_0268.jpg"
+    ],
+    [
+      "wheat_loose_smut_Bing_0321.jpg",
+      "wheat_loose_smut_Bing_0384.jpg"
+    ],
+    [
+      "wheat_powdery_mildew_Bing_0059.jpg",
+      "wheat_powdery_mildew_Bing_0163.jpg"
+    ],
+    [
+      "wheat_powdery_mildew_Bing_0066.jpg",
+      "wheat_powdery_mildew_Google_0012.jpg"
+    ],
+    [
+      "wheat_powdery_mildew_Bing_0090.jpg",
+      "wheat_powdery_mildew_Google_0163.jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Bing_0017.jpg",
+      "wheat_septoria_blotch_blotch (70).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Bing_0045.jpg",
+      "wheat_septoria_blotch_blotch (105).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0005.jpg",
+      "wheat_septoria_blotch_google_septoria (1).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0016.jpg",
+      "wheat_septoria_blotch_google_septoria (6).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0058.jpg",
+      "wheat_septoria_blotch_google_septoria (10).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0206.jpg",
+      "wheat_septoria_blotch_google_septoria (13).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0309.jpg",
+      "wheat_septoria_blotch_google_septoria (21).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_Google_0338.jpg",
+      "wheat_septoria_blotch_google_septoria (25).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (10).jpg",
+      "wheat_septoria_blotch_blotch (113).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (12).jpg",
+      "wheat_septoria_blotch_blotch (87).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (14).jpg",
+      "wheat_septoria_blotch_blotch (69).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (18).jpg",
+      "wheat_septoria_blotch_blotch (41).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (30).jpg",
+      "wheat_septoria_blotch_blotch (96).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (32).jpg",
+      "wheat_septoria_blotch_blotch (68).jpg"
+    ],
+    [
+      "wheat_septoria_blotch_blotch (33).jpg",
+      "wheat_septoria_blotch_blotch (79).jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0001.jpg",
+      "wheat_stem_rust_Bing_0111.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0002.jpg",
+      "wheat_stem_rust_Bing_0078.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0013.jpg",
+      "wheat_stem_rust_Google_0052.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0040.jpg",
+      "wheat_stem_rust_Google_0035.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0070.jpg",
+      "wheat_stem_rust_Google_0028.jpg"
+    ],
+    [
+      "wheat_stem_rust_Bing_0167.jpg",
+      "wheat_stem_rust_Bing_0247.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Baidu_0106.jpg",
+      "wheat_stripe_rust_Baidu_0196.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Baidu_0466.jpg",
+      "wheat_stripe_rust_Baidu_0484.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Baidu_0468.jpg",
+      "wheat_stripe_rust_Baidu_0487.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0002.jpg",
+      "wheat_stripe_rust_Google_0045.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0006.jpg",
+      "wheat_stripe_rust_Google_0029.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0029.jpg",
+      "wheat_stripe_rust_Bing_0081.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0031.jpg",
+      "wheat_stripe_rust_Bing_0173.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0037.jpg",
+      "wheat_stripe_rust_Bing_0095.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0039.jpg",
+      "wheat_stripe_rust_Bing_0096.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0048.jpg",
+      "wheat_stripe_rust_Bing_0122.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0055.jpg",
+      "wheat_stripe_rust_Bing_0137.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0063.jpg",
+      "wheat_stripe_rust_Bing_0240.jpg"
+    ],
+    [
+      "wheat_stripe_rust_Bing_0145.jpg",
+      "wheat_stripe_rust_Google_0009.jpg"
+    ],
+    [
+      "zucchini_bacterial_wilt_Bing_0019.jpg",
+      "zucchini_bacterial_wilt_Google_0008.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0007.jpg",
+      "zucchini_powdery_mildew_Google_0187.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0281.jpg",
+      "zucchini_powdery_mildew_Bing_0321.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0282.jpg",
+      "zucchini_powdery_mildew_Bing_0322.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0283.jpg",
+      "zucchini_powdery_mildew_Bing_0324.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0289.jpg",
+      "zucchini_powdery_mildew_Bing_0330.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0297.jpg",
+      "zucchini_powdery_mildew_Bing_0337.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0298.jpg",
+      "zucchini_powdery_mildew_Bing_0341.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Bing_0336.jpg",
+      "zucchini_powdery_mildew_Bing_0357.jpg"
+    ],
+    [
+      "zucchini_powdery_mildew_Google_0090.jpg",
+      "zucchini_powdery_mildew_Google_0114.jpg"
+    ]
+  ],
+  "raw_partition_counts": {
+    "test": 867,
+    "train": 3007,
+    "val": 475
+  },
+  "raw_subset_count": 4349,
+  "readable_count": 4349,
+  "retained_count": 4219,
+  "retained_partition_counts": {
+    "test": 853,
+    "train": 2906,
+    "val": 460
+  },
+  "unreadable_count": 0
+}

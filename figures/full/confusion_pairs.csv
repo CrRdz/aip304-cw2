@@ -1,0 +1,171 @@
+true_class,predicted_class,count
+tomato bacterial leaf spot,tomato septoria leaf spot,7
+apple scab,apple rust,6
+tomato yellow leaf curl virus,tomato mosaic virus,5
+apple scab,apple black rot,4
+apple scab,citrus canker,4
+banana cordana leaf spot,banana black leaf streak,4
+soybean bacterial blight,soybean frog eye leaf spot,4
+tomato early blight,tomato septoria leaf spot,4
+wheat bacterial leaf streak (black chaff),wheat head scab,4
+wheat bacterial leaf streak (black chaff),wheat stripe rust,4
+wheat septoria blotch,wheat stripe rust,4
+apple rust,apple scab,3
+banana cigar end rot,banana anthracnose,3
+corn gray leaf spot,corn northern leaf blight,3
+corn rust,wheat leaf rust,3
+soybean mosaic,soybean downy mildew,3
+tomato septoria leaf spot,tomato bacterial leaf spot,3
+wheat head scab,wheat loose smut,3
+wheat leaf rust,wheat stripe rust,3
+apple mosaic virus,soybean mosaic,2
+apple rust,citrus canker,2
+banana cigar end rot,citrus canker,2
+banana cordana leaf spot,tomato late blight,2
+citrus greening disease,citrus canker,2
+corn gray leaf spot,wheat bacterial leaf streak (black chaff),2
+corn rust,corn northern leaf blight,2
+potato early blight,tomato early blight,2
+soybean brown spot,soybean bacterial blight,2
+soybean frog eye leaf spot,soybean bacterial blight,2
+soybean mosaic,citrus greening disease,2
+soybean rust,soybean bacterial blight,2
+soybean rust,soybean frog eye leaf spot,2
+tomato leaf mold,tomato late blight,2
+tomato mosaic virus,tomato yellow leaf curl virus,2
+tomato septoria leaf spot,tomato early blight,2
+wheat bacterial leaf streak (black chaff),wheat septoria blotch,2
+wheat leaf rust,wheat bacterial leaf streak (black chaff),2
+wheat loose smut,wheat powdery mildew,2
+wheat powdery mildew,wheat stripe rust,2
+wheat septoria blotch,corn gray leaf spot,2
+wheat septoria blotch,corn rust,2
+wheat septoria blotch,wheat leaf rust,2
+wheat septoria blotch,wheat powdery mildew,2
+wheat stripe rust,wheat leaf rust,2
+apple black rot,apple scab,1
+apple black rot,tomato late blight,1
+apple mosaic virus,apple rust,1
+apple mosaic virus,apple scab,1
+apple mosaic virus,wheat powdery mildew,1
+apple mosaic virus,zucchini downy mildew,1
+apple rust,apple black rot,1
+apple rust,tomato late blight,1
+apple rust,wheat stem rust,1
+apple rust,zucchini downy mildew,1
+apple scab,tomato late blight,1
+banana black leaf streak,banana bunchy top,1
+banana bunchy top,banana panama disease,1
+banana cigar end rot,wheat powdery mildew,1
+banana cordana leaf spot,wheat stripe rust,1
+banana panama disease,banana black leaf streak,1
+banana panama disease,wheat head scab,1
+citrus canker,apple black rot,1
+citrus canker,tomato late blight,1
+citrus greening disease,tomato late blight,1
+citrus greening disease,tomato leaf mold,1
+corn gray leaf spot,apple rust,1
+corn gray leaf spot,banana black leaf streak,1
+corn gray leaf spot,citrus canker,1
+corn gray leaf spot,wheat powdery mildew,1
+corn gray leaf spot,wheat septoria blotch,1
+corn northern leaf blight,banana bunchy top,1
+corn northern leaf blight,corn gray leaf spot,1
+corn northern leaf blight,wheat bacterial leaf streak (black chaff),1
+corn rust,banana black leaf streak,1
+corn rust,banana bunchy top,1
+corn rust,corn gray leaf spot,1
+corn rust,wheat bacterial leaf streak (black chaff),1
+corn rust,wheat septoria blotch,1
+corn smut,zucchini bacterial wilt,1
+potato early blight,potato late blight,1
+potato early blight,soybean mosaic,1
+potato late blight,citrus canker,1
+potato late blight,corn smut,1
+potato late blight,potato early blight,1
+potato late blight,tomato early blight,1
+potato late blight,tomato late blight,1
+potato late blight,tomato leaf mold,1
+soybean bacterial blight,banana black leaf streak,1
+soybean bacterial blight,potato late blight,1
+soybean bacterial blight,soybean brown spot,1
+soybean bacterial blight,soybean downy mildew,1
+soybean brown spot,apple rust,1
+soybean brown spot,potato early blight,1
+soybean brown spot,soybean rust,1
+soybean brown spot,tomato septoria leaf spot,1
+soybean downy mildew,soybean bacterial blight,1
+soybean downy mildew,soybean frog eye leaf spot,1
+soybean downy mildew,tomato leaf mold,1
+soybean frog eye leaf spot,soybean brown spot,1
+soybean frog eye leaf spot,tomato bacterial leaf spot,1
+soybean mosaic,soybean rust,1
+soybean mosaic,tomato yellow leaf curl virus,1
+soybean mosaic,wheat stripe rust,1
+soybean rust,apple rust,1
+soybean rust,soybean brown spot,1
+soybean rust,soybean downy mildew,1
+soybean rust,tomato bacterial leaf spot,1
+soybean rust,zucchini downy mildew,1
+tomato bacterial leaf spot,apple scab,1
+tomato bacterial leaf spot,banana cigar end rot,1
+tomato bacterial leaf spot,potato early blight,1
+tomato bacterial leaf spot,soybean brown spot,1
+tomato bacterial leaf spot,tomato late blight,1
+tomato bacterial leaf spot,tomato yellow leaf curl virus,1
+tomato bacterial leaf spot,zucchini yellow mosaic virus,1
+tomato early blight,apple black rot,1
+tomato early blight,potato early blight,1
+tomato early blight,soybean frog eye leaf spot,1
+tomato early blight,tomato leaf mold,1
+tomato early blight,tomato yellow leaf curl virus,1
+tomato late blight,potato late blight,1
+tomato late blight,tomato early blight,1
+tomato late blight,tomato leaf mold,1
+tomato late blight,wheat head scab,1
+tomato late blight,wheat powdery mildew,1
+tomato leaf mold,tomato early blight,1
+tomato mosaic virus,apple mosaic virus,1
+tomato mosaic virus,tomato leaf mold,1
+tomato mosaic virus,zucchini bacterial wilt,1
+tomato septoria leaf spot,soybean bacterial blight,1
+tomato septoria leaf spot,soybean frog eye leaf spot,1
+tomato septoria leaf spot,tomato leaf mold,1
+tomato septoria leaf spot,zucchini yellow mosaic virus,1
+tomato yellow leaf curl virus,apple mosaic virus,1
+tomato yellow leaf curl virus,zucchini yellow mosaic virus,1
+wheat bacterial leaf streak (black chaff),banana black leaf streak,1
+wheat bacterial leaf streak (black chaff),wheat leaf rust,1
+wheat bacterial leaf streak (black chaff),wheat loose smut,1
+wheat bacterial leaf streak (black chaff),wheat powdery mildew,1
+wheat head scab,wheat bacterial leaf streak (black chaff),1
+wheat head scab,wheat powdery mildew,1
+wheat leaf rust,corn rust,1
+wheat leaf rust,wheat stem rust,1
+wheat loose smut,banana bunchy top,1
+wheat loose smut,wheat head scab,1
+wheat powdery mildew,banana black leaf streak,1
+wheat powdery mildew,wheat bacterial leaf streak (black chaff),1
+wheat powdery mildew,wheat head scab,1
+wheat powdery mildew,wheat septoria blotch,1
+wheat septoria blotch,corn northern leaf blight,1
+wheat septoria blotch,wheat bacterial leaf streak (black chaff),1
+wheat stem rust,wheat bacterial leaf streak (black chaff),1
+wheat stem rust,wheat leaf rust,1
+wheat stem rust,wheat loose smut,1
+wheat stem rust,wheat powdery mildew,1
+wheat stripe rust,wheat bacterial leaf streak (black chaff),1
+wheat stripe rust,wheat powdery mildew,1
+wheat stripe rust,wheat stem rust,1
+zucchini bacterial wilt,citrus canker,1
+zucchini bacterial wilt,corn smut,1
+zucchini bacterial wilt,tomato bacterial leaf spot,1
+zucchini bacterial wilt,tomato late blight,1
+zucchini bacterial wilt,wheat powdery mildew,1
+zucchini downy mildew,tomato bacterial leaf spot,1
+zucchini downy mildew,tomato leaf mold,1
+zucchini powdery mildew,apple mosaic virus,1
+zucchini powdery mildew,apple rust,1
+zucchini powdery mildew,wheat powdery mildew,1
+zucchini yellow mosaic virus,tomato mosaic virus,1
+zucchini yellow mosaic virus,wheat stripe rust,1

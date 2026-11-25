@@ -1,0 +1,33 @@
+{
+  "image_id": "apple_black_rot_143.jpg",
+  "true_class": "apple black rot",
+  "checkpoint": "weighted",
+  "device": "cpu",
+  "predictions": [
+    {
+      "class_id": 0,
+      "class_name": "apple black rot",
+      "probability": 0.7974029183387756
+    },
+    {
+      "class_id": 26,
+      "class_name": "tomato late blight",
+      "probability": 0.15944792330265045
+    },
+    {
+      "class_id": 25,
+      "class_name": "tomato early blight",
+      "probability": 0.019441740587353706
+    },
+    {
+      "class_id": 2,
+      "class_name": "apple rust",
+      "probability": 0.0050050015561282635
+    },
+    {
+      "class_id": 4,
+      "class_name": "banana anthracnose",
+      "probability": 0.004540372174233198
+    }
+  ]
+}

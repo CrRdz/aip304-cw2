@@ -1,0 +1,15 @@
+.venv/
+.work/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+.aip304-cw2-workspace
+data/raw/*
+data/extracted/
+data/cache/
+artifacts/checkpoints/*
+artifacts/torch/
+*.part
+*.log
+submission/*.zip

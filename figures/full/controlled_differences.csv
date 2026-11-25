@@ -1,0 +1,4 @@
+reference,variant,val_macro_f1_difference,test_macro_f1_difference
+frozen,finetune,0.11566624965757977,0.09397237687710247
+finetune,weighted,0.009683987939167915,0.0045061381066526796
+finetune,augmented,-0.001612902318321896,0.044873474474491304

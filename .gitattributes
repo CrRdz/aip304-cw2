@@ -1,0 +1,9 @@
+# Preserve exact byte hashes of frozen manifests and exported artifacts.
+*.csv -text whitespace=cr-at-eol
+*.json -text
+*.ipynb -text
+*.pdf binary
+*.png binary
+*.npz binary
+*.pt binary
+*.zip binary
