@@ -13,3 +13,5 @@ artifacts/torch/
 *.part
 *.log
 submission/*.zip
+reports/latex/build/
+reports/*.zip

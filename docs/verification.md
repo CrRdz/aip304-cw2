@@ -24,11 +24,11 @@ A project-local Python 3.12.16 virtual environment was created. Direct versions 
 
 ## Notebook and report
 
-The standalone notebook executed all 13 code cells without errors on the local Python 3.12/MPS environment and saved outputs. This execution reused the completed runs after integrity checks, regenerated every report figure/table and ran real inference. The earlier script execution performed the complete training and final testing. The notebook contains the same complete training code for from-scratch reproduction.
+The standalone notebook executed all 14 code cells without errors on the local Python 3.12/MPS environment and saved outputs. This execution reused the completed runs after integrity checks, regenerated every report figure/table, compiled the LaTeX report and ran real inference. The earlier script execution performed the complete training and final testing. The notebook contains the same complete training code for from-scratch reproduction.
 
 Independent review checked notebook setup, imports, embedded source, repeat-run working-directory handling and Python version requirements. An actual remote Colab or Kaggle runtime was not provisioned or tested. Exact cached-run reuse requires matching library build identifiers; otherwise use a clean full run, or load supplied checkpoints through `scripts/predict.py` for inference.
 
-The final PDF contains five pages. All pages were rendered and inspected for text/image overflow and readability; a chart legend overlap was corrected. Report numbers derive from actual stored predictions and histories. All checkpoint assets are bundled locally for access independent of the private GitHub repository.
+The report was migrated to editable LaTeX and BibTeX at the user's request. The final A4 PDF contains five pages and uses a 10pt single-column article layout. It compiles with the installed TeX Live 2026 pdfLaTeX and BibTeX, with shell escape disabled and no unresolved references or overfull boxes. All pages were rendered and inspected for text/image overflow and readability. Report numbers and table rows are regenerated from actual stored predictions and histories in `reports/latex/generated/results.tex`; the editable prose and references are in `main.tex` and `references.bib`. The source ZIP includes all report figures for standalone/Overleaf compilation. A TeX-free notebook runtime exports these sources instead of failing to generate figures; it does not claim to have compiled a PDF there. All checkpoint assets are bundled locally for access independent of the private GitHub repository.
 
 ## Required human completion
 

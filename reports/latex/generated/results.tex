@@ -1,0 +1,60 @@
+% Generated from frozen experiment records. Do not edit measured values by hand.
+\newcommand{\ClassCount}{43}
+\newcommand{\RawSubsetCount}{4,349}
+\newcommand{\RetainedCount}{4,219}
+\newcommand{\TrainCount}{2,906}
+\newcommand{\ValCount}{460}
+\newcommand{\TestCount}{853}
+\newcommand{\UnreadableCount}{0}
+\newcommand{\ExcludedCount}{130}
+\newcommand{\CrossDuplicateGroups}{73}
+\newcommand{\ConflictDuplicateGroups}{34}
+\newcommand{\UniqueTestCount}{847}
+\newcommand{\RepeatedTestCount}{6}
+\newcommand{\Seed}{42}
+\newcommand{\Epochs}{8}
+\newcommand{\BatchSize}{32}
+\newcommand{\ImageSize}{224}
+\newcommand{\Optimizer}{AdamW}
+\newcommand{\HeadLR}{0.001}
+\newcommand{\StageLR}{0.0001}
+\newcommand{\WeightDecay}{0.0001}
+\newcommand{\SelectedModel}{Fine-tuned + weights}
+\newcommand{\SelectedEpoch}{6}
+\newcommand{\SelectedValFOne}{68.76}
+\newcommand{\SelectedTestFOne}{64.48}
+\newcommand{\FineTuneTestDelta}{+9.40}
+\newcommand{\WeightedTestDelta}{+0.45}
+\newcommand{\AugmentedTestDelta}{+4.49}
+\newcommand{\AugmentedValDelta}{-0.16}
+\newcommand{\HighestTestModel}{Fine-tuned + augmentation}
+\newcommand{\HighestTestFOne}{68.52}
+\newcommand{\HighestTestValFOne}{67.63}
+\newcommand{\Hardware}{Apple M4 (8-core GPU), MacBook Air, 16 GB unified RAM}
+\newcommand{\PythonVersion}{3.12.16}
+\newcommand{\TorchVersion}{2.15.0}
+\newcommand{\TorchvisionVersion}{0.29.2}
+\newcommand{\Device}{mps}
+\newcommand{\TrainingMinutes}{15.2}
+\newcommand{\CacheMinutes}{0.5}
+\newcommand{\ResultsTableRows}{%
+Majority & -- & 0.33 & 7.62 & 2.33 \\
+Frozen CNN & 56.22 & 54.63 & 60.14 & 54.86 \\
+Fine-tuned & 67.79 & 64.03 & 70.22 & 64.07 \\
+Fine-tuned + weights * & 68.76 & 64.48 & 70.69 & 64.77 \\
+Fine-tuned + augmentation & 67.63 & 68.52 & 73.27 & 67.96 \\
+}
+\newcommand{\DifferenceTableRows}{%
+Fine-tuned vs Frozen CNN & +11.57 pp & +9.40 pp \\
+Fine-tuned + weights vs Fine-tuned & +0.97 pp & +0.45 pp \\
+Fine-tuned + augmentation vs Fine-tuned & -0.16 pp & +4.49 pp \\
+}
+\newcommand{\ConfusionTableRows}{%
+tomato bacterial leaf spot & tomato septoria leaf spot & 7 \\
+apple scab & apple rust & 6 \\
+tomato yellow leaf curl virus & tomato mosaic virus & 5 \\
+apple scab & apple black rot & 4 \\
+apple scab & citrus canker & 4 \\
+}
+\newcommand{\GalleryInterpretation}{The grass-background apple image is labelled apple black rot, but predicted as tomato late blight with score 0.354: the error crosses host boundaries. The banana image includes large leaves and a building background; it is labelled banana black leaf streak but predicted as banana bunchy top with score 0.854. This high-confidence error within one host demonstrates that a large softmax score need not imply correctness.}
+\newcommand{\RankingInterpretation}{Fine-tuned + augmentation has the highest observed test macro-F1 (68.52\%), but its validation score (67.63\%) is below the selected model's 68.76\%. The final model remains fine-tuned + weights. This reversal exposes uncertainty from one validation split; switching after observing test scores would invalidate the selection protocol.}

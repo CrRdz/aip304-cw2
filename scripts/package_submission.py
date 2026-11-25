@@ -27,6 +27,12 @@ for name, info in selection['models'].items():
 shutil.copy2(notebook_path, destination / notebook_path.name)
 shutil.copy2(report, destination / report.name)
 assets = destination / 'reproduction-assets.zip'
+latex_source = ROOT / 'reports/latex'
+latex_files = [path for path in sorted(latex_source.rglob('*'))
+               if path.is_file() and 'build' not in path.relative_to(latex_source).parts]
+with zipfile.ZipFile(destination / 'aip304-cw2-latex.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
+    for path in latex_files:
+        archive.write(path, path.relative_to(latex_source))
 folders = ['src/aip304', 'scripts', 'tests', 'data/manifests', 'artifacts/results/full',
            'artifacts/checkpoints/full', 'figures/full']
 with zipfile.ZipFile(assets, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
@@ -34,12 +40,15 @@ with zipfile.ZipFile(assets, 'w', compression=zipfile.ZIP_DEFLATED, compressleve
                                      'docs/video-script.md', 'docs/experiment-plan.md', 'docs/security-audit.md']]
     for folder in folders:
         paths.extend(p for p in (ROOT / folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
+    paths.extend(latex_files)
     for path in sorted(paths):
         archive.write(path, Path('aip304-cw2') / path.relative_to(ROOT))
     assert archive.testzip() is None
 notes = '''# Submission handoff
 
-Ready: executed standalone notebook, five-page PDF report, reproduction assets with all four model checkpoints.
+Ready: executed standalone notebook, five-page LaTeX PDF report, editable LaTeX/BibTeX source ZIP, reproduction assets with all four model checkpoints.
+
+To edit the report, unzip aip304-cw2-latex.zip and open main.tex (identity fields are near the start; contributions near the end). Upload the complete ZIP to Overleaf for pdfLaTeX compilation, or run pdflatex main, bibtex main, pdflatex main twice locally. Generated measured values are in generated/results.tex; regenerate them from the notebook rather than editing numbers by hand. From the full repository, python scripts/build_report.py rebuilds the PDF without retraining.
 
 Required before final submission:
 1. Fill student name(s), ID(s) and actual contributions in the notebook/report source and regenerate the report.

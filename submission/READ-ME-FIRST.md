@@ -1,6 +1,8 @@
 # Submission handoff
 
-Ready: executed standalone notebook, five-page PDF report, reproduction assets with all four model checkpoints.
+Ready: executed standalone notebook, five-page LaTeX PDF report, editable LaTeX/BibTeX source ZIP, reproduction assets with all four model checkpoints.
+
+To edit the report, unzip aip304-cw2-latex.zip and open main.tex (identity fields are near the start; contributions near the end). Upload the complete ZIP to Overleaf for pdfLaTeX compilation, or run pdflatex main, bibtex main, pdflatex main twice locally. Generated measured values are in generated/results.tex; regenerate them from the notebook rather than editing numbers by hand. From the full repository, python scripts/build_report.py rebuilds the PDF without retraining.
 
 Required before final submission:
 1. Fill student name(s), ID(s) and actual contributions in the notebook/report source and regenerate the report.

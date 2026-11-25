@@ -20,6 +20,8 @@ python scripts/build_notebook.py
 python scripts/execute_notebook.py
 ```
 
+The report is authored in **LaTeX**, with editable prose in `reports/latex/main.tex` and references in `references.bib`. Install pdfLaTeX and BibTeX (TeX Live or TinyTeX), then run `python scripts/build_report.py` to regenerate it from the frozen results without training. On Colab/Kaggle, the notebook always exports the complete LaTeX source ZIP; it compiles the PDF when these TeX tools are available. Without them, upload `submission/aip304-cw2-latex.zip` to Overleaf and compile `main.tex`. `--source-only` exports measured inputs and figures without compiling. Edit the name, identifier and contribution fields directly in `main.tex`; generated numbers and tables remain linked to experiment outputs.
+
 Demo uses at most four training images per class and one epoch, with separate output directories. It verifies the pipeline and does not produce formal coursework results. The notebook embeds all project code and can run independently in a fresh Colab/Kaggle Python environment with Internet enabled; it does not require access to this private repository. It includes a working RGB-only inference demonstration. The full notebook defaults to the complete experiment. Saved runs are reused only after validating their manifest, implementation, protocol and checkpoint hashes.
 
 ## Files
@@ -35,7 +37,8 @@ Demo uses at most four training images per class and one epoch, with separate ou
 | `artifacts/results/full/` | Formal protocol, training histories and predictions |
 | `artifacts/checkpoints/full/` | Local model checkpoints; included in submission assets, excluded from Git |
 | `notebooks/` | Self-contained notebook with actual executed outputs |
-| `figures/full/`, `reports/` | Generated visualisations/tables and five-page PDF |
+| `figures/full/`, `reports/` | Generated visualisations/tables and five-page LaTeX PDF |
+| `reports/latex/` | Editable main.tex, BibTeX references, generated result macros and report figures |
 | `submission/` | Collected deliverables and reproducibility assets |
 | `.work/`, `.venv/` | Ignored temporary files, feature cache and isolated environment |
 

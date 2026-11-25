@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "f94623bf706552febe042c6ed7cd6ba2dd1d226db49a14ca01ca6dbf38a79598",
+  "selected_model": "weighted",
+  "result_sources": {
+    "protocol.json": "fd8c8366ef06e90626b19f341968166d4a7f7a2a0470ce523df7d8ced55955e9",
+    "selection.json": "5416a5d35f38edccafee8249b1a06f2ab1621489e412c3fdff91f19d3d13b637",
+    "test_summary.json": "a53d7befe33844713751c238f085b7ac8f417ef42b017ea7fd9b265de9b8de41",
+    "environment.json": "b7289771975f17c8cb1222e1907bc0c66bf3002f6ccc35c89eb3284104abd291"
+  }
+}

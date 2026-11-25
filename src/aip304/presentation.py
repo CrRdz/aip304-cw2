@@ -11,7 +11,6 @@ import hashlib
 import json
 from pathlib import Path
 import textwrap
-from xml.sax.saxutils import escape
 
 import matplotlib
 matplotlib.use("Agg")
@@ -233,17 +232,24 @@ def generate_figures(manifest_csv, image_root, result_dir, figure_dir):
     return paths
 
 
-def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf, audit_path=None):
-    """Build exactly five pages from audited data and frozen full-test results.
+def _tex(value):
+    """Escape literal values; only reviewed template syntax is executable TeX."""
+    replacements = {"\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$",
+                    "#": r"\#", "_": r"\_", "{": r"\{", "}": r"\}",
+                    "~": r"\textasciitilde{}", "^": r"\textasciicircum{}"}
+    return "".join(replacements.get(char, char) for char in str(value))
 
-    Student identity fields remain blank, as requested. This function regenerates
-    its figures, ensuring the notebook can reproduce every report table/visual.
+
+def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
+                 audit_path=None, *, compile_pdf=True):
+    """Regenerate measured LaTeX inputs and optionally compile the report.
+
+    Author-editable prose lives in reports/latex/main.tex, with BibTeX references.
+    No experiment is rerun or selected here. With no TeX installed, callers can
+    export the complete source folder using compile_pdf=False.
     """
-    from reportlab.lib import colors
-    from reportlab.lib.enums import TA_LEFT
-    from reportlab.lib.pagesizes import A4
-    from reportlab.lib.styles import ParagraphStyle
-    from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, Table, TableStyle, Image as RLImage
+    import shutil
+    import subprocess
     from pypdf import PdfReader
 
     manifest, protocol, selection, summary = _inputs(manifest_csv, result_dir)
@@ -252,166 +258,128 @@ def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf, a
     environment = _json(Path(result_dir) / "environment.json")
     selected = summary["selected_model"]
     selected_result = selection["models"][selected]
-    selected_test = summary["models"][selected]
     counts = _class_counts(manifest, summary["class_names"])
-    unique_test_rgb = len({row['pixel_sha256'] for row in manifest if row['partition'] == 'test'})
-    repeated_test_rgb = summary['n_test'] - unique_test_rgb
+    unique_test = len({row["pixel_sha256"] for row in manifest if row["partition"] == "test"})
     output_pdf = Path(output_pdf)
-    output_pdf.parent.mkdir(parents=True, exist_ok=True)
-    width = A4[0] - 96
-    navy, teal = colors.HexColor("#203047"), colors.HexColor("#197278")
-    body = ParagraphStyle("body", fontName="Helvetica", fontSize=10, leading=13.5,
-                          textColor=navy, spaceAfter=7, alignment=TA_LEFT)
-    heading = ParagraphStyle("heading", parent=body, fontName="Helvetica-Bold", fontSize=15,
-                             leading=18, spaceBefore=5, spaceAfter=10)
-    subhead = ParagraphStyle("subhead", parent=body, fontName="Helvetica-Bold", fontSize=11,
-                             leading=14, textColor=teal, spaceBefore=5, spaceAfter=6)
-    title = ParagraphStyle("title", parent=heading, fontSize=23, leading=27, spaceAfter=10)
-    caption = ParagraphStyle("caption", parent=body, leading=12.5, textColor=colors.HexColor("#4e5e70"))
-    cell = ParagraphStyle("cell", parent=body, fontSize=10, leading=12, spaceAfter=0)
-    story = []
+    source = output_pdf.parent / "latex"
+    for name in ["main.tex", "references.bib"]:
+        if not (source / name).is_file():
+            raise FileNotFoundError(f"Missing report source: {source / name}. Restore the bundled LaTeX template.")
+    (source / "generated").mkdir(parents=True, exist_ok=True)
+    (source / "figures").mkdir(exist_ok=True)
+    for key in ["host_frequencies", "learning_curves", "prediction_gallery"]:
+        shutil.copy2(paths[key], source / "figures" / f"{key}.png")
 
-    def p(text, style=body):
-        story.append(Paragraph(text, style))
+    differences = _csv(Path(figure_dir) / "controlled_differences.csv")
+    test_delta = {row["variant"]: 100 * float(row["test_macro_f1_difference"]) for row in differences}
+    val_delta = {row["variant"]: 100 * float(row["val_macro_f1_difference"]) for row in differences}
+    highest = max(ORDER[1:], key=lambda name: summary["models"][name]["macro_f1"])
+    pct = lambda value: f"{100 * value:.2f}"
+    values = {
+        "ClassCount": len(summary["class_names"]), "RawSubsetCount": f"{audit['raw_subset_count']:,}",
+        "RetainedCount": f"{len(manifest):,}", "TrainCount": f"{int(counts[:, 0].sum()):,}",
+        "ValCount": int(counts[:, 1].sum()), "TestCount": summary["n_test"],
+        "UnreadableCount": audit["unreadable_count"], "ExcludedCount": audit["excluded_count"],
+        "CrossDuplicateGroups": audit["cross_partition_duplicate_group_count"],
+        "ConflictDuplicateGroups": audit["conflicting_label_group_count"],
+        "UniqueTestCount": unique_test, "RepeatedTestCount": summary["n_test"] - unique_test,
+        "Seed": protocol["seed"], "Epochs": protocol["epochs"], "BatchSize": protocol["batch_size"],
+        "ImageSize": protocol["image_size"], "Optimizer": protocol["optimizer"],
+        "HeadLR": f"{protocol['head_lr']:g}", "StageLR": f"{protocol['stage4_lr']:g}",
+        "WeightDecay": f"{protocol['weight_decay']:g}", "SelectedModel": NAMES[selected],
+        "SelectedEpoch": selected_result["best_epoch"],
+        "SelectedValFOne": pct(selected_result["validation"]["macro_f1"]),
+        "SelectedTestFOne": pct(summary["models"][selected]["macro_f1"]),
+        "FineTuneTestDelta": f"{test_delta['finetune']:+.2f}",
+        "WeightedTestDelta": f"{test_delta['weighted']:+.2f}",
+        "AugmentedTestDelta": f"{test_delta['augmented']:+.2f}",
+        "AugmentedValDelta": f"{val_delta['augmented']:+.2f}",
+        "HighestTestModel": NAMES[highest], "HighestTestFOne": pct(summary["models"][highest]["macro_f1"]),
+        "HighestTestValFOne": pct(selection["models"][highest]["validation"]["macro_f1"]),
+        "Hardware": environment.get("hardware", environment["platform"]),
+        "PythonVersion": environment["python"], "TorchVersion": environment["torch"],
+        "TorchvisionVersion": environment["torchvision"], "Device": environment["device"],
+        "TrainingMinutes": f"{sum(v['training_seconds'] for v in selection['models'].values()) / 60:.1f}",
+        "CacheMinutes": f"{sum(v['cache_seconds'] for v in selection['models'].values()) / 60:.1f}",
+    }
+    lines = ["% Generated from frozen experiment records. Do not edit measured values by hand."]
+    for key, value in values.items():
+        lines.append("\\newcommand{\\" + key + "}{" + _tex(value) + "}")
 
-    def table(headers, rows, widths):
-        values = [[Paragraph(escape(str(value)), cell) for value in row] for row in [headers]+rows]
-        item = Table(values, colWidths=widths, repeatRows=1, hAlign="LEFT")
-        item.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#e8eff2")),
-                                  ("LINEBELOW", (0, 0), (-1, 0), 0.7, teal),
-                                  ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                                  ("TOPPADDING", (0, 0), (-1, -1), 6),
-                                  ("BOTTOMPADDING", (0, 0), (-1, -1), 6),
-                                  ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#f5f7f9")])]))
-        story.append(item)
-        story.append(Spacer(1, 9))
+    def table_macro(name, rows):
+        content = "\n".join(" & ".join(_tex(value) for value in row) + r" \\" for row in rows)
+        lines.append("\\newcommand{\\" + name + "}{%\n" + content + "\n}")
 
-    def figure(key, max_height):
-        with Image.open(paths[key]) as im:
-            iw, ih = im.size
-        scale = min(width/iw, max_height/ih)
-        story.append(RLImage(paths[key], width=iw*scale, height=ih*scale, hAlign="CENTER"))
-
-    def pct(value):
-        return f"{100*value:.2f}"
-
-    p("Plant disease recognition<br/>in the wild", title)
-    p("AIP304 Coursework 2 | Option 1: CNN image classification", subhead)
-    p("Student name(s): ____________________ &nbsp; Student ID(s): ____________________")
-    p("1. Problem, context and data", heading)
-    p("We classify a single RGB photograph into its host-disease category. Similar symptoms, small lesions and variable backgrounds make this a harder setting than uniform leaf photography. PlantSeg provides in-the-wild images with image labels and lesion masks [1, 2]; this Option 1 study uses only image-level labels. ResNet-18 supplies generic ImageNet features [3]. We compare a frozen feature extractor with controlled adaptations, following the distinction in the PyTorch transfer-learning tutorial [4].")
-    p(f"The prescribed nine-host subset contains <b>{len(summary['class_names'])} classes</b>. Labels and the official train/validation/test assignments are read from v7 metadata. The audited manifest retains <b>{len(manifest):,} images</b>: {int(counts[:,0].sum()):,} training, {int(counts[:,1].sum()):,} validation and {int(counts[:,2].sum()):,} test. Potato and tomato late blight, for example, remain distinct host-disease classes.")
-    table(["Table 1. Audit item", "Observed result"], [
-        ["Original subset / retained", f"{audit['raw_subset_count']:,} / {audit['retained_count']:,}"],
-        ["Unreadable / excluded images", f"{audit['unreadable_count']} / {audit['excluded_count']}"],
-        ["Cross-partition exact-duplicate groups", audit['cross_partition_duplicate_group_count']],
-        ["Conflicting-label duplicate groups", audit['conflicting_label_group_count']],
-        ["Test filenames / unique RGB hashes", f"{summary['n_test']} / {unique_test_rgb}"],
-    ], [width*0.68, width*0.32])
-    figure("host_frequencies", 178)
-    p("Figure 1. Retained samples by host and original partition; counts label host totals. The notebook retains the complete labelled class-frequency plot and exact per-class counts.", caption)
-    story.append(PageBreak())
-
-    p("2. Method and controlled comparisons", heading)
-    p(f"Each model starts independently from <b>ResNet18_Weights.IMAGENET1K_V1</b> with the same seed ({protocol['seed']}) and fresh {len(summary['class_names'])}-way linear head. No PlantSeg- or PlantWild-trained weights are used. The stem and residual stages 1-3 are frozen; their batch-normalisation statistics stay fixed. Stage 4 is also frozen in the baseline, and trainable in the three variants.")
-    table(["Table 2. Configuration", "Single change / reference"], [
-        ["Majority", "Always predict the largest training class."],
-        ["Frozen CNN", "Train only the linear head."],
-        ["Fine-tuned", "Unfreeze stage 4; compare with frozen CNN."],
-        ["Fine-tuned + weights", "Inverse-square-root frequency loss weights; compare with fine-tuned."],
-        ["Fine-tuned + augmentation", "Horizontal flips and mild colour jitter; compare with fine-tuned."],
-    ], [width*0.33, width*0.67])
-    p(f"All CNNs receive {protocol['image_size']} x {protocol['image_size']} whole-frame RGB inputs with ImageNet mean/std normalisation. Resizing avoids cropping away symptoms, but can distort aspect ratio. Augmentation uses horizontal flip probability 0.5, brightness/contrast/saturation jitter 0.1 and hue jitter 0.02, on training images only. The loss is cross-entropy; class weights are computed from training counts and normalised to mean one.")
-    p(f"The fixed budget is <b>{protocol['epochs']} epochs</b> per CNN, batch size {protocol['batch_size']}, {escape(protocol['optimizer'])}, head learning rate {protocol['head_lr']:g}, stage-4 rate {protocol['stage4_lr']:g}, and weight decay {protocol['weight_decay']:g}. There is no test-driven stopping. Each checkpoint maximises validation macro-F1, retaining the earliest epoch on ties. The final configuration uses the same validation criterion. Frozen stages may be cached as float32 features; augmented inputs are encoded afresh.")
-    figure("learning_curves", 205)
-    p("Figure 2. Training batch-mean loss (averaged by batch size) and validation macro-F1. Dots mark selected checkpoints. Weighted loss is not exact whole-epoch weighted cross-entropy and is not directly comparable with the unweighted curves; selection uses validation F1.", caption)
-    story.append(PageBreak())
-
-    p("3. Frozen evaluation and results", heading)
-    p("All planned configurations and selected checkpoints were frozen before test inference. Validation/test transforms are deterministic, models use evaluation mode, and gradients are disabled. Macro-F1 averages class-wise F1 over the fixed class list with undefined values set to zero. Balanced accuracy averages recall over classes with test support. Neither filenames nor host metadata enter the model.")
-    table(["Table 3. Model", "Val F1", "Test F1", "Accuracy", "Bal. acc."], [
+    table_macro("ResultsTableRows", [
         [NAMES[name] + (" *" if name == selected else ""),
-         pct(selection['models'][name]['validation']['macro_f1']) if name in selection['models'] else "-",
-         pct(summary['models'][name]['macro_f1']), pct(summary['models'][name]['accuracy']),
-         pct(summary['models'][name]['balanced_accuracy'])] for name in ORDER
-    ], [width*0.39]+[width*0.1525]*4)
-    p(f"All metric entries are percentages; * marks the validation-selected model. Evaluation uses n={summary['n_test']:,} test images. The selected model is <b>{escape(NAMES[selected])}</b>, checkpoint epoch {selected_result['best_epoch']}, with validation macro-F1 {pct(selected_result['validation']['macro_f1'])}% and test macro-F1 {pct(selected_test['macro_f1'])}%. Selection did not use the best test score.")
-    differences = _csv(Path(figure_dir)/"controlled_differences.csv")
-    table(["Table 4. Controlled change", "Val F1 change", "Test F1 change"], [
-        [NAMES[row['variant']] + " vs " + NAMES[row['reference']],
-         f"{100*float(row['val_macro_f1_difference']):+.2f} pp",
-         f"{100*float(row['test_macro_f1_difference']):+.2f} pp"] for row in differences
-    ], [width*0.56, width*0.22, width*0.22])
-    test_delta = {row['variant']: 100*float(row['test_macro_f1_difference']) for row in differences}
-    val_delta = {row['variant']: 100*float(row['val_macro_f1_difference']) for row in differences}
-    p(f"Fine-tuning changes test macro-F1 by <b>{test_delta['finetune']:+.2f} percentage points</b> relative to the frozen CNN. Adding class weights changes it by {test_delta['weighted']:+.2f} points, while augmentation changes it by {test_delta['augmented']:+.2f} points relative to unweighted fine-tuning. Augmentation's validation change is {val_delta['augmented']:+.2f} points. These measured effects are specific to this seed, split and budget; they are not significance tests.")
-    highest_test = max(ORDER[1:], key=lambda name: summary['models'][name]['macro_f1'])
-    if highest_test != selected:
-        p(f"<b>Validation and test rankings differ.</b> {escape(NAMES[highest_test])} has the highest observed test macro-F1 ({pct(summary['models'][highest_test]['macro_f1'])}%), but its validation score ({pct(selection['models'][highest_test]['validation']['macro_f1'])}%) is below the selected model's {pct(selected_result['validation']['macro_f1'])}%. The final model remains {escape(NAMES[selected]).lower()}. This reversal exposes uncertainty from one validation split; switching after observing test scores would invalidate the selection protocol.")
+         pct(selection["models"][name]["validation"]["macro_f1"]) if name in selection["models"] else "--",
+         pct(summary["models"][name]["macro_f1"]), pct(summary["models"][name]["accuracy"]),
+         pct(summary["models"][name]["balanced_accuracy"])] for name in ORDER])
+    table_macro("DifferenceTableRows", [
+        [NAMES[row["variant"]] + " vs " + NAMES[row["reference"]],
+         f"{100 * float(row['val_macro_f1_difference']):+.2f} pp",
+         f"{100 * float(row['test_macro_f1_difference']):+.2f} pp"] for row in differences])
+    matrix = np.asarray(summary["models"][selected]["confusion_matrix"])
+    pairs = sorted(((int(matrix[i, j]), name, summary["class_names"][j])
+                    for i, name in enumerate(summary["class_names"]) for j in range(len(matrix))
+                    if i != j and matrix[i, j] > 0), key=lambda x: (-x[0], x[1], x[2]))[:5]
+    table_macro("ConfusionTableRows", [[true, pred, n] for n, true, pred in pairs])
+    examples = {row["image_id"]: row for row in _csv(Path(figure_dir) / "gallery_examples.csv")}
+    apple = examples.get("apple_black_rot_175.jpg")
+    banana = examples.get("banana_black_leaf_streak_banana black sigatoka (58).jpg")
+    if apple and banana and apple["correct"] == "0" and banana["correct"] == "0":
+        interpretation = (
+            f"The grass-background apple image is labelled {apple['true_class_name']}, but predicted as "
+            f"{apple['predicted_class_name']} with score {float(apple['confidence']):.3f}: the error crosses host "
+            f"boundaries. The banana image includes large leaves and a building background; it is labelled "
+            f"{banana['true_class_name']} but predicted as {banana['predicted_class_name']} with score "
+            f"{float(banana['confidence']):.3f}. This high-confidence error within one host demonstrates "
+            "that a large softmax score need not imply correctness.")
     else:
-        p("The validation-selected configuration also ranks first on test macro-F1. Agreement on this split does not establish that the ranking will persist across seeds or new datasets.")
-    matrix = np.asarray(selected_test['confusion_matrix'])
-    error_pairs = sorted(((int(matrix[i,j]), name, summary['class_names'][j])
-                          for i, name in enumerate(summary['class_names']) for j in range(len(matrix))
-                          if i != j and matrix[i,j] > 0), key=lambda x: (-x[0], x[1], x[2]))[:5]
-    if error_pairs:
-        table(["Table 5. True class", "Predicted class", "Count"],
-              [[true, pred, n] for n,true,pred in error_pairs], [width*0.44, width*0.44, width*0.12])
-    p("Table 5 lists the largest off-diagonal counts of the selected model. The notebook supplies the full confusion matrix (true classes on rows), class-wise precision, recall, F1 and support. Counts reflect both difficulty and class frequency; they do not isolate a biological cause of error.", caption)
-    story.append(PageBreak())
-
-    p("4. Inspecting successes and failures", heading)
-    p(f"Figure 3 uses the frozen <b>{escape(NAMES[selected])}</b> test predictions. It selects up to two correct and two incorrect examples in image-identifier order, taking different hosts where available. These reproducible examples illustrate outcomes; they are not a random sample from which to estimate error frequency.")
-    figure("prediction_gallery", 456)
-    p("Figure 3. True and predicted host-disease labels and the maximum softmax score. Scores are uncalibrated model outputs, not verified probabilities of disease. Missing outcome groups, if any, are labelled explicitly. Images originate from PlantSeg v7 [1, 2]; the gallery manifest preserves their original identifiers.", caption)
-    p("Interpreting the images", subhead)
-    examples = _csv(Path(figure_dir)/"gallery_examples.csv")
-    example_map = {row['image_id']: row for row in examples}
-    apple_error = example_map.get('apple_black_rot_175.jpg')
-    banana_error = example_map.get('banana_black_leaf_streak_banana black sigatoka (58).jpg')
-    if apple_error and banana_error and apple_error['correct'] == '0' and banana_error['correct'] == '0':
-        p(f"The grass-background apple image is labelled {escape(apple_error['true_class_name'])}, but predicted as {escape(apple_error['predicted_class_name'])} with score {float(apple_error['confidence']):.3f}: the error crosses host boundaries. The banana image includes large leaves and a building background; it is labelled {escape(banana_error['true_class_name'])} but predicted as {escape(banana_error['predicted_class_name'])} with score {float(banana_error['confidence']):.3f}. This is a high-confidence error within one host, demonstrating that a large softmax score need not imply correctness.")
-        p("The successful examples are close views of fruit with prominent lesions. Background, viewpoint and lesion scale are plausible contributors to the contrasting errors, but no causal or localisation experiment was performed. Success also does not prove lesion-based attention. Original source watermarks remain visible and image identifiers are preserved for traceability.")
+        interpretation = ("The gallery records specific correct and incorrect decisions. Background, viewpoint, "
+                          "lesion size and similar symptoms are possible sources of error, but their causal roles "
+                          "were not tested. The confusion matrix remains the quantitative error evidence.")
+    lines.append(r"\newcommand{\GalleryInterpretation}{" + _tex(interpretation) + "}")
+    if highest != selected:
+        ranking = (
+            f"{NAMES[highest]} has the highest observed test macro-F1 ({pct(summary['models'][highest]['macro_f1'])}%), "
+            f"but its validation score ({pct(selection['models'][highest]['validation']['macro_f1'])}%) is below "
+            f"the selected model's {pct(selected_result['validation']['macro_f1'])}%. The final model remains "
+            f"{NAMES[selected].lower()}. This reversal exposes uncertainty from one validation split; switching "
+            "after observing test scores would invalidate the selection protocol.")
     else:
-        p("The recorded examples expose specific successful and unsuccessful class decisions. Small lesions, background texture, illumination and symptom similarity may offer misleading cues, but those are hypotheses rather than established causes. No localisation or causal attribution experiment was performed. Success does not prove attention to a diseased region; the full matrix and per-class scores remain the quantitative error evidence.")
-    story.append(PageBreak())
-
-    p("5. Interpretation, reproducibility and disclosure", heading)
-    p("Scope and limitations", subhead)
-    p(f"This is a single-seed, {protocol['epochs']}-epoch comparison on one supplied split, not evidence of statistical significance or diagnostic reliability. Continuing validation gains at the epoch limit leave convergence unresolved. The closed-set model cannot reject unseen diseases or healthy plants. Within-partition duplicates are retained: {summary['n_test']} test filenames contain {unique_test_rgb} unique decoded RGB hashes ({repeated_test_rgb} repeated copies), so samples are not all independent scenes. Resized, cropped or recompressed near-duplicates remain unresolved. Whole-frame resizing can alter shape and dilute small symptoms.")
-    p("Reproduction", subhead)
-    total_training = sum(v['training_seconds'] for v in selection['models'].values())
-    total_cache = sum(v['cache_seconds'] for v in selection['models'].values())
-    hardware = environment.get('hardware', environment['platform'])
-    p(f"Recorded environment: {escape(hardware)}; Python {escape(environment['python'])}, PyTorch {escape(environment['torch'])}, torchvision {escape(environment['torchvision'])}, device {escape(environment['device'])}. Recorded training/validation time totals {total_training/60:.1f} minutes; feature-cache preparation totals {total_cache/60:.1f} minutes separately. These exclude download, audit and final testing. The notebook includes full training and a separately labelled short demonstration. Seeds are fixed; identical floating-point results across devices are not guaranteed.")
-    p("The v7 archive is verified against MD5 9358a66dff88cdd15c4fe009763c40a3. A frozen manifest and recorded protocol/checkpoint hashes link inputs, selected models and results. Cross-partition identical copies retain their original test partition preferentially, then validation, then training; conflicting-label groups are excluded. No image is reassigned. All report figures and tables regenerate from notebook outputs.")
-    p("References", subhead)
-    for reference in [
-        "[1] Wei, T. et al. (2025). A Large-Scale In-the-wild Dataset for Plant Disease Segmentation, v7. Zenodo. doi:10.5281/zenodo.17719108.",
-        "[2] Wei, T. et al. (2026). A Large-Scale In-the-wild Dataset for Plant Disease Segmentation. Scientific Data 13, 205. doi:10.1038/s41597-025-06513-4.",
-        "[3] He, K., Zhang, X., Ren, S. & Sun, J. (2016). Deep Residual Learning for Image Recognition. CVPR, 770-778. doi:10.1109/CVPR.2016.90.",
-        "[4] Chilamkurthy, S. (2025, Jan 27). Transfer Learning for Computer Vision Tutorial. PyTorch. docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html.",
-    ]:
-        p(escape(reference))
-    p("AI use and contributions", subhead)
-    p("OpenAI Codex (GPT-6-based agent) assisted code, experiment orchestration, literature lookup, analysis, visualisation and report drafting. Outputs were checked through dataset checksums, protocol/manifest hashes, numerical tests, executed experiments and report rendering. The human author remains responsible for understanding and verifying the submitted work. No synthetic experiment results are reported.")
-    p("Member name / ID: ____________________<br/>Implementation, experiments, analysis, writing and demonstration contributions: ____________________")
-
-    def page_decoration(canvas, doc):
-        canvas.saveState()
-        canvas.setStrokeColor(colors.HexColor("#dce4e8"))
-        canvas.line(48, 39, A4[0]-48, 39)
-        canvas.setFont("Helvetica", 10)
-        canvas.setFillColor(colors.HexColor("#637386"))
-        canvas.drawString(48, 24, "AIP304 CW2 | Option 1")
-        canvas.drawRightString(A4[0]-48, 24, str(doc.page))
-        canvas.restoreState()
-
-    doc = SimpleDocTemplate(str(output_pdf), pagesize=A4, rightMargin=48, leftMargin=48,
-                            topMargin=42, bottomMargin=51, title="Plant disease recognition in the wild",
-                            author="", subject="AIP304 Coursework 2 - Option 1")
-    doc.build(story, onFirstPage=page_decoration, onLaterPages=page_decoration)
-    pages = len(PdfReader(output_pdf).pages)
-    if pages != 5:
-        raise RuntimeError(f"Report layout produced {pages} pages instead of five; inspect and correct before submission")
+        ranking = ("The validation-selected model also ranks first on test macro-F1. Agreement on this split "
+                   "does not establish that the ranking persists across seeds or datasets.")
+    lines.append(r"\newcommand{\RankingInterpretation}{" + _tex(ranking) + "}")
+    (source / "generated/results.tex").write_text("\n".join(lines) + "\n")
+    (source / "generated/provenance.json").write_text(json.dumps({
+        "manifest_sha256": summary["manifest_sha256"], "selected_model": selected,
+        "result_sources": {name: hashlib.sha256((Path(result_dir) / name).read_bytes()).hexdigest()
+                           for name in ["protocol.json", "selection.json", "test_summary.json", "environment.json"]}
+    }, indent=2) + "\n")
+    if not compile_pdf:
+        return source / "main.tex"
+    pdflatex, bibtex = shutil.which("pdflatex"), shutil.which("bibtex")
+    if not pdflatex or not bibtex:
+        raise RuntimeError("LaTeX sources are ready in reports/latex. Install pdfLaTeX and BibTeX, "
+                           "or use compile_pdf=False and compile main.tex in Overleaf.")
+    build = source / "build"
+    build.mkdir(exist_ok=True)
+    for name in ["main.tex", "references.bib"]:
+        shutil.copy2(source / name, build / name)
+    for name in ["generated", "figures"]:
+        shutil.copytree(source / name, build / name, dirs_exist_ok=True)
+    latex_cmd = [pdflatex, "-no-shell-escape", "-interaction=nonstopmode", "-halt-on-error", "main.tex"]
+    transcript = []
+    for command in [latex_cmd, [bibtex, "main"], latex_cmd, latex_cmd]:
+        result = subprocess.run(command, cwd=build, capture_output=True, text=True, timeout=120)
+        transcript.append(result.stdout + result.stderr)
+        (build / "compile-output.log").write_text("\n".join(transcript))
+        if result.returncode:
+            raise RuntimeError(f"LaTeX compilation failed; inspect {build / 'compile-output.log'}\n"
+                               + (result.stdout + result.stderr)[-2500:])
+    pages = len(PdfReader(build / "main.pdf").pages)
+    if pages > 5:
+        raise RuntimeError(f"LaTeX report has {pages} pages; the coursework limit is five.")
+    shutil.copy2(build / "main.pdf", output_pdf)
     return output_pdf

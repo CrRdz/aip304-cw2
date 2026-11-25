@@ -82,6 +82,26 @@ only when their manifest, configuration and checkpoint hashes agree.
     for name in ["data", "model", "experiment", "presentation"]:
         md(f"### `{name}.py`")
         code(f"%%writefile src/aip304/{name}.py\n" + (ROOT / f"src/aip304/{name}.py").read_text())
+    md("""### Editable LaTeX report
+The report uses `reports/latex/main.tex` and `references.bib`. Measured numbers and
+table rows are regenerated into `generated/results.tex`. All source files and report
+figures are exported even when the runtime lacks LaTeX. With pdfLaTeX and BibTeX
+installed, the notebook also compiles the PDF. Otherwise, upload the generated
+`aip304-cw2-latex.zip` to Overleaf and compile `main.tex` with pdfLaTeX.
+On a fresh Colab/Kaggle Linux runtime, an optional setup command is
+`!apt-get update -qq && apt-get install -y texlive-latex-recommended lmodern`.
+LaTeX is needed only for PDF typesetting; training and figure generation use Python.
+""")
+    templates = {name: (ROOT / 'reports/latex' / name).read_text()
+                 for name in ['main.tex', 'references.bib']}
+    code(f"""latex_templates = {templates!r}
+Path('reports/latex').mkdir(parents=True, exist_ok=True)
+for name, content in latex_templates.items():
+    target = Path('reports/latex') / name
+    if not target.exists():  # Preserve edits to the prose or identity fields on rerun.
+        target.write_text(content)
+print('Editable LaTeX and BibTeX sources are ready.')
+""")
     md("""## Acquire, audit and freeze the dataset
 Use only [PlantSeg v7, record 17719108](https://zenodo.org/records/17719108), with
 MD5 `9358a66dff88cdd15c4fe009763c40a3`. Labels and original partitions are read from
@@ -200,9 +220,22 @@ if MODE == 'full':
     for path in sorted(FIGURES.glob('*.csv')):
         print(path.name)
         display(pd.read_csv(path))
+    import shutil, zipfile
+    latex_available = bool(shutil.which('pdflatex') and shutil.which('bibtex'))
     report_path = build_report(dataset.manifest_path, dataset.image_root, RESULTS, FIGURES,
-                              'reports/aip304-cw2-report.pdf', audit_path='data/manifests/data_audit.json')
+                              'reports/aip304-cw2-report.pdf', audit_path='data/manifests/data_audit.json',
+                              compile_pdf=latex_available)
     display(FileLink(str(report_path)))
+    source_folder = Path('reports/latex')
+    source_zip = Path('reports/aip304-cw2-latex.zip')
+    with zipfile.ZipFile(source_zip, 'w', zipfile.ZIP_DEFLATED) as archive:
+        for path in sorted(source_folder.rglob('*')):
+            if path.is_file() and 'build' not in path.relative_to(source_folder).parts:
+                archive.write(path, path.relative_to(source_folder))
+    display(FileLink(str(source_zip)))
+    if not latex_available:
+        print('LaTeX sources exported. Upload the source ZIP to Overleaf to compile the PDF, '
+              'or install pdfLaTeX/BibTeX and rerun this cell.')
 else:
     print('DEMO ONLY: metrics above verify the pipeline; formal figures/report require a full run.')
 """)

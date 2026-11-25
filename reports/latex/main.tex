@@ -1,0 +1,273 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=20mm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{pdftitle={Plant disease recognition in the wild},
+  pdfsubject={AIP304 Coursework 2 -- Option 1},pdfauthor={}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\textfloatsep}{10pt}
+\setlength{\intextsep}{10pt}
+\setlength{\abovecaptionskip}{5pt}
+\setlength{\belowcaptionskip}{5pt}
+\renewcommand{\arraystretch}{1.18}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\newcommand{\blankfield}{\rule{35mm}{0.35pt}}
+\graphicspath{{figures/}}
+\input{generated/results.tex}
+
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries Plant disease recognition in the wild\par}
+  \vspace{4pt}
+  {\large AIP304 Coursework 2 -- Option 1: CNN image classification\par}
+  \vspace{7pt}
+  Student name(s): \blankfield\qquad Student ID(s): \blankfield
+\end{center}
+
+\section{Problem, context and data}
+We classify a single RGB photograph into its host--disease category. Similar
+symptoms, small lesions and variable backgrounds make this a harder setting than
+uniform leaf photography. PlantSeg provides images taken in the wild, with
+image-level labels and lesion masks~\cite{plantsegv7,plantseg2026}; this Option~1
+study uses only image-level labels. ResNet-18 supplies generic ImageNet
+features~\cite{he2016}. We compare a frozen feature extractor with controlled
+adaptations, following the distinction between feature extraction and fine-tuning
+in the PyTorch tutorial~\cite{pytorchtransfer}.
+
+The prescribed nine-host subset contains \textbf{\ClassCount{} classes}. Labels
+and the official train/validation/test assignments are read from the v7 metadata.
+The audited manifest retains \textbf{\RetainedCount{} images}:
+\TrainCount{} training, \ValCount{} validation and \TestCount{} test images.
+Potato late blight and tomato late blight, for example, remain separate
+host--disease classes. Neither filenames nor host metadata are predictive inputs.
+
+\begin{table}[!htbp]
+\centering
+\caption{Data audit before modelling. Exclusions follow a fixed policy; the
+remaining images keep their original partition.}
+\label{tab:audit}
+\begin{tabularx}{\linewidth}{@{}L r@{}}
+\toprule
+Audit item & Observed result \\
+\midrule
+Original subset / retained images & \RawSubsetCount{} / \RetainedCount{} \\
+Unreadable / excluded images & \UnreadableCount{} / \ExcludedCount{} \\
+Cross-partition exact-duplicate groups & \CrossDuplicateGroups{} \\
+Conflicting-label duplicate groups & \ConflictDuplicateGroups{} \\
+Test filenames / unique decoded RGB hashes & \TestCount{} / \UniqueTestCount{} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.95\linewidth,height=58mm,keepaspectratio]{host_frequencies.png}
+\caption{Retained samples by host and original partition; labels show host
+totals. The notebook provides the complete labelled class-frequency plot and
+exact per-class counts.}
+\label{fig:hosts}
+\end{figure}
+
+\clearpage
+\section{Method and controlled comparisons}
+Each CNN starts independently from
+\texttt{ResNet18\_Weights.IMAGENET1K\_V1} with the same seed (\Seed{}) and a
+fresh \ClassCount{}-way linear head. No PlantSeg- or PlantWild-trained weights
+are used. The stem and residual stages 1--3 are frozen, including their
+batch-normalisation statistics. Stage~4 is also frozen in the baseline, and is
+trainable in the three variants.
+
+\begin{table}[!htbp]
+\centering
+\caption{Predeclared comparisons. Each variant is compared with its immediate
+unmodified reference.}
+\label{tab:methods}
+\begin{tabularx}{\linewidth}{@{}p{43mm}L@{}}
+\toprule
+Configuration & Change and reference \\
+\midrule
+Majority & Predict the most frequent training class. \\
+Frozen CNN & Train only the classification head. \\
+Fine-tuned & Unfreeze residual stage~4; compare with the frozen CNN. \\
+Fine-tuned + weights & Add inverse-square-root frequency weights to the loss;
+compare with fine-tuning. \\
+Fine-tuned + augmentation & Add horizontal flips and mild colour jitter;
+compare with fine-tuning. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+All CNNs receive \ImageSize{} $\times$ \ImageSize{} whole-frame RGB inputs with
+ImageNet mean/std normalisation. Resizing avoids cropping away symptoms but can
+distort aspect ratio. Training augmentation uses horizontal flips with probability
+0.5, brightness/contrast/saturation jitter of 0.1, and hue jitter of 0.02. The loss
+is cross-entropy. Class weights are derived only from training frequencies and
+normalised to have mean one.
+
+The fixed budget is \textbf{\Epochs{} epochs} per CNN, with batch size
+\BatchSize{}, \Optimizer{}, head learning rate \HeadLR{}, stage-4 learning rate
+\StageLR{}, and weight decay \WeightDecay{}. Each checkpoint maximises validation
+macro-F1, keeping the earliest epoch on ties. The final configuration uses the same
+criterion. No stopping or configuration decision uses test results. Deterministic
+features from the common frozen stages are cached in float32; augmented inputs
+are encoded afresh.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=67mm,keepaspectratio]{learning_curves.png}
+\caption{Training batch-mean loss (averaged by batch size) and validation macro-F1.
+Dots mark selected checkpoints. Weighted loss is not exact whole-epoch weighted
+cross-entropy and is not directly comparable with the unweighted curves;
+checkpoint selection uses validation macro-F1.}
+\label{fig:curves}
+\end{figure}
+
+\clearpage
+\section{Frozen evaluation and results}
+All planned configurations and checkpoints were frozen before test inference.
+Validation/test transforms are deterministic, models use evaluation mode, and
+gradients are disabled. Macro-F1 averages class-wise F1 over the fixed class list,
+with undefined values set to zero. Balanced accuracy averages recall over classes
+with test support. All \ClassCount{} classes have support in the retained
+validation and test partitions.
+
+\begin{table}[!htbp]
+\centering
+\caption{Results on \TestCount{} test images. Entries are percentages; an asterisk
+marks the validation-selected model.}
+\label{tab:results}
+\begin{tabularx}{\linewidth}{@{}L rrrr@{}}
+\toprule
+Model & Val F1 & Test F1 & Accuracy & Bal. acc. \\
+\midrule
+\ResultsTableRows
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The selected model is \textbf{\SelectedModel{}}, checkpoint epoch
+\SelectedEpoch{}, with validation macro-F1 \SelectedValFOne{}\% and test
+macro-F1 \SelectedTestFOne{}\%. Selection did not use the best test score.
+
+\begin{table}[!htbp]
+\centering
+\caption{Controlled changes in macro-F1, in percentage points. Positive values
+favour the changed configuration.}
+\label{tab:changes}
+\begin{tabularx}{\linewidth}{@{}L rr@{}}
+\toprule
+Change / reference & Validation & Test \\
+\midrule
+\DifferenceTableRows
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Fine-tuning changes test macro-F1 by \textbf{\FineTuneTestDelta{} percentage
+points} relative to the frozen CNN. Adding weights changes it by
+\WeightedTestDelta{} points, while augmentation changes it by
+\AugmentedTestDelta{} points relative to unweighted fine-tuning. Augmentation's
+validation change is \AugmentedValDelta{} points. These measured effects are
+specific to this seed, split and budget; they are not significance tests.
+
+\textbf{Validation-based selection.} \RankingInterpretation
+
+\begin{table}[!htbp]
+\centering
+\caption{Largest off-diagonal counts for the selected model.}
+\label{tab:confusions}
+\begin{tabularx}{\linewidth}{@{}L L r@{}}
+\toprule
+True class & Predicted class & Count \\
+\midrule
+\ConfusionTableRows
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The notebook supplies the full confusion matrix (true classes on rows), and
+class-wise precision, recall, F1 and support. Counts reflect both difficulty and
+class frequency; they do not isolate a biological cause of error.
+
+\clearpage
+\section{Inspecting successes and failures}
+Figure~\ref{fig:gallery} uses the frozen \SelectedModel{} test predictions.
+It selects up to two correct and two incorrect examples in image-identifier
+order, taking different hosts where available. These reproducible examples
+illustrate outcomes; they are not a random sample from which to estimate error
+frequency.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.89\linewidth,height=132mm,keepaspectratio]{prediction_gallery.png}
+\caption{True and predicted host--disease labels and maximum softmax scores.
+Scores are uncalibrated model outputs, not verified probabilities of disease.
+Images originate from PlantSeg v7~\cite{plantsegv7,plantseg2026}; the gallery
+manifest preserves their original identifiers and sources.}
+\label{fig:gallery}
+\end{figure}
+
+\subsection*{Interpreting the images}
+\GalleryInterpretation
+
+The successful examples are close views of fruit with prominent lesions.
+Background, viewpoint and lesion scale are plausible contributors to the
+contrasting errors, but no causal or localisation experiment was performed.
+Success also does not prove lesion-based attention. Original source watermarks
+remain visible, and image identifiers are preserved for traceability.
+
+\clearpage
+\section{Interpretation, reproducibility and disclosure}
+\subsection*{Scope and limitations}
+This is a single-seed, \Epochs{}-epoch comparison on one supplied split, not
+evidence of statistical significance or diagnostic reliability. Continuing
+validation gains at the epoch limit leave convergence unresolved. The closed-set
+model cannot reject unseen diseases or healthy plants. Within-partition
+duplicates are retained: \TestCount{} test filenames contain \UniqueTestCount{}
+unique decoded RGB hashes (\RepeatedTestCount{} repeated copies), so the samples
+are not all independent scenes. Resized, cropped or recompressed near-duplicates
+remain unresolved. Whole-frame resizing can alter shape and dilute small
+symptoms.
+
+\subsection*{Reproduction}
+The recorded environment is \Hardware{}; Python \PythonVersion{}, PyTorch
+\TorchVersion{}, torchvision \TorchvisionVersion{}, device \Device{}. Recorded
+training/validation time totals \TrainingMinutes{} minutes; feature-cache
+preparation totals \CacheMinutes{} minutes separately. These exclude downloading,
+data auditing and final testing. The notebook includes full training and a
+separately labelled short demonstration. Seeds are fixed; identical
+floating-point results across devices are not guaranteed.
+
+The v7 archive is verified against MD5
+\texttt{9358a66dff88cdd15c4fe009763c40a3}. A frozen manifest and recorded
+protocol/checkpoint hashes link inputs, selected models and results.
+Cross-partition identical copies preferentially retain their original test
+partition, then validation, then training; conflicting-label groups are
+excluded entirely. No image is reassigned. All report figures and data-derived
+tables regenerate from notebook outputs; the editable report is compiled with
+LaTeX and BibTeX.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\subsection*{AI use and contributions}
+OpenAI Codex (GPT-6-based agent; exact runtime build unavailable) assisted with
+code, experiment orchestration, literature lookup, analysis, visualisation,
+report drafting and LaTeX preparation. Outputs were checked through dataset
+checksums, protocol/manifest hashes, numerical tests, executed experiments and
+report rendering. The human author remains responsible for understanding and
+verifying the submitted work. No synthetic experiment results are reported.
+
+Member name / ID: \blankfield
+
+Implementation, experiments, analysis, writing and demonstration contributions:
+
+\rule{\linewidth}{0.35pt}
+\end{document}
