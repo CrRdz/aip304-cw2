@@ -1,9 +1,9 @@
 {
   "n": 460,
-  "macro_f1": 0.6875532934783207,
-  "accuracy": 0.7434782608695653,
-  "balanced_accuracy": 0.6881951492535564,
-  "fixed_class_macro_recall": 0.6881951492535564,
+  "macro_f1": 0.6817318387512573,
+  "accuracy": 0.7391304347826086,
+  "balanced_accuracy": 0.6822519967987761,
+  "fixed_class_macro_recall": 0.6822519967987761,
   "unsupported_class_ids": [],
   "confusion_matrix": [
     [
@@ -142,10 +142,10 @@
       0
     ],
     [
-      1,
+      2,
       0,
       0,
-      13,
+      12,
       0,
       0,
       0,
@@ -835,12 +835,12 @@
       0,
       0,
       0,
-      4,
+      3,
       0,
       0,
       1,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -1946,9 +1946,9 @@
     {
       "class_id": 0,
       "class_name": "apple black rot",
-      "precision": 0.75,
+      "precision": 0.6666666666666666,
       "recall": 0.75,
-      "f1": 0.75,
+      "f1": 0.7058823529411765,
       "support": 8
     },
     {
@@ -1970,9 +1970,9 @@
     {
       "class_id": 3,
       "class_name": "apple scab",
-      "precision": 0.7222222222222222,
-      "recall": 0.7222222222222222,
-      "f1": 0.7222222222222222,
+      "precision": 0.7058823529411765,
+      "recall": 0.6666666666666666,
+      "f1": 0.6857142857142857,
       "support": 18
     },
     {
@@ -2090,9 +2090,9 @@
     {
       "class_id": 18,
       "class_name": "soybean bacterial blight",
-      "precision": 0.8,
-      "recall": 0.8,
-      "f1": 0.8,
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6666666666666666,
       "support": 5
     },
     {
@@ -2130,9 +2130,9 @@
     {
       "class_id": 23,
       "class_name": "soybean rust",
-      "precision": 0.6666666666666666,
+      "precision": 0.5,
       "recall": 0.2857142857142857,
-      "f1": 0.4,
+      "f1": 0.36363636363636365,
       "support": 7
     },
     {

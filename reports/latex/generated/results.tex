@@ -19,42 +19,42 @@
 \newcommand{\HeadLR}{0.001}
 \newcommand{\StageLR}{0.0001}
 \newcommand{\WeightDecay}{0.0001}
-\newcommand{\SelectedModel}{Fine-tuned + weights}
-\newcommand{\SelectedEpoch}{6}
-\newcommand{\SelectedValFOne}{68.76}
-\newcommand{\SelectedTestFOne}{64.48}
-\newcommand{\FineTuneTestDelta}{+9.40}
-\newcommand{\WeightedTestDelta}{+0.45}
-\newcommand{\AugmentedTestDelta}{+4.49}
-\newcommand{\AugmentedValDelta}{-0.16}
+\newcommand{\SelectedModel}{Fine-tuned + augmentation}
+\newcommand{\SelectedEpoch}{8}
+\newcommand{\SelectedValFOne}{68.45}
+\newcommand{\SelectedTestFOne}{69.04}
+\newcommand{\FineTuneTestDelta}{+10.04}
+\newcommand{\WeightedTestDelta}{-0.54}
+\newcommand{\AugmentedTestDelta}{+4.36}
+\newcommand{\AugmentedValDelta}{+0.61}
 \newcommand{\HighestTestModel}{Fine-tuned + augmentation}
-\newcommand{\HighestTestFOne}{68.52}
-\newcommand{\HighestTestValFOne}{67.63}
-\newcommand{\Hardware}{Apple M4 (8-core GPU), MacBook Air, 16 GB unified RAM}
-\newcommand{\PythonVersion}{3.12.16}
-\newcommand{\TorchVersion}{2.15.0}
-\newcommand{\TorchvisionVersion}{0.29.2}
-\newcommand{\Device}{mps}
-\newcommand{\TrainingMinutes}{15.2}
-\newcommand{\CacheMinutes}{0.5}
+\newcommand{\HighestTestFOne}{69.04}
+\newcommand{\HighestTestValFOne}{68.45}
+\newcommand{\Hardware}{NVIDIA A800 80GB PCIe (CUDA 12.6)}
+\newcommand{\PythonVersion}{3.12.13}
+\newcommand{\TorchVersion}{2.7.1+cu126}
+\newcommand{\TorchvisionVersion}{0.22.1+cu126}
+\newcommand{\Device}{cuda}
+\newcommand{\TrainingMinutes}{5.7}
+\newcommand{\CacheMinutes}{0.7}
 \newcommand{\ResultsTableRows}{%
 Majority & -- & 0.33 & 7.62 & 2.33 \\
-Frozen CNN & 56.22 & 54.63 & 60.14 & 54.86 \\
-Fine-tuned & 67.79 & 64.03 & 70.22 & 64.07 \\
-Fine-tuned + weights * & 68.76 & 64.48 & 70.69 & 64.77 \\
-Fine-tuned + augmentation & 67.63 & 68.52 & 73.27 & 67.96 \\
+Frozen CNN & 56.22 & 54.65 & 60.14 & 54.86 \\
+Fine-tuned & 67.84 & 64.68 & 70.69 & 64.48 \\
+Fine-tuned + weights & 68.17 & 64.14 & 70.46 & 64.44 \\
+Fine-tuned + augmentation * & 68.45 & 69.04 & 73.51 & 68.39 \\
 }
 \newcommand{\DifferenceTableRows}{%
-Fine-tuned vs Frozen CNN & +11.57 pp & +9.40 pp \\
-Fine-tuned + weights vs Fine-tuned & +0.97 pp & +0.45 pp \\
-Fine-tuned + augmentation vs Fine-tuned & -0.16 pp & +4.49 pp \\
+Fine-tuned vs Frozen CNN & +11.62 pp & +10.04 pp \\
+Fine-tuned + weights vs Fine-tuned & +0.33 pp & -0.54 pp \\
+Fine-tuned + augmentation vs Fine-tuned & +0.61 pp & +4.36 pp \\
 }
 \newcommand{\ConfusionTableRows}{%
-tomato bacterial leaf spot & tomato septoria leaf spot & 7 \\
-apple scab & apple rust & 6 \\
-tomato yellow leaf curl virus & tomato mosaic virus & 5 \\
-apple scab & apple black rot & 4 \\
-apple scab & citrus canker & 4 \\
+apple scab & citrus canker & 6 \\
+tomato septoria leaf spot & tomato bacterial leaf spot & 5 \\
+wheat bacterial leaf streak (black chaff) & wheat septoria blotch & 5 \\
+apple scab & apple rust & 4 \\
+tomato bacterial leaf spot & tomato septoria leaf spot & 4 \\
 }
-\newcommand{\GalleryInterpretation}{The grass-background apple image is labelled apple black rot, but predicted as tomato late blight with score 0.354: the error crosses host boundaries. The banana image includes large leaves and a building background; it is labelled banana black leaf streak but predicted as banana bunchy top with score 0.854. This high-confidence error within one host demonstrates that a large softmax score need not imply correctness.}
-\newcommand{\RankingInterpretation}{Fine-tuned + augmentation has the highest observed test macro-F1 (68.52\%), but its validation score (67.63\%) is below the selected model's 68.76\%. The final model remains fine-tuned + weights. This reversal exposes uncertainty from one validation split; switching after observing test scores would invalidate the selection protocol.}
+\newcommand{\GalleryInterpretation}{The model correctly identified apple black rot (score 0.710) and banana anthracnose (score 0.998). The model classified apple black rot as tomato late blight (score 0.441). The predicted host changed from apple to tomato. The model classified banana black leaf streak as banana bunchy top (score 0.717). Both labels refer to banana.}
+\newcommand{\RankingInterpretation}{The validation-selected model also ranks first on test macro-F1. Agreement on this split does not establish that the ranking persists across seeds or datasets.}

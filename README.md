@@ -11,7 +11,7 @@ python -m pip install -r requirements.txt
 python scripts/run_experiment.py --report
 ```
 
-Python 3.12 or newer is required by the recorded dependency versions. The script downloads the fixed official 1.1 GB archive, verifies its checksum, audits images, freezes the manifest, trains four models, selects using validation macro-F1, evaluates the frozen configurations and generates the report. A GPU is recommended; CUDA and Apple MPS are detected automatically. The recorded experiment uses Apple M4 (8 GPU cores), 16 GB RAM. The runtime is recorded in the result JSON and report; the archive download depends on the network.
+The pinned dependencies require Python 3.12 or newer. The script downloads the official 1.1 GB archive, verifies its checksum, audits images, freezes the manifest, trains four models, selects using validation macro-F1, evaluates the frozen configurations and generates the report.
 
 ```bash
 python scripts/run_experiment.py --mode demo
@@ -34,12 +34,12 @@ Demo uses at most four training images per class and one epoch, with separate ou
 | `scripts/` | Reproduction, notebook construction/execution and packaging |
 | `data/manifests/` | Frozen labels/splits, exact counts, hashes and exclusions |
 | `data/raw/`, `data/extracted/` | Local dataset; excluded from Git |
-| `artifacts/results/full/` | Formal protocol, training histories and predictions |
-| `artifacts/checkpoints/full/` | Local model checkpoints; included in submission assets, excluded from Git |
-| `notebooks/` | Self-contained notebook with actual executed outputs |
-| `figures/full/`, `reports/` | Generated visualisations/tables and five-page LaTeX PDF |
+| `artifacts/results/full/` | Output destination for the protocol, training histories and predictions |
+| `artifacts/checkpoints/full/` | Output destination for model checkpoints, excluded from Git |
+| `notebooks/` | Self-contained coursework notebook |
+| `figures/full/`, `reports/` | Output destinations for figures, tables and the PDF report |
 | `reports/latex/` | Editable main.tex, BibTeX references, generated result macros and report figures |
-| `submission/` | Collected deliverables and reproducibility assets |
+| `submission/` | Submission instructions and destination for packaged deliverables |
 | `.work/`, `.venv/` | Ignored temporary files, feature cache and isolated environment |
 
 ## Protocol and evidence
@@ -50,23 +50,23 @@ Demo uses at most four training images per class and one epoch, with separate ou
 - Same seed 42, 224-pixel whole-frame inputs, batch 32 and eight epochs for each CNN. Selection uses validation macro-F1 only; test inference follows frozen selection. All planned models are reported, including negative changes.
 - This is a single-seed modest-budget comparison. Numerical differences do not establish statistical significance. Softmax scores are uncalibrated; Option 1 has no unknown-disease rejection.
 
-## Recorded results
+## A800 experiment
 
-All five methods use the same 853 retained test images. The final model is selected by validation macro-F1, not by the test ranking.
+XJTLU SIP Slurm job `3320326` (partition `aiaca800`, elapsed 00:08:49, finished 2026-12-10T18:51:16) ran the full experiment on NVIDIA A800 80GB PCIe with CUDA 12.6, PyTorch 2.7.1+cu126 and torchvision 0.22.1+cu126. All five methods used the same 853 held-out test images.
 
-| Method | Test macro-F1 | Accuracy | Balanced accuracy |
-|---|---:|---:|---:|
-| Majority | 0.33% | 7.62% | 2.33% |
-| Frozen CNN | 54.63% | 60.14% | 54.86% |
-| Last-stage fine-tuning | 64.03% | 70.22% | 64.07% |
-| Fine-tuning + weights **(selected)** | **64.48%** | **70.69%** | **64.77%** |
-| Fine-tuning + augmentation | 68.52% | 73.27% | 67.96% |
+| Method | Validation macro-F1 | Test macro-F1 | Test accuracy | Test balanced accuracy |
+|---|---:|---:|---:|---:|
+| Majority | — | 0.33% | 7.62% | 2.33% |
+| Frozen CNN | 56.22% | 54.65% | 60.14% | 54.86% |
+| Fine-tuning | 67.84% | 64.68% | 70.69% | 64.48% |
+| Fine-tuning + weights | 68.17% | 64.14% | 70.46% | 64.44% |
+| Fine-tuning + augmentation (selected) | 68.45% | 69.04% | 73.51% | 68.39% |
 
-The weighted model was selected at epoch 6 with validation macro-F1 68.76%. Augmentation ranked higher on test but lower on validation (67.63%); the frozen selection is retained. Fine-tuning improved test macro-F1 by 9.40 percentage points over the frozen baseline; weighting added 0.45 points over unweighted fine-tuning. These single-seed differences are descriptive. Training/validation took 15.2 minutes, with 0.5 minutes of feature-cache preparation on the recorded M4, excluding download, audit and final testing.
+Validation macro-F1 selected Fine-tuning + augmentation at epoch 8 (68.45%). Training and validation across the four CNNs took 5.74 minutes, with 0.67 additional minutes for feature-cache preparation.
 
 ## Before submission
 
-The notebook and report intentionally leave student names/identifiers and actual member contributions blank. Fill these accurately and record a video of at most three minutes with every member's face visible during narration. Follow `docs/video-script.md`; the script does not replace the required video. Submit notebook, PDF and video together. Include the supplied checkpoint assets or use full reproduction; a private GitHub link alone is not accessible to the marker. No submission to the course platform is performed by this project.
+Fill student names, identifiers and actual contributions in the notebook and report. Record a video of at most three minutes with every member's face visible during narration and show inference with the selected checkpoint. Follow `docs/video-script.md`. Submit the notebook, PDF and video together. If checkpoints are used for rapid reproduction, include the assets and loading instructions so the marker can access them. No course-platform submission has been made.
 
 AI assistance is disclosed in the notebook and report. Review and understand the code, results and claims before submission.
 

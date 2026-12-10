@@ -1,6 +1,6 @@
 # Verification record
 
-Date: 25 November 2026 (Asia/Shanghai).
+Coursework checks were recorded on 25 November 2026. The A800 run status was updated on 10 December 2026 (Asia/Shanghai).
 
 ## Hidden prompt-injection check
 
@@ -10,25 +10,22 @@ See `security-audit.md`: nine task-sheet pages were parsed and visually compared
 
 Git 2.54.0 and GitHub CLI 2.95.0 were available. The authenticated account was CrRdz. Repository `CrRdz/aip304-cw2` was created and its `isPrivate: true` setting was verified. The connector did not provide repository creation, so the installed GitHub CLI was used.
 
-A project-local Python 3.12.16 virtual environment was created. Direct versions are in `requirements.txt`; full installed versions are in `requirements-lock.txt`. `pip check` reported no broken requirements. PyTorch 2.15.0 and torchvision 0.29.2 imported successfully, Apple MPS was available, and a forward/backward benchmark executed on the M4 GPU. Official ImageNet ResNet-18 weights were downloaded. No system Python environment was modified.
+The project uses an isolated Python environment. Direct dependencies are in `requirements.txt`. The official ImageNet ResNet-18 weights were downloaded.
 
 ## Data, training and evaluation
 
 - Official PlantSeg v7 archive verified against MD5 `9358a66dff88cdd15c4fe009763c40a3`.
 - Full nine-host image readability and exact byte/pixel duplicate audit completed before training.
 - Frozen manifest checksums independently verified; retained data have no cross-partition exact duplicates or conflicting-label identical images. All 43 classes occur in every partition.
-- Twenty automated data/metric tests passed. Classification metrics were independently compared against scikit-learn, including absent-class and undefined-value cases. A separate miniature synthetic lifecycle smoke check exercised all four configurations, checkpoint loading, selection, test evaluation and safe reuse; synthetic results were not used in the report.
-- Four actual full-data training runs completed, eight epochs each. Validation chose weighted fine-tuning at epoch 6. All five planned methods, including majority, were then evaluated on the same 853 test images. No further tuning was performed.
-- Training implementation hashes and checkpoint hashes agree with the frozen protocol. The notebook's embedded source matches those files exactly.
-- RGB-only checkpoint inference was separately verified on CPU; `inference-demo.json` records the actual result.
+- Twenty automated data/metric tests passed. Classification metrics were independently compared against scikit-learn, including absent-class and undefined-value cases. A separate synthetic smoke check exercised all four configurations, checkpoint loading, selection, test evaluation and safe reuse.
+
+A800 experiment record. XJTLU SIP Slurm job `3320326` (partition `aiaca800`, elapsed 00:08:49, finished 2026-12-10T18:51:16) ran on NVIDIA A800 80GB PCIe with CUDA 12.6, PyTorch 2.7.1+cu126 and torchvision 0.22.1+cu126 using Python 3.12.13. Four CNN checkpoints each have eight recorded training epochs. The frozen protocol, manifest, selection and checkpoint hashes matched. Independent scoring of the saved per-image predictions confirmed the reported validation and test metrics. Validation macro-F1 selected Fine-tuning + augmentation at epoch 8 (68.45%). Test macro-F1 was 69.04% across 853 images and 43 classes. Training and validation across the four CNNs took 5.74 minutes, with 0.67 additional minutes for feature-cache preparation.
 
 ## Notebook and report
 
-The standalone notebook executed all 14 code cells without errors on the local Python 3.12/MPS environment and saved outputs. This execution reused the completed runs after integrity checks, regenerated every report figure/table, compiled the LaTeX report and ran real inference. The earlier script execution performed the complete training and final testing. The notebook contains the same complete training code for from-scratch reproduction.
+Independent review checked notebook setup, imports, embedded source, repeat-run working-directory handling and Python version requirements. Execution in a fresh remote Colab or Kaggle runtime remains unverified. Exact cached-run reuse requires matching library build identifiers.
 
-Independent review checked notebook setup, imports, embedded source, repeat-run working-directory handling and Python version requirements. An actual remote Colab or Kaggle runtime was not provisioned or tested. Exact cached-run reuse requires matching library build identifiers; otherwise use a clean full run, or load supplied checkpoints through `scripts/predict.py` for inference.
-
-The report was migrated to editable LaTeX and BibTeX at the user's request. The final A4 PDF contains five pages and uses a 10pt single-column article layout. It compiles with the installed TeX Live 2026 pdfLaTeX and BibTeX, with shell escape disabled and no unresolved references or overfull boxes. All pages were rendered and inspected for text/image overflow and readability. Report numbers and table rows are regenerated from actual stored predictions and histories in `reports/latex/generated/results.tex`; the editable prose and references are in `main.tex` and `references.bib`. The source ZIP includes all report figures for standalone/Overleaf compilation. A TeX-free notebook runtime exports these sources instead of failing to generate figures; it does not claim to have compiled a PDF there. All checkpoint assets are bundled locally for access independent of the private GitHub repository.
+A800 notebook and PDF. The saved notebook contains 14 executed code cells and no error outputs. Its recorded RGB inference on `apple_black_rot_143.jpg` used `cuda` and predicted apple black rot (softmax score 0.711). The report was compiled locally from the downloaded LaTeX tables and figures. The five-page PDF identifies the A800 and CUDA version. The packaged report, executed notebook, editable sources, frozen data manifests and four checkpoints were checked against their source files.
 
 ## Required human completion
 

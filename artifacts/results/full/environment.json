@@ -1,13 +1,12 @@
 {
-  "python": "3.12.16",
-  "platform": "macOS-27.2.1-arm64-arm-64bit",
-  "processor": "arm",
-  "torch": "2.15.0",
-  "torchvision": "0.29.2",
-  "numpy": "2.5.5",
-  "device": "mps",
-  "cuda": "None",
-  "gpu": "mps",
-  "determinism": "fixed seeds; deterministic algorithms requested with warn_only=True; cross-device identity not guaranteed",
-  "hardware": "Apple M4 (8-core GPU), MacBook Air, 16 GB unified RAM"
+  "python": "3.12.13",
+  "platform": "Linux-4.18.0-372.9.1.el8.x86_64-x86_64-with-glibc2.28",
+  "processor": "x86_64",
+  "torch": "2.7.1+cu126",
+  "torchvision": "0.22.1+cu126",
+  "numpy": "1.26.4",
+  "device": "cuda",
+  "cuda": "12.6",
+  "gpu": "NVIDIA A800 80GB PCIe",
+  "determinism": "fixed seeds; deterministic algorithms requested with warn_only=True; cross-device identity not guaranteed"
 }

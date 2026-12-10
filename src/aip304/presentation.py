@@ -240,6 +240,28 @@ def _tex(value):
     return "".join(replacements.get(char, char) for char in str(value))
 
 
+def _gallery_interpretation(examples, manifest):
+    host_by_class = {row["class_name"]: row["host"] for row in manifest}
+    correct = []
+    errors = []
+    for row in examples:
+        truth, prediction = row["true_class_name"], row["predicted_class_name"]
+        score = float(row["confidence"])
+        if row["correct"] == "1":
+            correct.append(f"{truth} (score {score:.3f})")
+        else:
+            true_host, predicted_host = host_by_class[truth], host_by_class[prediction]
+            if true_host == predicted_host:
+                detail = f"Both labels refer to {true_host}."
+            else:
+                detail = f"The predicted host changed from {true_host} to {predicted_host}."
+            errors.append(f"The model classified {truth} as {prediction} (score {score:.3f}). {detail}")
+    sentences = []
+    if correct:
+        sentences.append("The model correctly identified " + " and ".join(correct) + ".")
+    return " ".join(sentences + errors)
+
+
 def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
                  audit_path=None, *, compile_pdf=True):
     """Regenerate measured LaTeX inputs and optionally compile the report.
@@ -273,7 +295,10 @@ def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
     differences = _csv(Path(figure_dir) / "controlled_differences.csv")
     test_delta = {row["variant"]: 100 * float(row["test_macro_f1_difference"]) for row in differences}
     val_delta = {row["variant"]: 100 * float(row["val_macro_f1_difference"]) for row in differences}
-    highest = max(ORDER[1:], key=lambda name: summary["models"][name]["macro_f1"])
+    highest = max(ORDER[1:], key=lambda name: (summary["models"][name]["macro_f1"], name == selected))
+    hardware = environment.get("hardware") or environment["platform"]
+    if environment["device"].startswith("cuda"):
+        hardware = f"{environment['gpu']} (CUDA {environment['cuda']})"
     pct = lambda value: f"{100 * value:.2f}"
     values = {
         "ClassCount": len(summary["class_names"]), "RawSubsetCount": f"{audit['raw_subset_count']:,}",
@@ -296,7 +321,7 @@ def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
         "AugmentedValDelta": f"{val_delta['augmented']:+.2f}",
         "HighestTestModel": NAMES[highest], "HighestTestFOne": pct(summary["models"][highest]["macro_f1"]),
         "HighestTestValFOne": pct(selection["models"][highest]["validation"]["macro_f1"]),
-        "Hardware": environment.get("hardware", environment["platform"]),
+        "Hardware": hardware,
         "PythonVersion": environment["python"], "TorchVersion": environment["torch"],
         "TorchvisionVersion": environment["torchvision"], "Device": environment["device"],
         "TrainingMinutes": f"{sum(v['training_seconds'] for v in selection['models'].values()) / 60:.1f}",
@@ -324,29 +349,16 @@ def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
                     for i, name in enumerate(summary["class_names"]) for j in range(len(matrix))
                     if i != j and matrix[i, j] > 0), key=lambda x: (-x[0], x[1], x[2]))[:5]
     table_macro("ConfusionTableRows", [[true, pred, n] for n, true, pred in pairs])
-    examples = {row["image_id"]: row for row in _csv(Path(figure_dir) / "gallery_examples.csv")}
-    apple = examples.get("apple_black_rot_175.jpg")
-    banana = examples.get("banana_black_leaf_streak_banana black sigatoka (58).jpg")
-    if apple and banana and apple["correct"] == "0" and banana["correct"] == "0":
-        interpretation = (
-            f"The grass-background apple image is labelled {apple['true_class_name']}, but predicted as "
-            f"{apple['predicted_class_name']} with score {float(apple['confidence']):.3f}: the error crosses host "
-            f"boundaries. The banana image includes large leaves and a building background; it is labelled "
-            f"{banana['true_class_name']} but predicted as {banana['predicted_class_name']} with score "
-            f"{float(banana['confidence']):.3f}. This high-confidence error within one host demonstrates "
-            "that a large softmax score need not imply correctness.")
-    else:
-        interpretation = ("The gallery records specific correct and incorrect decisions. Background, viewpoint, "
-                          "lesion size and similar symptoms are possible sources of error, but their causal roles "
-                          "were not tested. The confusion matrix remains the quantitative error evidence.")
+    examples = _csv(Path(figure_dir) / "gallery_examples.csv")
+    interpretation = _gallery_interpretation(examples, manifest)
     lines.append(r"\newcommand{\GalleryInterpretation}{" + _tex(interpretation) + "}")
     if highest != selected:
         ranking = (
             f"{NAMES[highest]} has the highest observed test macro-F1 ({pct(summary['models'][highest]['macro_f1'])}%), "
-            f"but its validation score ({pct(selection['models'][highest]['validation']['macro_f1'])}%) is below "
-            f"the selected model's {pct(selected_result['validation']['macro_f1'])}%. The final model remains "
-            f"{NAMES[selected].lower()}. This reversal exposes uncertainty from one validation split; switching "
-            "after observing test scores would invalidate the selection protocol.")
+            f"with validation macro-F1 {pct(selection['models'][highest]['validation']['macro_f1'])}%. "
+            f"The validation-selected {NAMES[selected].lower()} model scored "
+            f"{pct(selected_result['validation']['macro_f1'])}% on validation. "
+            "All selection decisions preceded test evaluation.")
     else:
         ranking = ("The validation-selected model also ranks first on test macro-F1. Agreement on this split "
                    "does not establish that the ranking persists across seeds or datasets.")

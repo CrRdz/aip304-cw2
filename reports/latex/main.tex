@@ -217,18 +217,15 @@ manifest preserves their original identifiers and sources.}
 \subsection*{Interpreting the images}
 \GalleryInterpretation
 
-The successful examples are close views of fruit with prominent lesions.
-Background, viewpoint and lesion scale are plausible contributors to the
-contrasting errors, but no causal or localisation experiment was performed.
-Success also does not prove lesion-based attention. Original source watermarks
-remain visible, and image identifiers are preserved for traceability.
+The image-level labels let us check the predicted host and disease. Determining
+whether the model relied on the lesions, the background or another visual cue
+would require a separate localisation or intervention experiment.
 
 \clearpage
 \section{Interpretation, reproducibility and disclosure}
 \subsection*{Scope and limitations}
-This is a single-seed, \Epochs{}-epoch comparison on one supplied split, not
-evidence of statistical significance or diagnostic reliability. Continuing
-validation gains at the epoch limit leave convergence unresolved. The closed-set
+This single-seed, \Epochs{}-epoch comparison uses one supplied split.
+It leaves uncertainty about convergence and variation across runs. The closed-set
 model cannot reject unseen diseases or healthy plants. Within-partition
 duplicates are retained: \TestCount{} test filenames contain \UniqueTestCount{}
 unique decoded RGB hashes (\RepeatedTestCount{} repeated copies), so the samples
@@ -237,8 +234,8 @@ remain unresolved. Whole-frame resizing can alter shape and dilute small
 symptoms.
 
 \subsection*{Reproduction}
-The recorded environment is \Hardware{}; Python \PythonVersion{}, PyTorch
-\TorchVersion{}, torchvision \TorchvisionVersion{}, device \Device{}. Recorded
+The experiment ran on \Hardware{} using Python \PythonVersion{}, PyTorch
+\TorchVersion{} and torchvision \TorchvisionVersion{} (device \Device{}). Recorded
 training/validation time totals \TrainingMinutes{} minutes; feature-cache
 preparation totals \CacheMinutes{} minutes separately. These exclude downloading,
 data auditing and final testing. The notebook includes full training and a

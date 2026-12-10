@@ -1,6 +1,6 @@
 {
   "n": 460,
-  "macro_f1": 0.6778693055391528,
+  "macro_f1": 0.6783917804802324,
   "accuracy": 0.7347826086956522,
   "balanced_accuracy": 0.6805547048826059,
   "fixed_class_macro_recall": 0.6805547048826059,
@@ -755,9 +755,9 @@
       2,
       0,
       0,
-      1,
-      2,
       0,
+      2,
+      1,
       0,
       0,
       0,
@@ -2170,9 +2170,9 @@
     {
       "class_id": 28,
       "class_name": "tomato mosaic virus",
-      "precision": 0.3333333333333333,
+      "precision": 0.4,
       "recall": 0.5,
-      "f1": 0.4,
+      "f1": 0.4444444444444444,
       "support": 4
     },
     {
@@ -2186,9 +2186,9 @@
     {
       "class_id": 30,
       "class_name": "tomato yellow leaf curl virus",
-      "precision": 0.2222222222222222,
+      "precision": 0.2,
       "recall": 0.5,
-      "f1": 0.3076923076923077,
+      "f1": 0.2857142857142857,
       "support": 4
     },
     {

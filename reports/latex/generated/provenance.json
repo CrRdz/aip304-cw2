@@ -1,10 +1,10 @@
 {
   "manifest_sha256": "f94623bf706552febe042c6ed7cd6ba2dd1d226db49a14ca01ca6dbf38a79598",
-  "selected_model": "weighted",
+  "selected_model": "augmented",
   "result_sources": {
-    "protocol.json": "fd8c8366ef06e90626b19f341968166d4a7f7a2a0470ce523df7d8ced55955e9",
-    "selection.json": "5416a5d35f38edccafee8249b1a06f2ab1621489e412c3fdff91f19d3d13b637",
-    "test_summary.json": "a53d7befe33844713751c238f085b7ac8f417ef42b017ea7fd9b265de9b8de41",
-    "environment.json": "b7289771975f17c8cb1222e1907bc0c66bf3002f6ccc35c89eb3284104abd291"
+    "protocol.json": "838852dffee94f65735f458cae8858891243e1b18bfe13a5987b079ab0a68de9",
+    "selection.json": "2dae05c6d55f4ba9fff710a920fc41b513b125b8aa51041f210899ccdee6cea4",
+    "test_summary.json": "233d4406c688b83905e98d4fe942c26aae627b2a4a4bead27ce5b4cd98c70808",
+    "environment.json": "2d9946a8300f3e4aac90d6a172377111040f6744315abbc5413ee98d5007ce50"
   }
 }

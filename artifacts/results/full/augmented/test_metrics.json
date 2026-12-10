@@ -1,9 +1,9 @@
 {
   "n": 853,
-  "macro_f1": 0.6851535378347466,
-  "accuracy": 0.7327080890973037,
-  "balanced_accuracy": 0.6796146072542388,
-  "fixed_class_macro_recall": 0.6796146072542388,
+  "macro_f1": 0.6904452007858979,
+  "accuracy": 0.735052754982415,
+  "balanced_accuracy": 0.6838895730545124,
+  "fixed_class_macro_recall": 0.6838895730545124,
   "unsupported_class_ids": [],
   "confusion_matrix": [
     [
@@ -372,10 +372,10 @@
       0,
       0,
       0,
-      3,
-      0,
-      0,
       2,
+      0,
+      0,
+      3,
       0,
       0,
       0,
@@ -1017,9 +1017,9 @@
       0,
       0,
       0,
-      2,
+      1,
       0,
-      12,
+      13,
       0,
       0,
       0,
@@ -1289,12 +1289,12 @@
       0,
       0,
       0,
+      0,
+      0,
+      0,
+      0,
+      0,
       1,
-      0,
-      0,
-      0,
-      0,
-      0,
       3,
       0,
       2,
@@ -1658,13 +1658,13 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       1,
       0,
       1,
       16,
-      1,
+      0,
       2,
       0,
       0,
@@ -1986,9 +1986,9 @@
     {
       "class_id": 5,
       "class_name": "banana black leaf streak",
-      "precision": 0.75,
+      "precision": 0.7741935483870968,
       "recall": 0.96,
-      "f1": 0.8421052631578947,
+      "f1": 0.8571428571428571,
       "support": 25
     },
     {
@@ -2011,8 +2011,8 @@
       "class_id": 8,
       "class_name": "banana cordana leaf spot",
       "precision": 1.0,
-      "recall": 0.25,
-      "f1": 0.4,
+      "recall": 0.375,
+      "f1": 0.5454545454545454,
       "support": 8
     },
     {
@@ -2106,9 +2106,9 @@
     {
       "class_id": 20,
       "class_name": "soybean downy mildew",
-      "precision": 0.6875,
+      "precision": 0.7333333333333333,
       "recall": 0.7857142857142857,
-      "f1": 0.7333333333333333,
+      "f1": 0.7586206896551724,
       "support": 14
     },
     {
@@ -2122,9 +2122,9 @@
     {
       "class_id": 22,
       "class_name": "soybean mosaic",
-      "precision": 0.5454545454545454,
-      "recall": 0.7058823529411765,
-      "f1": 0.6153846153846154,
+      "precision": 0.5909090909090909,
+      "recall": 0.7647058823529411,
+      "f1": 0.6666666666666666,
       "support": 17
     },
     {
@@ -2162,9 +2162,9 @@
     {
       "class_id": 27,
       "class_name": "tomato leaf mold",
-      "precision": 0.875,
+      "precision": 0.8235294117647058,
       "recall": 0.7777777777777778,
-      "f1": 0.8235294117647058,
+      "f1": 0.8,
       "support": 18
     },
     {
@@ -2194,9 +2194,9 @@
     {
       "class_id": 31,
       "class_name": "wheat bacterial leaf streak (black chaff)",
-      "precision": 0.2727272727272727,
+      "precision": 0.25,
       "recall": 0.16666666666666666,
-      "f1": 0.20689655172413793,
+      "f1": 0.2,
       "support": 18
     },
     {
@@ -2242,9 +2242,9 @@
     {
       "class_id": 37,
       "class_name": "wheat stem rust",
-      "precision": 0.9,
+      "precision": 0.9473684210526315,
       "recall": 0.8181818181818182,
-      "f1": 0.8571428571428571,
+      "f1": 0.8780487804878049,
       "support": 22
     },
     {

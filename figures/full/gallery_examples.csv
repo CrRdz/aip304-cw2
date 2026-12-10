@@ -1,5 +1,5 @@
 image_id,path,true_class_id,true_class_name,predicted_class_id,predicted_class_name,confidence,correct
-apple_black_rot_143.jpg,plantseg/images/test/apple_black_rot_143.jpg,0,apple black rot,0,apple black rot,0.7974027395248413,1
-banana_anthracnose_Baidu_0008.jpg,plantseg/images/test/banana_anthracnose_Baidu_0008.jpg,4,banana anthracnose,4,banana anthracnose,0.9988873600959778,1
-apple_black_rot_175.jpg,plantseg/images/test/apple_black_rot_175.jpg,0,apple black rot,26,tomato late blight,0.35418424010276794,0
-banana_black_leaf_streak_banana black sigatoka (58).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (58).jpg,5,banana black leaf streak,6,banana bunchy top,0.8542973399162292,0
+apple_black_rot_143.jpg,plantseg/images/test/apple_black_rot_143.jpg,0,apple black rot,0,apple black rot,0.7103984355926514,1
+banana_anthracnose_Baidu_0008.jpg,plantseg/images/test/banana_anthracnose_Baidu_0008.jpg,4,banana anthracnose,4,banana anthracnose,0.9984502792358398,1
+apple_black_rot_175.jpg,plantseg/images/test/apple_black_rot_175.jpg,0,apple black rot,26,tomato late blight,0.4405895471572876,0
+banana_black_leaf_streak_banana black sigatoka (58).jpg,plantseg/images/test/banana_black_leaf_streak_banana black sigatoka (58).jpg,5,banana black leaf streak,6,banana bunchy top,0.7168877124786377,0

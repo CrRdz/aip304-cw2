@@ -6,8 +6,8 @@
       "model.py": "85fb205aba427ba50a150da5b1af65f2bc1a0aa38ca6a84be35668b7b4b386cc",
       "experiment.py": "52b302a53f8eeb32ad12ca16db29676e0b6cb4f7d7d1cb62b43cb110189e2684"
     },
-    "torch": "2.15.0",
-    "torchvision": "0.29.2"
+    "torch": "2.7.1+cu126",
+    "torchvision": "0.22.1+cu126"
   },
   "mode": "full",
   "seed": 42,

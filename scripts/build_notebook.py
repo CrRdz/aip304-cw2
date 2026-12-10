@@ -255,7 +255,14 @@ sample = manifest[manifest.partition.eq('test')].iloc[0]
 image_path = dataset.image_root / sample['path']
 display(DisplayImage(filename=str(image_path), width=500))
 print('Recorded label:', sample['class_name'])
-display(pd.DataFrame(predict_image(image_path, model, class_names, device, image_size=image_size)))
+predictions = predict_image(image_path, model, class_names, device, image_size=image_size)
+from aip304.experiment import write_json
+write_json(RESULTS / 'inference-demo.json', {
+    'image_id': sample['image_id'], 'true_class': sample['class_name'],
+    'checkpoint': selection['selected_model'], 'device': str(device),
+    'predictions': predictions,
+})
+display(pd.DataFrame(predictions))
 """)
     md("""## Interpretation, limitations and disclosures
 The regenerated report interprets the actual validation and test results and controlled
