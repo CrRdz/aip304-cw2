@@ -1,9 +1,13 @@
 {
   "class_frequencies": "figures/full/class_frequencies.png",
   "host_frequencies": "figures/full/host_frequencies.png",
+  "dataset_overview": "figures/full/dataset_overview.png",
   "learning_curves": "figures/full/learning_curves.png",
   "confusion_matrix": "figures/full/confusion_matrix.png",
+  "confusion_focus": "figures/full/confusion_focus.png",
+  "support_and_hosts": "figures/full/support_and_hosts.png",
   "prediction_gallery": "figures/full/prediction_gallery.png",
   "comparison_csv": "figures/full/model_comparison.csv",
-  "differences_csv": "figures/full/controlled_differences.csv"
+  "differences_csv": "figures/full/controlled_differences.csv",
+  "sensitivity_csv": "figures/full/sensitivity_audit.csv"
 }

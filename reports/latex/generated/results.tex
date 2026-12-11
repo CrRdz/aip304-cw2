@@ -1,16 +1,48 @@
 % Generated from frozen experiment records. Do not edit measured values by hand.
 \newcommand{\ClassCount}{43}
+\newcommand{\FullDatasetCount}{7,774}
 \newcommand{\RawSubsetCount}{4,349}
 \newcommand{\RetainedCount}{4,219}
+\newcommand{\RawTrainCount}{3,007}
+\newcommand{\RawValCount}{475}
+\newcommand{\RawTestCount}{867}
 \newcommand{\TrainCount}{2,906}
 \newcommand{\ValCount}{460}
 \newcommand{\TestCount}{853}
 \newcommand{\UnreadableCount}{0}
 \newcommand{\ExcludedCount}{130}
+\newcommand{\ConflictExcludedCount}{70}
+\newcommand{\CrossExcludedCount}{60}
 \newcommand{\CrossDuplicateGroups}{73}
 \newcommand{\ConflictDuplicateGroups}{34}
+\newcommand{\UniqueTrainCount}{2,843}
+\newcommand{\RepeatedTrainCount}{63}
+\newcommand{\UniqueValCount}{458}
+\newcommand{\RepeatedValCount}{2}
 \newcommand{\UniqueTestCount}{847}
 \newcommand{\RepeatedTestCount}{6}
+\newcommand{\MinWidth}{100}
+\newcommand{\MaxWidth}{5,344}
+\newcommand{\MinHeight}{110}
+\newcommand{\MaxHeight}{5,408}
+\newcommand{\MedWidth}{650}
+\newcommand{\MedHeight}{519}
+\newcommand{\ExtremeARCount}{1,270}
+\newcommand{\ExtremeARPct}{30.1}
+\newcommand{\MaxAR}{4.5}
+\newcommand{\MajorityClass}{citrus canker}
+\newcommand{\MaxTrainCount}{224}
+\newcommand{\MinTrainCount}{19}
+\newcommand{\MinTrainClass}{banana cordana leaf spot}
+\newcommand{\TrainImbalanceRatio}{11.8}
+\newcommand{\MaxTestCount}{65}
+\newcommand{\MinTestCount}{5}
+\newcommand{\TestImbalanceRatio}{13.0}
+\newcommand{\MinWeight}{0.495}
+\newcommand{\MaxWeight}{1.700}
+\newcommand{\WeightRatio}{3.43}
+\newcommand{\MajorityValFOne}{0.31}
+\newcommand{\MajorityValAcc}{7.17}
 \newcommand{\Seed}{42}
 \newcommand{\Epochs}{8}
 \newcommand{\BatchSize}{32}
@@ -19,17 +51,57 @@
 \newcommand{\HeadLR}{0.001}
 \newcommand{\StageLR}{0.0001}
 \newcommand{\WeightDecay}{0.0001}
+\newcommand{\FrozenParams}{22,059}
+\newcommand{\FrozenParamPct}{0.20}
+\newcommand{\FineTuneParams}{8,415,787}
+\newcommand{\FineTuneParamPct}{75.15}
+\newcommand{\TotalParams}{11,198,571}
 \newcommand{\SelectedModel}{Fine-tuned + augmentation}
 \newcommand{\SelectedEpoch}{8}
 \newcommand{\SelectedValFOne}{68.45}
 \newcommand{\SelectedTestFOne}{69.04}
+\newcommand{\SelectedTestAcc}{73.51}
+\newcommand{\SelectedTestBalAcc}{68.39}
+\newcommand{\FineTuneValDelta}{+11.62}
 \newcommand{\FineTuneTestDelta}{+10.04}
+\newcommand{\WeightedValDelta}{+0.33}
 \newcommand{\WeightedTestDelta}{-0.54}
-\newcommand{\AugmentedTestDelta}{+4.36}
 \newcommand{\AugmentedValDelta}{+0.61}
-\newcommand{\HighestTestModel}{Fine-tuned + augmentation}
-\newcommand{\HighestTestFOne}{69.04}
-\newcommand{\HighestTestValFOne}{68.45}
+\newcommand{\AugmentedTestDelta}{+4.36}
+\newcommand{\RareAugDelta}{+8.69}
+\newcommand{\RareWeightDelta}{-1.01}
+\newcommand{\MidAugDelta}{+3.76}
+\newcommand{\CommonAugDelta}{+1.18}
+\newcommand{\SpearmanFT}{0.538}
+\newcommand{\SpearmanWT}{0.501}
+\newcommand{\SpearmanAug}{0.423}
+\newcommand{\EpOneWeightDelta}{+3.07}
+\newcommand{\EpTwoWeightDelta}{+1.85}
+\newcommand{\FrozenEpEightTrainAcc}{80.01}
+\newcommand{\FineTuneEpFiveTrainAcc}{99.52}
+\newcommand{\FineTuneEpEightTrainAcc}{99.72}
+\newcommand{\WeightedEpEightTrainAcc}{99.69}
+\newcommand{\AugEpFourTrainAcc}{94.43}
+\newcommand{\FineTuneEpFourTrainAcc}{98.90}
+\newcommand{\AugMinValLoss}{0.866}
+\newcommand{\TotalErrors}{226}
+\newcommand{\HostCorrectCount}{753}
+\newcommand{\HostAcc}{88.28}
+\newcommand{\SameHostErrors}{126}
+\newcommand{\SameHostErrorPct}{55.8}
+\newcommand{\CrossHostErrors}{100}
+\newcommand{\CrossHostErrorPct}{44.2}
+\newcommand{\HighConfErrors}{60}
+\newcommand{\HighConfErrorPct}{26.5}
+\newcommand{\CorrectMedianConf}{0.967}
+\newcommand{\ErrorMedianConf}{0.577}
+\newcommand{\NearDupTrainTestPairs}{50}
+\newcommand{\NearDupTrainTestUnique}{46}
+\newcommand{\NearDupAnyTestUnique}{50}
+\newcommand{\NearDupConflictTest}{6}
+\newcommand{\UrlOverlapTestUnique}{77}
+\newcommand{\AugNoNearDupFOne}{67.90}
+\newcommand{\AugNoUrlFOne}{68.17}
 \newcommand{\Hardware}{NVIDIA A800 80GB PCIe (CUDA 12.6)}
 \newcommand{\PythonVersion}{3.12.13}
 \newcommand{\TorchVersion}{2.7.1+cu126}
@@ -38,23 +110,27 @@
 \newcommand{\TrainingMinutes}{5.7}
 \newcommand{\CacheMinutes}{0.7}
 \newcommand{\ResultsTableRows}{%
-Majority & -- & 0.33 & 7.62 & 2.33 \\
-Frozen CNN & 56.22 & 54.65 & 60.14 & 54.86 \\
-Fine-tuned & 67.84 & 64.68 & 70.69 & 64.48 \\
-Fine-tuned + weights & 68.17 & 64.14 & 70.46 & 64.44 \\
-Fine-tuned + augmentation * & 68.45 & 69.04 & 73.51 & 68.39 \\
+Majority & -- & 0.31 & 0.33 & 7.62 & 2.33 \\
+Frozen CNN & 8 & 56.22 & 54.65 & 60.14 & 54.86 \\
+Fine-tuned & 6 & 67.84 & 64.68 & 70.69 & 64.48 \\
+Fine-tuned + weights & 6 & 68.17 & 64.14 & 70.46 & 64.44 \\
+Fine-tuned + augmentation * & 8 & 68.45 & 69.04 & 73.51 & 68.39 \\
 }
 \newcommand{\DifferenceTableRows}{%
-Fine-tuned vs Frozen CNN & +11.62 pp & +10.04 pp \\
-Fine-tuned + weights vs Fine-tuned & +0.33 pp & -0.54 pp \\
-Fine-tuned + augmentation vs Fine-tuned & +0.61 pp & +4.36 pp \\
+Fine-tuned vs. Frozen CNN & +11.62 & +10.04 & +3.59 & +14.06 & +8.81 \\
++ Weights vs. Fine-tuned & +0.33 & -0.54 & -1.01 & -0.54 & -0.08 \\
++ Augmentation vs. Fine-tuned & +0.61 & +4.36 & +8.69 & +3.76 & +1.18 \\
 }
-\newcommand{\ConfusionTableRows}{%
-apple scab & citrus canker & 6 \\
-tomato septoria leaf spot & tomato bacterial leaf spot & 5 \\
-wheat bacterial leaf streak (black chaff) & wheat septoria blotch & 5 \\
-apple scab & apple rust & 4 \\
-tomato bacterial leaf spot & tomato septoria leaf spot & 4 \\
+\newcommand{\WorstClassTableRows}{%
+wheat bact. streak & 3/18 & 20.0 & wheat septoria blotch (5) \\
+tomato bacterial spot & 5/16 & 31.2 & tomato septoria spot (4) \\
+tomato mosaic virus & 3/8 & 37.5 & tomato YLCV (2) \\
+tomato septoria spot & 6/18 & 38.7 & tomato bacterial spot (5) \\
+potato early blight & 5/9 & 43.5 & tomato early blight (2) \\
+soybean bact. blight & 6/13 & 48.0 & soybean downy mildew (2) \\
 }
-\newcommand{\GalleryInterpretation}{The model correctly identified apple black rot (score 0.710) and banana anthracnose (score 0.998). The model classified apple black rot as tomato late blight (score 0.441). The predicted host changed from apple to tomato. The model classified banana black leaf streak as banana bunchy top (score 0.717). Both labels refer to banana.}
-\newcommand{\RankingInterpretation}{The validation-selected model also ranks first on test macro-F1. Agreement on this split does not establish that the ranking persists across seeds or datasets.}
+\newcommand{\SensitivityTableRows}{%
+Official test split & 853 & 54.65 & 64.68 & 64.14 & 69.04 \\
+Excl. near-duplicates & 803 & 52.95 & 63.13 & 62.57 & 67.90 \\
+Excl. shared train URL & 776 & 52.81 & 63.03 & 62.83 & 68.17 \\
+}

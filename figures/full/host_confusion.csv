@@ -1,0 +1,10 @@
+true_host,apple,banana,citrus,corn,potato,soybean,tomato,wheat,zucchini
+apple,60,0,8,0,0,4,8,1,1
+banana,0,68,2,0,0,0,3,1,0
+citrus,0,0,82,0,0,0,1,0,0
+corn,0,1,2,71,0,1,0,8,1
+potato,0,0,1,1,20,1,4,0,0
+soybean,1,1,2,0,4,84,4,0,0
+tomato,2,0,1,1,5,4,106,2,4
+wheat,0,1,1,7,0,1,0,217,0
+zucchini,3,0,1,0,0,0,3,3,45

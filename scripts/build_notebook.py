@@ -64,6 +64,7 @@ def recorded_asset_digests(root):
              'majority/test_predictions.csv']
     for name in models:
         names.extend(f'{name}/{split}_predictions.csv' for split in ('val', 'test'))
+        names.append(f'{name}/test_logits.npz')
     digests = {f'results/full/{name}': hashlib.sha256((results / name).read_bytes()).hexdigest()
                for name in names}
     digests.update({f'checkpoints/full/{name}.pt': model['checkpoint_sha256']
@@ -105,11 +106,11 @@ def unpack_recorded_assets(archive_path, expected):
 
 
 def add_setup(nb):
-    nb.md("""# Plant disease recognition in field photographs
+    nb.md("""# Plant disease recognition in the wild
 
-**AIP304 Coursework 2 · Option 1**
+**Chenrui Zhu** (2361387) · **Yize Zheng** (2362042) · **Qi Chen** (2363203)
 
-**Student name(s)** ____________________　 **Student ID(s)** ____________________
+*AIP304 Coursework 2 · Option 1 · CNN image classification*
 
 Can fine-tuning the last stage of an ImageNet ResNet-18 improve recognition across
 43 plant disease classes? We start with a training-majority rule and a frozen CNN,
@@ -136,8 +137,8 @@ The approximately 1.1 GB dataset is downloaded on first use. A GPU speeds up tra
 
 The submitted full run used an NVIDIA A800. Training and validation took about
 six minutes, plus about one minute for feature caching. Download and audit time
-are additional. Notebook runs write their own figures, reports and fresh checkpoints
-under `notebook-runs/`.""")
+are additional. Each analysis cell saves its figures and tables in the run's
+`figures/` directory under `notebook-runs/`.""")
 
     nb.code("""MODE = 'full'        # 'full' or 'demo'
 RUN_SOURCE = 'auto'  # 'auto' or 'train'
@@ -145,7 +146,7 @@ DEVICE = 'auto'      # 'auto', 'cuda', 'mps' or 'cpu'
 ASSETS_ZIP = None    # Optional path if the ZIP is elsewhere, e.g. a Kaggle input.""")
 
     requirements = (nb.root / 'requirements.txt').read_text().splitlines()
-    runtime_packages = {'torch', 'torchvision', 'numpy', 'pandas', 'Pillow', 'matplotlib', 'pypdf'}
+    runtime_packages = {'torch', 'torchvision', 'numpy', 'pandas', 'Pillow', 'matplotlib'}
     recorded = {name: version for name, version in (r.split('==') for r in requirements)
                 if name in runtime_packages}
     nb.md("""The versions printed below describe the current notebook session. The validation
@@ -223,12 +224,21 @@ if USE_SAVED:
 else:
     run_dir = Path(tempfile.mkdtemp(prefix=MODE + '-', dir=run_parent))
     RESULTS, CHECKPOINTS = run_dir / 'results', run_dir / 'checkpoints'
-FIGURES, REPORT_DIR = run_dir / 'figures', run_dir / 'reports'
+FIGURES = run_dir / 'figures'
+FIGURES.mkdir(parents=True, exist_ok=True)
 print('Run:', 'reproduce the recorded full experiment' if USE_SAVED else f'train four CNNs ({MODE})')
 print('Notebook outputs:', run_dir.relative_to(ROOT))""", hidden=True, title="Set up data, checkpoint and output paths")
 
     nb.md("""Pillow reads each photograph as RGB pixels, PyTorch runs the classifier, and
-pandas and Matplotlib turn its predictions into tables and figures.""")
+pandas and Matplotlib turn its predictions into tables and figures. The plots share
+the same model names and colours throughout the experiment.""")
+    plotting_setup = '\n\n'.join(nb.get_source('presentation', name) for name in (
+        'NAMES', 'SHORT_NAMES', 'ORDER', 'COLOURS', 'PARTITION_COLOURS',
+        'INK', 'MUTED', 'GRID_COLOR', 'SPINE_COLOR', 'CARD_BG',
+        'FIGURE_STYLE', 'HEATMAP_CMAP', '_csv', '_save_table',
+        '_short_class', '_spearman_corr', '_macro_f1_subset',
+        '_support_strata', '_letterbox_image',
+    ))
     nb.code("""import csv
 import hashlib
 import io
@@ -248,6 +258,8 @@ from dataclasses import dataclass
 from pathlib import PurePosixPath
 from typing import Any, Iterable
 
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.gridspec import GridSpec, GridSpecFromSubplotSpec
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -257,7 +269,13 @@ from IPython.display import display
 from PIL import Image, ImageOps
 from torch import nn
 from torch.utils.data import DataLoader, Dataset, TensorDataset
-from torchvision import models, transforms""", hidden=True, title="Import the experiment libraries")
+from torchvision import models, transforms""" + "\n\n" + plotting_setup + """
+
+plt.rcParams.update(FIGURE_STYLE)
+
+def save_figure(fig, filename):
+    fig.savefig(FIGURES / filename, dpi=300, bbox_inches='tight', facecolor='white')
+""", hidden=True, title="Import libraries and set up figure and table exports")
 
 
 def add_record_check(nb):
@@ -278,25 +296,40 @@ predictions to the exact image list audited above. A fresh run will produce its 
 
 
 def add_endnotes(nb):
-    nb.md("""## Scope and disclosures
+    nb.md("""## Scope, disclosures, and references
 
-These comparisons use one seed and eight epochs in the full run. Near-duplicates,
-label noise and full-frame resizing can affect the results. The test photographs
-come from PlantSeg, so the scores describe this dataset and label set.
+These controlled comparisons use one random seed (42) and a fixed 8-epoch budget on
+PlantSeg v7's official splits. Whole-frame 224×224 resizing avoids lesion excision at
+leaf margins while distorting extreme aspect ratios, and closed-set softmax probabilities
+remain uncalibrated (26.5% of test errors exceed 0.80 confidence). Post-hoc near-duplicate
+and source-URL sensitivity audits confirm that all model rankings and single-factor
+comparison directions remain unchanged.
 
-**AI assistance.** OpenAI Codex (GPT-6 family) assisted with the implementation,
-protocol checks, literature verification, analysis, figures and writing.
-Verification includes the archive and manifest audits, independent metric checks,
-training and inference runs, and regeneration of the report outputs.
+**AI-use disclosure.** OpenAI Codex (GPT-6 agent) assisted with initial pipeline code,
+experiment orchestration, and notebook packaging; Google Antigravity (Gemini) assisted
+with logical review, literature verification, prose revision, and visualisation redesign.
+All code, citations, sensitivity audits, and numerical claims were verified by the authors
+via archive checksums, 20 unit tests (cross-checked with scikit-learn), executed checkpoints,
+notebook regeneration, and PDF inspection; the authors take full responsibility for the submission.
 
-**Team contributions.** Add each member's name, ID and actual contributions before submission.
+**Author contributions.** Chenrui Zhu, Yize Zheng, and Qi Chen jointly reviewed the protocol,
+verified all outputs, and approve this work; per-member task allocations will be finalised
+prior to submission.
 
 ### References
 
-1. Wei et al. PlantSeg v7 dataset. [Zenodo](https://doi.org/10.5281/zenodo.17719108).
-2. Wei et al. A Large-Scale In-the-wild Dataset for Plant Disease Segmentation. *Scientific Data* 13, 205 (2026). [Article](https://doi.org/10.1038/s41597-025-06513-4).
-3. He et al. Deep Residual Learning for Image Recognition. *CVPR* (2016). [Paper](https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html).
-4. Chilamkurthy. Transfer Learning for Computer Vision Tutorial. [PyTorch](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html).""")
+1. Byrd, J. & Lipton, Z. C. What is the effect of importance weighting in deep learning? *ICML* (PMLR 97), 872–881 (2019).
+2. Chilamkurthy, S. Transfer learning for computer vision tutorial. [PyTorch Docs](https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) (2025).
+3. Dong, J. et al. The impact of fine-tuning paradigms on unknown plant diseases recognition. *Scientific Reports* 14, 17900 (2024). [DOI](https://doi.org/10.1038/s41598-024-66958-2).
+4. Guo, C., Pleiss, G., Sun, Y. & Weinberger, K. Q. On calibration of modern neural networks. *ICML* (PMLR 70), 1321–1330 (2017).
+5. He, K., Zhang, X., Ren, S. & Sun, J. Deep residual learning for image recognition. *IEEE CVPR*, 770–778 (2016). [DOI](https://doi.org/10.1109/CVPR.2016.90).
+6. Loshchilov, I. & Hutter, F. Decoupled weight decay regularization. *ICLR* (2019).
+7. Mohanty, S. P., Hughes, D. P. & Salathé, M. Using deep learning for image-based plant disease detection. *Frontiers in Plant Science* 7, 1419 (2016). [DOI](https://doi.org/10.3389/fpls.2016.01419).
+8. Singh, D. et al. PlantDoc: A dataset for visual plant disease detection. *ACM CoDS-COMAD*, 249–253 (2020). [DOI](https://doi.org/10.1145/3371158.3371196).
+9. Wei, T. et al. A large-scale in-the-wild dataset for plant disease segmentation (PlantSeg v7). [Zenodo](https://doi.org/10.5281/zenodo.17719108) (2025).
+10. Wei, T. et al. A large-scale in-the-wild dataset for plant disease segmentation. *Scientific Data* 13, 205 (2026). [DOI](https://doi.org/10.1038/s41597-025-06513-4).
+11. Yan, S. et al. PAG-MSBNet: Prototype-aware gated multi-scale branch network for open-set crop disease recognition. *Ecological Informatics* 95, 103703 (2026). [DOI](https://doi.org/10.1016/j.ecoinf.2026.103703).
+12. Yosinski, J., Clune, J., Bengio, Y. & Lipson, H. How transferable are features in deep neural networks? *NeurIPS* 27, 3320–3328 (2014).""")
 
 
 def build():

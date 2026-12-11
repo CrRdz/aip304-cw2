@@ -288,21 +288,9 @@ print(f"Selected {choice} at epoch {comparisons[choice]['best_epoch']} "
 print(f"Training device: {hardware['gpu']}; "
       f"{sum(r['training_seconds'] for r in comparisons.values()) / 60:.2f} minutes training and validation, "
       f"{sum(r['cache_seconds'] for r in comparisons.values()) / 60:.2f} minutes preparing features.")""")
-    nb.md("""The diamonds mark the selected epochs on the validation macro-F1 curves. Read
-the loss trend within each run because class weighting changes the objective.
-A falling training loss can coincide with a flat validation score.""")
-    nb.code("""fig, axes = plt.subplots(1, 2, figsize=(10, 3.5))
-for name, result in comparisons.items():
-    history = pd.DataFrame(result['history']).set_index('epoch')
-    axes[0].plot(history.index, history['train_loss'], marker='.', label=name)
-    line, = axes[1].plot(history.index, 100 * history['val_macro_f1'], marker='.', label=name)
-    epoch = result['best_epoch']
-    axes[1].scatter(epoch, 100 * history.loc[epoch, 'val_macro_f1'], color=line.get_color(), marker='D')
-axes[0].set_ylabel('Training loss')
-axes[1].set_ylabel('Validation macro-F1 (%)')
-for ax in axes:
-    ax.set_xlabel('Epoch')
-    ax.set_xticks(range(1, epochs + 1))
-axes[1].legend(fontsize=8)
-fig.tight_layout()
+    nb.md("""The three-panel figure below regenerates **Figure 2** of the report (`learning_curves.png`):
+(a) training optimisation loss, (b) unweighted validation cross-entropy loss on a shared
+scale, and (c) validation macro-F1 with each CNN's selected checkpoint marked.""")
+    nb.code(nb.get_source("presentation", "plot_learning_curves") + "\n\n" + """fig = plot_learning_curves(comparisons, epochs)
+save_figure(fig, 'learning_curves.png')
 plt.show()""")

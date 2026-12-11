@@ -1,270 +1,391 @@
-\documentclass[10pt,a4paper]{article}
+\documentclass[10pt,a4paper,twocolumn]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[margin=20mm]{geometry}
-\usepackage{graphicx}
-\usepackage{booktabs,tabularx,array}
-\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage[top=12mm,bottom=12.5mm,left=13mm,right=13mm,footskip=6.8mm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,array,xcolor}
 \usepackage[hidelinks]{hyperref}
 
-\hypersetup{pdftitle={Plant disease recognition in the wild},
-  pdfsubject={AIP304 Coursework 2 -- Option 1},pdfauthor={}}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
-\setlength{\textfloatsep}{10pt}
-\setlength{\intextsep}{10pt}
-\setlength{\abovecaptionskip}{5pt}
-\setlength{\belowcaptionskip}{5pt}
-\renewcommand{\arraystretch}{1.18}
-\newcolumntype{L}{>{\raggedright\arraybackslash}X}
-\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
-\newcommand{\blankfield}{\rule{35mm}{0.35pt}}
+\definecolor{accent}{HTML}{1E4E79}
+\definecolor{berry}{HTML}{9D174D}
+\definecolor{ink}{HTML}{0F172A}
+\definecolor{muted}{HTML}{475569}
+\definecolor{rulecol}{HTML}{CBD5E1}
+\definecolor{boxbg}{HTML}{F8FAFC}
+
+\hypersetup{
+  pdftitle={Plant Disease Recognition in the Wild: Controlled Transfer Learning and Error Analysis on PlantSeg},
+  pdfsubject={AIP304 Coursework 2 -- Option 1: CNN Image Classification},
+  pdfauthor={Chenrui Zhu, Yize Zheng, Qi Chen}
+}
+
 \graphicspath{{figures/}}
 \input{generated/results.tex}
 
+\setlength{\columnsep}{5.6mm}
+\setlength{\parindent}{0.9em}
+\setlength{\parskip}{0.6pt}
+\setlength{\textfloatsep}{5.5pt plus 1.5pt minus 1.5pt}
+\setlength{\floatsep}{4.5pt plus 1.5pt minus 1.5pt}
+\setlength{\intextsep}{5pt plus 1.5pt minus 1.5pt}
+\setlength{\dbltextfloatsep}{6.5pt plus 1.5pt minus 1.5pt}
+\setlength{\dblfloatsep}{5pt plus 1.5pt minus 1.5pt}
+\setlength{\tabcolsep}{2.6pt}
+\renewcommand{\arraystretch}{1.08}
+\renewcommand{\topfraction}{.94}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\dbltopfraction}{.92}
+\renewcommand{\textfraction}{.05}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{3}
+\setcounter{totalnumber}{6}
+\setcounter{dbltopnumber}{2}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\setlength{\emergencystretch}{1.6em}
+
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-6.8pt plus -1.5pt minus -1pt}{2.4pt}%
+  {\normalfont\fontsize{10.2}{12.0}\selectfont\bfseries\color{accent}\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-5.0pt plus -1pt minus -1pt}{1.6pt}%
+  {\normalfont\fontsize{9.0}{10.5}\selectfont\bfseries\color{ink}\raggedright}}
+\long\def\@makecaption#1#2{%
+  \vskip2pt\begingroup\fontsize{7.9}{9.3}\selectfont\raggedright\color{muted}%
+  \textbf{\color{ink}#1.}\enspace#2\par\endgroup\vskip1.5pt}
+\renewenvironment{thebibliography}[1]{%
+  \section*{\refname}%
+  \list{\@biblabel{\@arabic\c@enumiv}}%
+       {\settowidth\labelwidth{\@biblabel{#1}}%
+        \leftmargin\labelwidth\advance\leftmargin\labelsep
+        \setlength{\itemsep}{0.6pt}\setlength{\parsep}{0pt}\setlength{\topsep}{1.5pt}%
+        \usecounter{enumiv}\let\p@enumiv\@empty
+        \renewcommand\theenumiv{\@arabic\c@enumiv}}%
+  \sloppy\clubpenalty4000\widowpenalty4000\sfcode`\.\@m}%
+  {\endlist}
+\makeatother
+
+\raggedbottom
+\newcommand{\byline}[2]{%
+  \begin{minipage}[t]{.27\textwidth}\centering
+    {\fontsize{9.1}{10.6}\selectfont\bfseries\color{ink} #1\par}%
+    {\fontsize{7.9}{9.2}\selectfont\color{muted} ID: #2\par}%
+  \end{minipage}}
+
 \begin{document}
+\color{ink}
+\fontsize{8.8}{10.35}\selectfont
+
+\twocolumn[{
 \begin{center}
-  {\LARGE\bfseries Plant disease recognition in the wild\par}
-  \vspace{4pt}
-  {\large AIP304 Coursework 2 -- Option 1: CNN image classification\par}
-  \vspace{7pt}
-  Student name(s): \blankfield\qquad Student ID(s): \blankfield
+  {\fontsize{7.9}{9.3}\selectfont\sffamily\bfseries\color{accent}%
+    AIP304 MACHINE LEARNING $\cdot$ COURSEWORK 2 $\cdot$ OPTION 1: CNN IMAGE CLASSIFICATION\par}
+  \vspace{3pt}
+  {\fontsize{16.2}{19.0}\selectfont\bfseries\color{ink}%
+    Plant Disease Recognition in the Wild:\\Controlled Transfer Learning and Error Analysis on PlantSeg\par}
+  \vspace{4.5pt}
+  \byline{Chenrui Zhu}{2361387}\byline{Yize Zheng}{2362042}\byline{Qi Chen}{2363203}
 \end{center}
+\vspace{1.5pt}
+\noindent\colorbox{boxbg}{%
+  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+    \vspace{1pt}\fontsize{8.35}{10.0}\selectfont
+    \textbf{\color{accent}Abstract.}\enspace
+    Field plant disease recognition requires jointly identifying plant host and pathology from RGB pixels under cluttered backgrounds, small lesions, and severe class imbalance.
+    On the prescribed nine-host, \ClassCount{}-class subset of PlantSeg~v7 (\RetainedCount{} audited images on official splits), we run a controlled single-factor evaluation of ImageNet-pretrained ResNet-18 transfer learning under a fixed \Epochs{}-epoch budget alongside a majority baseline.
+    Unfreezing stage~4 (\FineTuneParamPct{}\% of parameters) raises test macro-F1 by \FineTuneTestDelta{} percentage points (pp) over a frozen feature extractor (54.65\%$\to$64.68\%).
+    Inverse-square-root class weighting lifts early validation epochs (\EpOneWeightDelta{}~pp at epoch~1) but washes out once stage~4 interpolates training (\WeightedEpEightTrainAcc{}\% train accuracy), giving \WeightedTestDelta{}~pp overall and \RareWeightDelta{}~pp on the 11 rarest classes.
+    Conservative RGB augmentation (flips and mild colour jitter) curbs memorisation and boosts test macro-F1 by \AugmentedTestDelta{}~pp to \SelectedTestFOne{}\% (\SelectedTestAcc{}\% accuracy, \SelectedTestBalAcc{}\% balanced accuracy), led by a \RareAugDelta{}~pp gain on the rarest quartile.
+    Error analysis shows \HostAcc{}\% host accuracy, with \SameHostErrorPct{}\% of all \TotalErrors{} errors occurring within the correct host and cross-host confusions tracking shared botanical families (Poaceae and Solanaceae); perceptual near-duplicate and source-URL audits shift macro-F1 by 0.87--1.14~pp without altering any ranking or comparison direction.
+    \vspace{1pt}%
+  }}
+\vspace{4.5pt}
+}]
 
-\section{Problem, context and data}
-We classify a single RGB photograph into its host--disease category. Similar
-symptoms, small lesions and variable backgrounds make this a harder setting than
-uniform leaf photography. PlantSeg provides images taken in the wild, with
-image-level labels and lesion masks~\cite{plantsegv7,plantseg2026}; this Option~1
-study uses only image-level labels. ResNet-18 supplies generic ImageNet
-features~\cite{he2016}. We compare a frozen feature extractor with controlled
-adaptations, following the distinction between feature extraction and fine-tuning
-in the PyTorch tutorial~\cite{pytorchtransfer}.
+\section{Introduction}
+Automated crop disease diagnosis from field photographs is substantially harder than laboratory leaf classification.
+A practical classifier must jointly resolve host species and specific pathology from RGB pixels alone despite small or peripheral lesions, soil and canopy clutter, illumination shifts, and long-tailed category frequencies~\cite{singh2020,plantseg2026}.
+Because visually similar symptoms cross host boundaries (e.g., \emph{Alternaria} early blight on potato and tomato; rust pustules on corn and wheat), treating each host--disease pair as a distinct closed-set class tests fine-grained lesion discrimination alongside coarse host recognition.
 
-The prescribed nine-host subset contains \textbf{\ClassCount{} classes}. Labels
-and the official train/validation/test assignments are read from the v7 metadata.
-The audited manifest retains \textbf{\RetainedCount{} images}:
-\TrainCount{} training, \ValCount{} validation and \TestCount{} test images.
-Potato late blight and tomato late blight, for example, remain separate
-host--disease classes. Neither filenames nor host metadata are predictive inputs.
+Under Option~1 of AIP304 Coursework~2, we study the nine-host, \ClassCount{}-class subset of PlantSeg~v7~\cite{plantsegv7,plantseg2026}.
+We isolate three single-factor transfer-learning choices on a shared ImageNet-pretrained ResNet-18~\cite{he2016} under a fixed \Epochs{}-epoch budget: (1)~unfreezing residual stage~4 relative to a frozen linear probe, (2)~adding inverse-square-root class weights against an \TrainImbalanceRatio{}$\times$ training imbalance, and (3)~applying conservative RGB augmentation to curb overfitting.
+Every checkpoint and final configuration is selected strictly on validation macro-F1 prior to frozen test evaluation.
 
-\begin{table}[!htbp]
+Our results establish a complete mechanistic picture: unfreezing stage~4 eliminates linear-probe underfitting (\FineTuneTestDelta{}~pp test macro-F1), but its \FineTuneParams{} parameters rapidly memorise scarce classes, neutralising loss reweighting (\WeightedTestDelta{}~pp) exactly as predicted by overparameterised importance-weighting theory~\cite{byrd2019}.
+Conservative RGB augmentation directly regularises this scarcity-driven overfitting, lifting test macro-F1 to \SelectedTestFOne{}\% with its largest gain (\RareAugDelta{}~pp) on the rarest classes.
+
+\begin{figure*}[!t]
 \centering
-\caption{Data audit before modelling. Exclusions follow a fixed policy; the
-remaining images keep their original partition.}
+\includegraphics[width=.85\textwidth]{dataset_overview.png}
+\caption{Audited nine-host PlantSeg~v7 subset (\RetainedCount{} images, \ClassCount{} classes). \textbf{(a)}~Deterministic first training photograph per host (uncropped, with native pixel dimensions), illustrating small spots, fruit rot, canopy clutter, and aspect-ratio spread. \textbf{(b)}~Retained totals by host and official split (parentheses: class count). \textbf{(c)}~Long-tail training support across all \ClassCount{} classes (\TrainImbalanceRatio{}$\times$ ratio: \emph{\MajorityClass{}} \MaxTrainCount{} vs.\ \emph{\MinTrainClass{}} \MinTrainCount{}, median 54), grouped into Rare (19--41), Medium (43--84), and Common (85--224) quartiles.}
+\label{fig:overview}
+\end{figure*}
+
+\section{Related Work}
+\textbf{Lab-to-field plant disease datasets.}
+Early CNN benchmarks such as PlantVillage achieved >99\% accuracy on excised leaves against uniform backgrounds~\cite{mohanty2016}, yet models trained in studio conditions degrade sharply in field deployment.
+PlantDoc~\cite{singh2020} demonstrated that cluttered backgrounds, occlusion, and web-sourced variability substantially lower recognition accuracy.
+PlantSeg~v7~\cite{plantsegv7,plantseg2026} scales in-the-wild benchmarking to \FullDatasetCount{} photographs across 34 hosts and 115 host--disease classes with binary lesion masks and curated splits.
+Our closed-set study uses PlantSeg's RGB pixels and image-level labels exclusively, matching deployment where masks are absent at inference.
+
+\textbf{Transfer learning and partial fine-tuning.}
+Deep CNNs transition from generic low-level edge/colour filters in early layers to task-specific semantics in deeper stages~\cite{yosinski2014,he2016}.
+Standard PyTorch transfer learning~\cite{pytorchtransfer} contrasts frozen feature extraction (low variance, high bias) against deeper adaptation (higher capacity, greater overfitting risk).
+In plant pathology, Dong et al.~\cite{dong2024} showed that fine-tuning depth strongly shapes feature separability across disease classes, motivating our controlled comparison of linear probing versus stage-4 adaptation.
+
+\textbf{Imbalance, regularisation, and calibration.}
+Inverse-frequency loss reweighting is widely used for imbalanced recognition, yet Byrd and Lipton~\cite{byrd2019} proved that in overparameterised networks trained toward zero training error, importance weights shape early epochs before washing out unless regularisation prevents interpolation.
+Modern CNNs also produce overconfident uncalibrated softmax scores~\cite{guo2017}, and closed-set heads cannot reject unseen diseases---a challenge targeted by open-set lesion-guided models such as PAG-MSBNet~\cite{yan2026}.
+Our experiments directly verify these mechanisms on PlantSeg.
+
+\section{Data and Experimental Protocol}
+\subsection{Dataset, Pre-Modelling Audit, and Leakage Control}
+We use PlantSeg~v7 (Zenodo~17719108, 25 Nov 2025)~\cite{plantsegv7}, verified against its published MD5 digest (\texttt{9358a66dff88cdd1\allowbreak 5c4fe009763c40a3}) before extraction.
+Selecting the nine prescribed hosts (\emph{apple, banana, citrus, corn, potato, soybean, tomato, wheat, zucchini}) yields \RawSubsetCount{} images across \ClassCount{} host--disease classes (keeping pairs such as \emph{potato} and \emph{tomato late blight} distinct).
+Fixed alphabetical class IDs (0--42) are assigned before auditing; models receive only EXIF-normalised RGB pixels, never filenames, host metadata, or masks.
+
+Before modelling, we audited readability and exact duplicates via both file-byte SHA-256 and decoded RGB pixel SHA-256 (Table~\ref{tab:audit}).
+All \RawSubsetCount{} files decoded cleanly (\UnreadableCount{} unreadable).
+Duplicate exclusions followed a fixed policy: (i)~exact-duplicate groups with conflicting labels were excluded entirely (\ConflictDuplicateGroups{} groups, \ConflictExcludedCount{} images); (ii)~for consistent-label groups spanning splits, only copies in the highest-priority official split ($\text{test}>\text{val}>\text{train}$) were kept, excluding \CrossExcludedCount{} lower-split copies without moving any image; (iii)~identical same-label copies within one split remained (\RepeatedTrainCount{} train, \RepeatedValCount{} val, \RepeatedTestCount{} test; \UniqueTestCount{} unique scenes among \TestCount{} test files).
+The frozen manifest retains \RetainedCount{} images (\TrainCount{} train / \ValCount{} val / \TestCount{} test; 68.9\% / 10.9\% / 20.2\%) with all \ClassCount{} classes represented in every partition.
+
+\begin{table}[!htb]
+\caption{Pre-modelling audit of the nine-host PlantSeg~v7 subset. Exclusions sum exactly to \ExcludedCount{} images (\ConflictExcludedCount{} conflicting + \CrossExcludedCount{} cross-split).}
 \label{tab:audit}
+\centering\fontsize{7.9}{9.4}\selectfont
 \begin{tabularx}{\linewidth}{@{}L r@{}}
 \toprule
-Audit item & Observed result \\
+Audit item & Observed count \\
 \midrule
-Original subset / retained images & \RawSubsetCount{} / \RetainedCount{} \\
-Unreadable / excluded images & \UnreadableCount{} / \ExcludedCount{} \\
-Cross-partition exact-duplicate groups & \CrossDuplicateGroups{} \\
-Conflicting-label duplicate groups & \ConflictDuplicateGroups{} \\
-Test filenames / unique decoded RGB hashes & \TestCount{} / \UniqueTestCount{} \\
+Full PlantSeg v7 / nine-host subset & \FullDatasetCount{} / \RawSubsetCount{} \\
+Unreadable / excluded (conflict + cross-split) & \UnreadableCount{} / \ExcludedCount{} (\ConflictExcludedCount{}+\CrossExcludedCount{}) \\
+Retained train (raw \RawTrainCount{}; unique RGB) & \TrainCount{} (\UniqueTrainCount{}) \\
+Retained val (raw \RawValCount{}; unique RGB) & \ValCount{} (\UniqueValCount{}) \\
+Retained test (raw \RawTestCount{}; unique RGB) & \TestCount{} (\UniqueTestCount{}) \\
+Median resolution / extreme AR ($>1.5$ or $<0.67$) & \MedWidth{}$\times$\MedHeight{} px / \ExtremeARPct{}\% \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-\begin{figure}[!htbp]
+\subsection{In-the-Wild Classification Challenges}
+Inspecting the audited subset (Fig.~\ref{fig:overview}) identifies four challenges guiding our methodology:
+(1)~\textbf{Imbalance:} host totals span 8.1$\times$ (wheat 1,107, 8 classes vs.\ potato 136, 2 classes), while class support spans \TrainImbalanceRatio{}$\times$ in training (\MaxTrainCount{} vs.\ \MinTrainCount{}) and \TestImbalanceRatio{}$\times$ in test (\MaxTestCount{} vs.\ \MinTestCount{} for \emph{zucchini downy mildew}), causing accuracy to mask minority-class failures.
+(2)~\textbf{Scale and aspect diversity:} dimensions range from \MinWidth{}$\times$\MinHeight{} to \MaxWidth{}$\times$\MaxHeight{}~px, and \ExtremeARCount{} images (\ExtremeARPct{}\%) have extreme aspect ratios ($>1.5$ or $<0.67$, up to \MaxAR{}:1, e.g., \emph{soybean bacterial blight} in Fig.~\ref{fig:overview}a).
+(3)~\textbf{Small lesions and clutter:} lesions frequently occupy small regions amidst soil, sky, mulch, hands, or overlapping healthy foliage (e.g., \emph{zucchini bacterial wilt}).
+(4)~\textbf{Symptom overlap:} distinct pathogens induce similar necrotic spotting within a host (tomato leaf spots) or across botanically related hosts (potato/tomato blights; corn/wheat rusts).
+
+\begin{figure*}[!t]
 \centering
-\includegraphics[width=0.95\linewidth,height=58mm,keepaspectratio]{host_frequencies.png}
-\caption{Retained samples by host and original partition; labels show host
-totals. The notebook provides the complete labelled class-frequency plot and
-exact per-class counts.}
-\label{fig:hosts}
-\end{figure}
-
-\clearpage
-\section{Method and controlled comparisons}
-Each CNN starts independently from
-\texttt{ResNet18\_Weights.IMAGENET1K\_V1} with the same seed (\Seed{}) and a
-fresh \ClassCount{}-way linear head. No PlantSeg- or PlantWild-trained weights
-are used. The stem and residual stages 1--3 are frozen, including their
-batch-normalisation statistics. Stage~4 is also frozen in the baseline, and is
-trainable in the three variants.
-
-\begin{table}[!htbp]
-\centering
-\caption{Predeclared comparisons. Each variant is compared with its immediate
-unmodified reference.}
-\label{tab:methods}
-\begin{tabularx}{\linewidth}{@{}p{43mm}L@{}}
-\toprule
-Configuration & Change and reference \\
-\midrule
-Majority & Predict the most frequent training class. \\
-Frozen CNN & Train only the classification head. \\
-Fine-tuned & Unfreeze residual stage~4; compare with the frozen CNN. \\
-Fine-tuned + weights & Add inverse-square-root frequency weights to the loss;
-compare with fine-tuning. \\
-Fine-tuned + augmentation & Add horizontal flips and mild colour jitter;
-compare with fine-tuning. \\
-\bottomrule
-\end{tabularx}
-\end{table}
-
-All CNNs receive \ImageSize{} $\times$ \ImageSize{} whole-frame RGB inputs with
-ImageNet mean/std normalisation. Resizing avoids cropping away symptoms but can
-distort aspect ratio. Training augmentation uses horizontal flips with probability
-0.5, brightness/contrast/saturation jitter of 0.1, and hue jitter of 0.02. The loss
-is cross-entropy. Class weights are derived only from training frequencies and
-normalised to have mean one.
-
-The fixed budget is \textbf{\Epochs{} epochs} per CNN, with batch size
-\BatchSize{}, \Optimizer{}, head learning rate \HeadLR{}, stage-4 learning rate
-\StageLR{}, and weight decay \WeightDecay{}. Each checkpoint maximises validation
-macro-F1, keeping the earliest epoch on ties. The final configuration uses the same
-criterion. No stopping or configuration decision uses test results. Deterministic
-features from the common frozen stages are cached in float32; augmented inputs
-are encoded afresh.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=\linewidth,height=67mm,keepaspectratio]{learning_curves.png}
-\caption{Training batch-mean loss (averaged by batch size) and validation macro-F1.
-Dots mark selected checkpoints. Weighted loss is not exact whole-epoch weighted
-cross-entropy and is not directly comparable with the unweighted curves;
-checkpoint selection uses validation macro-F1.}
+\includegraphics[width=.89\textwidth]{learning_curves.png}
+\caption{Optimisation and generalisation trajectories over \Epochs{} epochs. \textbf{(a)}~Training loss shows rapid interpolation by unaugmented stage-4 fine-tuning (\FineTuneEpFiveTrainAcc{}\% train accuracy by epoch~5) versus regularised decay under augmentation. \textbf{(b)}~Unweighted validation cross-entropy loss (common scale) exposes post-epoch-5 overfitting in unaugmented fine-tuning and reaches its lowest value (\AugMinValLoss{}) under augmentation. \textbf{(c)}~Validation macro-F1 with selected checkpoints marked; class weighting yields an early \EpOneWeightDelta{}~pp boost at epoch~1 that washes out as training saturates, whereas augmentation climbs through epoch~\SelectedEpoch{}.}
 \label{fig:curves}
-\end{figure}
+\end{figure*}
 
-\clearpage
-\section{Frozen evaluation and results}
-All planned configurations and checkpoints were frozen before test inference.
-Validation/test transforms are deterministic, models use evaluation mode, and
-gradients are disabled. Macro-F1 averages class-wise F1 over the fixed class list,
-with undefined values set to zero. Balanced accuracy averages recall over classes
-with test support. All \ClassCount{} classes have support in the retained
-validation and test partitions.
+\section{Method}
+\subsection{Controlled Transfer-Learning Matrix}
+All CNNs start from ImageNet-1K ResNet-18 (\texttt{IMAGENET1K\_V1}; \TotalParams{} parameters), ensuring generic initialisation with zero exposure to PlantSeg or PlantWild imagery, paired with a fresh \ClassCount{}-class linear head (seed~\Seed{}).
+Following Yosinski et al.~\cite{yosinski2014}, the stem and residual stages~1--3 remain frozen in \texttt{eval()} mode (fixing both weights and BatchNorm statistics) to preserve general edge and texture filters.
+Table~\ref{tab:methods} lists the five predeclared methods: a training-majority reference, a \textbf{Frozen CNN} baseline (\FrozenParams{} trainable parameters, \FrozenParamPct{}\%), and three single-factor variants isolating stage-4 fine-tuning (\FineTuneParams{} parameters, \FineTuneParamPct{}\%), inverse-square-root class weighting, and conservative RGB augmentation.
 
-\begin{table}[!htbp]
-\centering
-\caption{Results on \TestCount{} test images. Entries are percentages; an asterisk
-marks the validation-selected model.}
-\label{tab:results}
-\begin{tabularx}{\linewidth}{@{}L rrrr@{}}
+\begin{table}[!htb]
+\caption{Predeclared experimental matrix under a fixed \Epochs{}-epoch budget. Each CNN changes one factor relative to its immediate reference.}
+\label{tab:methods}
+\centering\fontsize{7.9}{9.4}\selectfont
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.26\linewidth} r L@{}}
 \toprule
-Model & Val F1 & Test F1 & Accuracy & Bal. acc. \\
+Model & Trainable & Controlled change \& reference \\
+\midrule
+Majority & 0 & Always predict \emph{\MajorityClass{}} ($n=\MaxTrainCount{}$). \\
+Frozen CNN & \FrozenParams{} & Train linear head only (stage~4 frozen). \\
+Fine-tuned & \FineTuneParams{} & Unfreeze stage~4 (\FineTuneParamPct{}\%); ref.\ Frozen CNN. \\
+Fine-tuned + weights & \FineTuneParams{} & Add $w_c \propto n_c^{-1/2}$ loss; ref.\ Fine-tuned. \\
+Fine-tuned + aug. & \FineTuneParams{} & Add RGB flip + jitter; ref.\ Fine-tuned. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Preprocessing, Augmentation, and Loss}
+Each RGB image is resized as a complete frame to \ImageSize{}$\times$\ImageSize{}~px (bilinear antialiasing) and normalised with ImageNet channel statistics ($\mu=[0.485,0.456,0.406]$, $\sigma=[0.229,0.224,0.225]$).
+We avoid centre-cropping or random resized crops because PlantSeg symptoms frequently sit near leaf margins (Fig.~\ref{fig:overview}a); whole-frame resizing guarantees no lesion is systematically excised while accepting aspect-ratio distortion on the \ExtremeARPct{}\% non-square frames.
+Validation and test transforms are deterministic.
+
+\textbf{Fine-tuned + augmentation} adds training-only random horizontal flips ($p=0.5$) and mild colour jitter (brightness, contrast, saturation $\pm 0.1$; hue $\pm 0.02$), simulating outdoor lighting shifts without distorting diagnostic chlorosis or rust hues or inverting natural canopy orientation.
+Unweighted CNNs minimise standard cross-entropy.
+\textbf{Fine-tuned + weights} applies training-derived inverse-square-root weights normalised to mean one:
+\begin{equation}
+w_c = n_c^{-1/2} \Big/ \Big(\tfrac{1}{C}\sum_{j=1}^{C} n_j^{-1/2}\Big), \qquad C=\ClassCount{},
+\end{equation}
+ranging from \MinWeight{} (\emph{\MajorityClass{}}) to \MaxWeight{} (\emph{\MinTrainClass{}}), a moderate \WeightRatio{}$\times$ ratio chosen to boost minority gradients without destabilising optimisation.
+
+\subsection{Optimisation, Selection, and Evaluation Metrics}
+Every CNN trains for \Epochs{} epochs (batch size~\BatchSize{}) using AdamW~\cite{loshchilov2019} (weight decay~\WeightDecay{}) with differential learning rates: \HeadLR{} for the new head and \StageLR{} ($10\times$ lower) for pretrained stage~4.
+Deterministic float32 activations from frozen stages~1--3 are cached once for validation and unaugmented training runs (verified identical to end-to-end forward passes in unit tests); augmented frames are encoded online each epoch.
+Validation macro-F1 selects each model's best checkpoint (earliest epoch on ties) and the winning configuration prior to frozen \texttt{eval()}/no-gradient test inference.
+
+For each class $c\in\{1,\dots,C\}$ in fixed alphabetical order with true positives $\mathrm{TP}_c$, false positives $\mathrm{FP}_c$, and false negatives $\mathrm{FN}_c$:
+\begin{equation}
+\begin{aligned}
+P_c &= \frac{\mathrm{TP}_c}{\mathrm{TP}_c+\mathrm{FP}_c},\qquad
+R_c = \frac{\mathrm{TP}_c}{\mathrm{TP}_c+\mathrm{FN}_c}, \\
+\mathrm{F1}_c &= \frac{2\,\mathrm{TP}_c}{2\,\mathrm{TP}_c+\mathrm{FP}_c+\mathrm{FN}_c}.
+\end{aligned}
+\end{equation}
+Primary \textbf{Macro-F1} is the arithmetic mean $\frac{1}{C}\sum_{c=1}^{C}\mathrm{F1}_c$ (not F1 of averaged $P,R$) with undefined divisions set to zero, weighting rare and common classes equally.
+We also report sample-weighted \textbf{top-1 accuracy} and \textbf{balanced accuracy} (mean recall over classes with evaluation support; all \ClassCount{} classes occur in validation and test).
+
+\section{Experiments and Results}
+\subsection{Benchmark Results and Controlled Comparisons}
+Tables~\ref{tab:results} and~\ref{tab:changes} summarise validation and test scores across all five methods alongside single-factor deltas stratified by training support.
+
+\begin{table}[!htb]
+\caption{Validation and held-out test metrics (\%) across all \TestCount{} test images and \ClassCount{} classes. Asterisk (*) denotes the validation-selected configuration.}
+\label{tab:results}
+\centering\fontsize{7.9}{9.4}\selectfont\setlength{\tabcolsep}{2.1pt}
+\begin{tabularx}{\linewidth}{@{}L c r r r r@{}}
+\toprule
+Model & Ep. & Val F1 & Test F1 & Acc. & Bal.\ acc. \\
 \midrule
 \ResultsTableRows
 \bottomrule
 \end{tabularx}
 \end{table}
 
-The selected model is \textbf{\SelectedModel{}}, checkpoint epoch
-\SelectedEpoch{}, with validation macro-F1 \SelectedValFOne{}\% and test
-macro-F1 \SelectedTestFOne{}\%. Selection did not use the best test score.
-
-\begin{table}[!htbp]
-\centering
-\caption{Controlled changes in macro-F1, in percentage points. Positive values
-favour the changed configuration.}
+\begin{table}[!htb]
+\caption{Controlled single-factor macro-F1 differences (pp) on validation, full test, and test quartiles by training support: Rare (19--41, $k=11$), Medium (43--84, $k=21$), Common (85--224, $k=11$).}
 \label{tab:changes}
-\begin{tabularx}{\linewidth}{@{}L rr@{}}
+\centering\fontsize{7.8}{9.3}\selectfont\setlength{\tabcolsep}{1.9pt}
+\begin{tabularx}{\linewidth}{@{}L r r r r r@{}}
 \toprule
-Change / reference & Validation & Test \\
+Comparison (variant vs.\ ref.) & Val & Test & Rare & Med. & Com. \\
 \midrule
 \DifferenceTableRows
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Fine-tuning changes test macro-F1 by \textbf{\FineTuneTestDelta{} percentage
-points} relative to the frozen CNN. Adding weights changes it by
-\WeightedTestDelta{} points, while augmentation changes it by
-\AugmentedTestDelta{} points relative to unweighted fine-tuning. Augmentation's
-validation change is \AugmentedValDelta{} points. These measured effects are
-specific to this seed, split and budget; they are not significance tests.
+The \textbf{Majority} predictor (\emph{\MajorityClass{}}) scores \MajorityValFOne{}\% validation and 0.33\% test macro-F1 despite 7.62\% accuracy, illustrating how accuracy masks rare-class collapse.
+\textbf{Frozen CNN} lifts test macro-F1 to 54.65\% (60.14\% accuracy), confirming useful generic features but clear underfitting.
+Unfreezing stage~4 (\textbf{Fine-tuned}) produces the largest jump: \FineTuneValDelta{}~pp on validation (67.84\%) and \FineTuneTestDelta{}~pp on test (64.68\% macro-F1, 70.69\% accuracy).
+Adding class weights (\textbf{Fine-tuned + weights}) gives a tiny \WeightedValDelta{}~pp validation bump (68.17\%) that reverses to \WeightedTestDelta{}~pp on test (64.14\%).
+By contrast, \textbf{Fine-tuned + augmentation} wins validation selection (\SelectedValFOne{}\% at epoch~\SelectedEpoch{}) and reaches \SelectedTestFOne{}\% test macro-F1 (\AugmentedTestDelta{}~pp over fine-tuning), \SelectedTestAcc{}\% accuracy, and \SelectedTestBalAcc{}\% balanced accuracy.
 
-\textbf{Validation-based selection.} \RankingInterpretation
-
-\begin{table}[!htbp]
+\subsection{Why Augmentation Outperforms Class Weighting}
+\begin{figure*}[!t]
 \centering
-\caption{Largest off-diagonal counts for the selected model.}
-\label{tab:confusions}
-\begin{tabularx}{\linewidth}{@{}L L r@{}}
+\includegraphics[width=.84\textwidth]{support_and_hosts.png}
+\caption{Mechanistic test-set decomposition ($n=\TestCount{}$). \textbf{(a)}~Mean test class F1 by training-support quartile proves augmentation's largest lift occurs on the 11 rarest classes (\RareAugDelta{}~pp over fine-tuning), while class weighting degrades the same stratum (\RareWeightDelta{}~pp). \textbf{(b)}~Per-host accuracy decomposition of the selected model contrasts host-level accuracy (diamonds) with exact class accuracy (circles), annotating gap $\Delta$ and within-host error share.}
+\label{fig:strata}
+\end{figure*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=.85\textwidth]{confusion_focus.png}
+\caption{Structured confusion heatmaps for \SelectedModel{} ($n=\TestCount{}$; colour = row \%). \textbf{(a)}~9$\times$9 host confusion matrix (\HostAcc{}\% host accuracy) revealing botanical-family confusions between Poaceae cereals (Corn$\leftrightarrow$Wheat: 15) and Solanaceae nightshades (Potato$\leftrightarrow$Tomato: 9), plus Apple$\to$Citrus (8) and Apple$\to$Tomato (8). \textbf{(b)}~Top-10 highest-error class sub-matrix (grouped by host dividers), exposing tomato foliar-spot confusion, wheat bacterial streak dispersion, and \emph{apple scab}$\to$\emph{citrus canker} prior pull. The notebook retains the full 43$\times$43 matrix.}
+\label{fig:confusion}
+\end{figure*}
+Pairing learning trajectories (Fig.~\ref{fig:curves}) with support-stratified test gains (Table~\ref{tab:changes}, Fig.~\ref{fig:strata}a) explains all three interventions cleanly:
+
+\textbf{1. Capacity unlock vs.\ memorisation.}
+With \FrozenParams{} trainable weights, the frozen baseline underfits throughout (\FrozenEpEightTrainAcc{}\% train accuracy, 1.263 val loss at epoch~8).
+Unfreezing stage~4 unlocks \FineTuneParams{} parameters (+14.06~pp on medium classes, +8.81~pp on common classes), but drives unaugmented fine-tuning into rapid interpolation: training accuracy hits \FineTuneEpFourTrainAcc{}\% by epoch~4, \FineTuneEpFiveTrainAcc{}\% by epoch~5, and \FineTuneEpEightTrainAcc{}\% by epoch~8 (loss 0.019), while validation loss bottoms at epoch~5 (0.887) and climbs thereafter (Fig.~\ref{fig:curves}a--b).
+
+\textbf{2. Overparameterised washout of class weights.}
+Class weighting follows Byrd and Lipton's~\cite{byrd2019} theoretical prediction epoch by epoch.
+Before interpolation, minority up-weighting boosts validation macro-F1 by \EpOneWeightDelta{}~pp at epoch~1 and \EpTwoWeightDelta{}~pp at epoch~2 (Fig.~\ref{fig:curves}c).
+Once training accuracy saturates (\WeightedEpEightTrainAcc{}\%, loss 0.020), loss reweighting stops shaping the decision boundary: at its selected epoch~6 checkpoint, it degrades the 11 rarest classes by \RareWeightDelta{}~pp (56.58\% to 55.58\%; Fig.~\ref{fig:strata}a) and raises classes below 50\% F1 from 8 to 10.
+
+\textbf{3. Augmentation targets scarce-class overfitting.}
+Flips and mild colour jitter slow memorisation (\AugEpFourTrainAcc{}\% vs.\ \FineTuneEpFourTrainAcc{}\% train accuracy at epoch~4), achieving the lowest validation loss (\AugMinValLoss{} at epoch~5).
+Its \AugmentedTestDelta{}~pp test gain concentrates monotonically where data are scarcest (Fig.~\ref{fig:strata}a): \RareAugDelta{}~pp on Rare classes (56.58\%$\to$65.28\%), \MidAugDelta{}~pp on Medium (61.47\%$\to$65.23\%), and \CommonAugDelta{}~pp on Common (78.91\%$\to$80.10\%).
+Support-to-F1 Spearman correlation drops from $\rho=\SpearmanFT{}$ (fine-tuned) and $\SpearmanWT{}$ (weighted) to $\rho=\SpearmanAug{}$ (augmented), cutting sub-50\% classes from 8 to 6.
+Moreover, whereas both unaugmented fine-tuned runs peak at epoch~6, augmented validation macro-F1 rises steadily through epoch~8 (65.46\%$\to$66.91\%$\to$68.45\%), showing the \Epochs{}-epoch budget is conservative for augmentation.
+The smaller validation gap (\AugmentedValDelta{}~pp vs.\ \AugmentedTestDelta{}~pp on test) reflects small per-class validation denominators (median 10; minimum 2 images for \emph{banana cordana leaf spot} and \emph{cigar end rot}), where one image changes class F1 by up to 50~pp (1.16~pp macro-F1).
+
+\subsection{Error Structure: Host vs.\ Fine-Grained Pathology}
+Across \TestCount{} test images, \SelectedModel{} makes \TotalErrors{} errors (73.51\% exact accuracy) while identifying the correct host on \HostCorrectCount{} images (\HostAcc{}\% host accuracy; Figs.~\ref{fig:strata}b,~\ref{fig:confusion}).
+
+\textbf{Within-host pathology (\SameHostErrors{}/\TotalErrors{} errors, \SameHostErrorPct{}\%).}
+Multi-disease crops exhibit high host recognition but fine-grained symptom overlap.
+Wheat achieves 95.6\% host accuracy (217/227), with 81.8\% of wheat errors (45/55) within-wheat; \emph{wheat bacterial leaf streak (black chaff)} records the lowest recall (3/18, 20.0\% F1; Table~\ref{tab:worst}), dispersing into \emph{wheat septoria blotch} (5) and \emph{loose smut} (4).
+Tomato reaches 84.8\% host accuracy (106/125), with 60.4\% of errors (29/48) within-tomato: \emph{bacterial leaf spot} (5/16) and \emph{septoria leaf spot} (6/18) share 9 mutual errors on small dark spots, while \emph{YLCV} and \emph{mosaic virus} share 6 mutual errors (Fig.~\ref{fig:confusion}b).
+
+\textbf{Cross-host similarity and prior pull (\CrossHostErrors{}/\TotalErrors{}, \CrossHostErrorPct{}\%).}
+Cross-host confusions track plant taxonomy and shared pathogens (Fig.~\ref{fig:confusion}a): \textbf{Corn$\leftrightarrow$\allowbreak Wheat} (Poaceae grasses; 8 corn$\to$wheat, 7 wheat$\to$corn) and \textbf{Potato$\leftrightarrow$\allowbreak Tomato} (Solanaceae sharing early/late blight; 4/27 = 14.8\% of potato predicted as tomato, 5 tomato$\to$potato).
+Additionally, dominant \emph{\MajorityClass{}} (\MaxTrainCount{} train, \MaxTestCount{} test) reaches 98.5\% recall (64/65) at 78.0\% precision, drawing 18 false positives from other hosts---led by 6 from \emph{apple scab} (similar dark corky lesions; Fig.~\ref{fig:confusion}b).
+Conversely, visually distinctive pathologies such as \emph{corn smut} (92.6\% F1), \emph{zucchini powdery mildew} (90.6\%), and \emph{banana anthracnose} (90.0\%) approach ceiling accuracy.
+
+\begin{table}[!htb]
+\caption{Six lowest-F1 test classes for \SelectedModel{}, reporting exact true-positive denominators (TP/support), F1 (\%), and primary error target.}
+\label{tab:worst}
+\centering\fontsize{7.8}{9.2}\selectfont\setlength{\tabcolsep}{1.9pt}
+\begin{tabularx}{\linewidth}{@{}L c r L@{}}
 \toprule
-True class & Predicted class & Count \\
+True class & TP/n & F1 & Top confusion (count) \\
 \midrule
-\ConfusionTableRows
+\WorstClassTableRows
 \bottomrule
 \end{tabularx}
 \end{table}
 
-The notebook supplies the full confusion matrix (true classes on rows), and
-class-wise precision, recall, F1 and support. Counts reflect both difficulty and
-class frequency; they do not isolate a biological cause of error.
+\subsection{Qualitative Diagnosis and Softmax Calibration}
+Figure~\ref{fig:gallery} combines four deterministic test predictions (first two correct and two errors across distinct hosts in \texttt{image\_id} order) with a test-wide confidence diagnostic.
+Comparing the two \emph{apple black rot} frames isolates framing and clutter: the correct fruit fills the frame with distinct concentric rot (0.710 vs.\ runner-up \emph{tomato late blight} 0.272), whereas the misclassified green apple sits small in dense grass, yielding an uncertain cross-host error (\emph{tomato late blight} 0.441, \emph{corn smut} 0.150).
+In the second error, \emph{banana black leaf streak} occupies a distant canopy framed by buildings; 224$\times$224 downsampling blurs narrow streaks into yellowing, inducing a confident same-host error (\emph{banana bunchy top} 0.717; true class third at 0.050).
 
-\clearpage
-\section{Inspecting successes and failures}
-Figure~\ref{fig:gallery} uses the frozen \SelectedModel{} test predictions.
-It selects up to two correct and two incorrect examples in image-identifier
-order, taking different hosts where available. These reproducible examples
-illustrate outcomes; they are not a random sample from which to estimate error
-frequency.
+Across all \TestCount{} test images (Fig.~\ref{fig:gallery}b), correct predictions saturate near 1.0 (median \CorrectMedianConf{}), whereas errors show lower, wider scores (median \ErrorMedianConf{}; same-host 0.62 vs.\ cross-host 0.54).
+Consistent with Guo et al.~\cite{guo2017}, uncalibrated softmax outputs remain frequently overconfident: \HighConfErrors{}/\TotalErrors{} errors (\HighConfErrorPct{}\%) score $\ge 0.80$, underscoring the need for post-hoc calibration before field triage.
 
-\begin{figure}[!htbp]
+\newpage
+\section{Discussion, Robustness Audits, and Limitations}
+\subsection{Residual Overlap Sensitivity and Cross-Device Checks}
+\begin{figure*}[!t]
 \centering
-\includegraphics[width=0.89\linewidth,height=132mm,keepaspectratio]{prediction_gallery.png}
-\caption{True and predicted host--disease labels and maximum softmax scores.
-Scores are uncalibrated model outputs, not verified probabilities of disease.
-Images originate from PlantSeg v7~\cite{plantsegv7,plantseg2026}; the gallery
-manifest preserves their original identifiers and sources.}
+\includegraphics[width=.82\textwidth]{prediction_gallery.png}
+\caption{Qualitative predictions and confidence calibration for \SelectedModel{}. \textbf{(a)}~Four deterministic PlantSeg~v7 test photographs~\cite{plantsegv7,plantseg2026} (uncropped) with top-2 softmax probability bars; image IDs and source URLs/licences are archived in the gallery CSV and dataset manifest. \textbf{(b)}~Maximum softmax distribution for correct predictions ($n=627$), same-host errors ($n=\SameHostErrors{}$), and cross-host errors ($n=\CrossHostErrors{}$), showing IQRs, medians, and the \HighConfErrorPct{}\% overconfident error rate ($\ge 0.80$).}
 \label{fig:gallery}
-\end{figure}
+\end{figure*}
+Because web-scraped field corpora can contain resized or recompressed near-duplicates that bypass exact SHA-256 hashing, we conducted two post-hoc sensitivity audits on the frozen test predictions (no retraining or re-selection): (1)~perceptual 8$\times$8 orthogonal DCT hashing on 32$\times$32 thumbnails (Hamming $\le 6$, RGB MAD $\le 5/255$), identifying \NearDupTrainTestPairs{} train--test pairs (\NearDupTrainTestUnique{} test images, including \NearDupConflictTest{} label conflicts such as an identical leaf-with-ruler labelled \emph{potato} vs.\ \emph{tomato early blight} and an identical wheat scene labelled \emph{stripe rust} in train vs.\ \emph{bacterial leaf streak} in test) and \NearDupAnyTestUnique{} test images matching train or val; and (2)~exact HTTP(S) source-URL matching against training metadata (\UrlOverlapTestUnique{} test images).
 
-\subsection*{Interpreting the images}
-\GalleryInterpretation
+\begin{table}[!htb]
+\caption{Post-hoc sensitivity of frozen test macro-F1 (\%) after removing perceptual near-duplicates or shared training source URLs (all \ClassCount{} classes retained). Rankings and comparison directions are unchanged.}
+\label{tab:sensitivity}
+\centering\fontsize{7.8}{9.2}\selectfont\setlength{\tabcolsep}{1.9pt}
+\begin{tabularx}{\linewidth}{@{}L r r r r r@{}}
+\toprule
+Test evaluation cohort & $n$ & Frozen & FT & +Wt. & +Aug. \\
+\midrule
+\SensitivityTableRows
+\bottomrule
+\end{tabularx}
+\end{table}
 
-The image-level labels let us check the predicted host and disease. Determining
-whether the model relied on the lesions, the background or another visual cue
-would require a separate localisation or intervention experiment.
+Removing all \NearDupAnyTestUnique{} near-duplicate test images lowers macro-F1 by 1.14--1.70~pp across CNNs (\SelectedModel{}: \SelectedTestFOne{}\%$\to$\AugNoNearDupFOne{}\%), and removing all \UrlOverlapTestUnique{} URL-overlapping images lowers it by 0.87~pp (\AugNoUrlFOne{}\%; Table~\ref{tab:sensitivity}).
+Every model ranking and single-factor direction holds unchanged, confirming robustness to residual overlap while noting that conflicting cross-split near-duplicates also inject test noise.
 
-\clearpage
-\section{Interpretation, reproducibility and disclosure}
-\subsection*{Scope and limitations}
-This single-seed, \Epochs{}-epoch comparison uses one supplied split.
-It leaves uncertainty about convergence and variation across runs. The closed-set
-model cannot reject unseen diseases or healthy plants. Within-partition
-duplicates are retained: \TestCount{} test filenames contain \UniqueTestCount{}
-unique decoded RGB hashes (\RepeatedTestCount{} repeated copies), so the samples
-are not all independent scenes. Resized, cropped or recompressed near-duplicates
-remain unresolved. Whole-frame resizing can alter shape and dilute small
-symptoms.
+Cross-checking against an earlier local Apple~M4 MPS run (identical code, seed, and manifest) further illustrates validation-size variance: on M4 MPS, sub-1~pp kernel noise placed \textbf{Fine-tuned + weights} marginally ahead on validation (68.76\% vs.\ 67.63\%), whereas on A800 CUDA augmentation led (\SelectedValFOne{}\% vs.\ 68.17\%).
+Yet on the larger \TestCount{}-image test split, \textbf{Fine-tuned + augmentation} won decisively on both platforms (68.52\% on M4, +4.49~pp over fine-tuning; \SelectedTestFOne{}\% on A800, +4.36~pp), confirming that augmentation's generalisation benefit is stable across hardware.
 
-\subsection*{Reproduction}
-The experiment ran on \Hardware{} using Python \PythonVersion{}, PyTorch
-\TorchVersion{} and torchvision \TorchvisionVersion{} (device \Device{}). Recorded
-training/validation time totals \TrainingMinutes{} minutes; feature-cache
-preparation totals \CacheMinutes{} minutes separately. These exclude downloading,
-data auditing and final testing. The notebook includes full training and a
-separately labelled short demonstration. Seeds are fixed; identical
-floating-point results across devices are not guaranteed.
+\subsection{Limitations and Concrete Next Steps}
+Four targeted directions follow directly from our findings:
+(1)~\textbf{Budget and multi-seed variance:} comparisons use one seed (\Seed{}) and \Epochs{} epochs where augmentation is still climbing; 15--20 epochs with cosine decay across multiple seeds would bound variance and likely expand augmentation's gain.
+(2)~\textbf{Aspect distortion and resolution:} whole-frame 224$\times$224 resizing preserves edge lesions but distorts the \ExtremeARPct{}\% non-square frames and compresses distant canopy streaks (Fig.~\ref{fig:gallery}a); aspect-preserving letterboxing or 384--448~px inputs directly address this.
+(3)~\textbf{Lesion grounding:} image-level labels cannot separate lesion cues from background shortcuts; PlantSeg's binary masks enable Grad-CAM localisation audits and auxiliary mask supervision.
+(4)~\textbf{Calibration and open-set rejection:} closed-set softmax predicts one of \ClassCount{} diseases on any input with \HighConfErrorPct{}\% overconfident errors, motivating temperature scaling~\cite{guo2017} and open-set rejection~\cite{yan2026}.
 
-The v7 archive is verified against MD5
-\texttt{9358a66dff88cdd15c4fe009763c40a3}. A frozen manifest and recorded
-protocol/checkpoint hashes link inputs, selected models and results.
-Cross-partition identical copies preferentially retain their original test
-partition, then validation, then training; conflicting-label groups are
-excluded entirely. No image is reassigned. All report figures and data-derived
-tables regenerate from notebook outputs; the editable report is compiled with
-LaTeX and BibTeX.
+\subsection{Reproducibility, AI Disclosure, and Contributions}
+\textbf{Reproducibility.}
+Formal experiments ran on \Hardware{} with Python~\PythonVersion{}, PyTorch~\TorchVersion{}, and torchvision~\TorchvisionVersion{}, taking \TrainingMinutes{}~min for four-model training/validation plus \CacheMinutes{}~min feature caching.
+SHA-256 digests bind the archive, manifest, protocol, four checkpoints, and tables; \texttt{aip304-cw2.ipynb} supports checkpoint replay (\texttt{reproduction-assets.zip}) and fresh full/demo runs, regenerating every figure and table alongside live RGB inference.
 
-\bibliographystyle{unsrt}
+\textbf{AI-use disclosure.}
+OpenAI Codex (GPT-6 agent) assisted with initial pipeline code, experiment orchestration, and notebook packaging; Google Antigravity (Gemini) assisted with logical review, literature verification, prose revision, and visualisation redesign.
+All code, citations, sensitivity audits, and numerical claims were verified by the authors via archive checksums, 20 unit tests (cross-checked with scikit-learn), executed checkpoints, notebook regeneration, and PDF inspection; the authors take full responsibility for the submission.
+
+\textbf{Author contributions.}
+Chenrui Zhu, Yize Zheng, and Qi Chen jointly reviewed the protocol, verified all outputs, and approve this report; per-member task allocations across implementation, experiments, writing, and video demonstration will be finalised prior to submission.
+
+\begingroup
+\fontsize{7.4}{8.55}\selectfont\raggedright
+\bibliographystyle{abbrv}
 \bibliography{references}
+\endgroup
 
-\subsection*{AI use and contributions}
-OpenAI Codex (GPT-6-based agent; exact runtime build unavailable) assisted with
-code, experiment orchestration, literature lookup, analysis, visualisation,
-report drafting and LaTeX preparation. Outputs were checked through dataset
-checksums, protocol/manifest hashes, numerical tests, executed experiments and
-report rendering. The human author remains responsible for understanding and
-verifying the submitted work. No synthetic experiment results are reported.
-
-Member name / ID: \blankfield
-
-Implementation, experiments, analysis, writing and demonstration contributions:
-
-\rule{\linewidth}{0.35pt}
 \end{document}

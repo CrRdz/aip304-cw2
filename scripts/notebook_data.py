@@ -51,8 +51,9 @@ Copies within that split remain. Crops and other near-duplicates can escape
 these exact-match checks.""")
     nb.source("data", "DUPLICATE_POLICY", "_image_fingerprint", "audit_records",
               hidden=True, title="Identify identical photographs and resolve conflicting labels")
-    nb.md("""The table shows how many photographs each split lost. The counts below
-it distinguish groups of identical images from the individual photographs excluded.""")
+    nb.md("""The first table counts excluded photographs in each split. The report's audit
+table records the duplicate groups and how many distinct RGB images remain among
+the retained test filenames. This cell saves that table as `data_audit.csv`.""")
     nb.code("""records, audit = audit_records(raw, extract_dir)
 if not records:
     raise ValueError('The audit removed every photograph.')
@@ -63,9 +64,16 @@ split_audit = pd.DataFrame({
 }).reindex(PARTITIONS)
 split_audit['Excluded'] = split_audit['Before audit'] - split_audit['Retained']
 display(split_audit.rename_axis('Original split'))
-print(f"Unreadable: {audit['unreadable_count']} · Groups spanning splits: "
-      f"{audit['cross_partition_duplicate_group_count']} · Conflicting-label groups: "
-      f"{audit['conflicting_label_group_count']}")
+test_hashes = [row['pixel_sha256'] for row in records if row['partition'] == 'test']
+audit_summary = pd.Series({
+    'Original subset / retained images': f"{len(raw):,} / {len(records):,}",
+    'Unreadable / excluded images': f"{audit['unreadable_count']} / {audit['excluded_count']}",
+    'Cross-partition exact-duplicate groups': audit['cross_partition_duplicate_group_count'],
+    'Conflicting-label duplicate groups': audit['conflicting_label_group_count'],
+    'Test filenames / unique decoded RGB hashes': f"{len(test_hashes)} / {len(set(test_hashes))}",
+}, name='Observed result').rename_axis('Audit item').to_frame()
+audit_summary.to_csv(FIGURES / 'data_audit.csv')
+display(audit_summary)
 print('Excluded photographs by reason:', audit['exclusion_reason_counts'])""")
     nb.md("""The manifest records each retained image, its class and its split in a
 fixed column order. The writer checks for differences before reusing an existing file.""")
@@ -95,31 +103,33 @@ display(HTML('<details><summary>Counts by class and original split, before and a
              + counts.set_index('class_name')[['raw_train', 'train', 'raw_val', 'val', 'raw_test', 'test']].to_html()
              + '</details>'))""")
 
-    nb.md("""## Training images and class imbalance
+    nb.md("""## Class frequencies and training images
 
-How much evidence does each class contribute to training? The chart shows the
-five least and five most frequent classes in the retained training split. With
-unequal support, aggregate accuracy gives common classes greater influence.
-Our main score, macro-F1, gives every class the same weight.""")
-    nb.code("""training_counts = counts.set_index('class_name')['train'].sort_values(kind='stable')
-extremes = pd.concat([training_counts.head(5), training_counts.tail(5)])
-fig, ax = plt.subplots(figsize=(8, 3.8), layout='constrained')
-bars = ax.barh(extremes.index, extremes.values, color='#396984')
-ax.bar_label(bars, padding=3)
-ax.set_xlim(0, extremes.max() * 1.15)
-ax.set_xlabel('Retained training photographs')
-ax.set_title(f'Class frequency extremes across {len(training_counts)} classes')
+Each bar shows how many photographs of one disease class remain in each
+official split. The training segment shows how unevenly the classes contribute
+to fitting the model. Macro-F1 gives each class equal weight at evaluation.""")
+    nb.code(nb.get_source("presentation", "plot_class_frequencies") + "\n\n" + """split_columns = list(PARTITIONS)
+class_counts = counts.sort_values('class_id')[['class_id', 'class_name', *split_columns]]
+class_counts.to_csv(FIGURES / 'class_frequencies.csv', index=False, lineterminator=csv.excel.lineterminator)
+fig = plot_class_frequencies(class_counts['class_name'].tolist(), class_counts[split_columns].to_numpy())
+save_figure(fig, 'class_frequencies.png')
 plt.show()""")
-    nb.md("""The gallery takes the first training photograph for each host in the frozen
-manifest's order. It shows the range of backgrounds, framing and symptom sizes
-that a single RGB classifier must handle.""")
-    nb.code("""train_images = manifest.loc[manifest['partition'].eq('train')]
-examples = train_images.groupby('host', sort=False).head(1).sort_values('host')
-fig, axes = plt.subplots(3, 3, figsize=(9, 7), layout='constrained')
-for ax, row in zip(axes.flat, examples.itertuples()):
-    with Image.open(dataset.image_root / row.path) as image:
-        ax.imshow(ImageOps.exif_transpose(image).convert('RGB'))
-    ax.set_title(row.class_name, fontsize=9)
-    ax.axis('off')
-fig.suptitle('Training examples · one photograph per host')
+    nb.md("""Grouping these same counts by host summarises host imbalance across official splits.
+The label beside each host gives its class count and total retained photographs.""")
+    nb.code(nb.get_source("presentation", "plot_host_frequencies") + "\n\n" + """host_counts = counts.groupby('host', sort=True)[split_columns].sum()
+host_counts.to_csv(FIGURES / 'host_frequencies.csv', lineterminator=csv.excel.lineterminator)
+cls_per_host = counts.groupby('host')['class_name'].nunique().to_dict()
+fig = plot_host_frequencies(host_counts.index.tolist(), host_counts.to_numpy(), class_per_host=cls_per_host)
+save_figure(fig, 'host_frequencies.png')
+plt.show()""")
+    nb.md("""Combining deterministic uncropped training examples (one per host in manifest order)
+with the host breakdown and 43-class long-tail training profile regenerates **Figure 1**
+of the report (`dataset_overview.png`).""")
+    nb.code(nb.get_source("presentation", "plot_dataset_overview") + "\n\n" + """fig = plot_dataset_overview(
+    manifest.to_dict('records'),
+    class_counts['class_name'].tolist(),
+    class_counts[split_columns].to_numpy(),
+    dataset.image_root,
+)
+save_figure(fig, 'dataset_overview.png')
 plt.show()""")

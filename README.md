@@ -20,7 +20,7 @@ python scripts/build_notebook.py
 python scripts/execute_notebook.py
 ```
 
-The report is authored in **LaTeX**, with editable prose in `reports/latex/main.tex` and references in `references.bib`. Install pdfLaTeX and BibTeX (TeX Live or TinyTeX), then run `python scripts/build_report.py` to regenerate it from the frozen results without training. On Colab/Kaggle, the notebook always exports the complete LaTeX source ZIP; it compiles the PDF when these TeX tools are available. Without them, upload `submission/aip304-cw2-latex.zip` to Overleaf and compile `main.tex`. `--source-only` exports measured inputs and figures without compiling. Edit the name, identifier and contribution fields directly in `main.tex`; generated numbers and tables remain linked to experiment outputs.
+The notebook displays and saves figures and CSV tables as the analysis runs. For the recorded A800 experiment, find them in `notebook-runs/recorded/figures/`. The report is authored separately in `reports/latex/main.tex`, with references in `references.bib`. Edit the prose, names and contributions there. To rebuild the PDF locally from the frozen experiment, install pdfLaTeX and BibTeX and run `python scripts/build_report.py`. The `--source-only` option regenerates the measured inputs and figures. For Overleaf, upload `submission/aip304-cw2-latex.zip` and compile `main.tex`.
 
 ### Reproduce the A800 results from the notebook
 
@@ -75,7 +75,7 @@ Validation macro-F1 selected Fine-tuning + augmentation at epoch 8 (68.45%). Tra
 
 ## Before submission
 
-Fill student names, identifiers and actual contributions in the notebook and report. Record a video of at most three minutes with every member's face visible during narration and show inference with the selected checkpoint. Follow `docs/video-script.md`. Submit the notebook, PDF and video together. If checkpoints are used for rapid reproduction, include the assets and loading instructions so the marker can access them. No course-platform submission has been made.
+Complete the contribution statement for each team member in the notebook and report. Record a video of at most three minutes with every member's face visible during narration and show inference with the selected checkpoint. Follow `docs/video-script.md`. Submit the notebook, PDF and video together. If checkpoints are used for rapid reproduction, include the assets and loading instructions so the marker can access them. No course-platform submission has been made.
 
 AI assistance is disclosed in the notebook and report. Review and understand the code, results and claims before submission.
 

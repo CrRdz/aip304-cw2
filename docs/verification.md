@@ -25,10 +25,20 @@ A800 experiment record. XJTLU SIP Slurm job `3320326` (partition `aiaca800`, ela
 
 On 11 December 2026 the experiment-ordered notebook completed all 54 code cells on the local Mac. It verified the original A800 assets, recalculated all five methods' test metrics from 853 per-image predictions, regenerated the seven analysis CSVs and measured LaTeX tables, and compiled the five-page report. The CSVs and measured LaTeX tables matched the archived versions byte for byte. The notebook's single-image prediction used the selected A800 checkpoint on Apple MPS.
 
-A second Run All used demo mode in a separate workspace containing the public dataset archive and ImageNet weights, with no project source, coursework checkpoints or prior results. It trained all four variants for one epoch, evaluated all five methods and ran live inference. It used 172 training, 86 validation and 86 test photographs. Both runs saved the inline plots and completed without cell errors. Execution on hosted Colab or Kaggle remains unverified.
+A second Run All used demo mode in a separate workspace containing the public dataset archive and ImageNet weights, with no project source, coursework checkpoints or prior results. It trained all four variants for one epoch, evaluated all five methods and ran live inference. It used 172 training, 86 validation and 86 test photographs. Both runs saved the inline plots and completed without cell errors.
 
-The two-file release was also tested in a fresh local kernel. The working directory contained the notebook, the companion ZIP and a cached copy of the public PlantSeg archive. Setup restored four checkpoints from the ZIP and their SHA-256 checksums matched the A800 selection record. All 54 code cells completed, the selected model reproduced 69.04% test macro-F1, and live inference returned apple black rot as the top prediction. The seven CSV tables and measured LaTeX values matched the archived results byte for byte.
+The v1.0.0 release was also tested in a fresh local kernel. The working directory contained the notebook, the companion ZIP and a cached copy of the public PlantSeg archive. Setup restored four checkpoints from the ZIP and their SHA-256 checksums matched the A800 selection record. All 54 code cells completed, the selected model reproduced 69.04% test macro-F1, and live inference returned apple black rot as the top prediction. The seven CSV tables and measured LaTeX values matched the archived results byte for byte.
+
+The revised 50-cell notebook exports each plot and data table in the corresponding experimental step. Both the checkpoint replay and one-epoch training demo completed in separate local kernels. Replay regenerated all five PNGs identically to the earlier rendering on this Mac, reproduced the seven archived CSVs byte for byte and exported the five-row data audit table. The final code cell performed live inference.
+
+The separate report occupies three A4 pages with a two-column body, three figures and five tables. Compiling the packaged LaTeX and BibTeX sources in a fresh directory reproduced the submitted PDF's text on all three pages. The rendered pages and the three author names and student IDs were checked.
+
+## Hosted Colab replay on 11 December 2026
+
+The 19:30 submission build ran to completion on a Google Colab CPU runtime with PyTorch 2.14.1+cpu and torchvision 0.29.1+cpu. Setup verified the four A800 checkpoints and the downloaded PlantSeg v7 archive. Scoring the recorded predictions for 853 test images gave 69.04% macro-F1, 73.51% accuracy and 68.39% balanced accuracy for the validation-selected augmented model. Live CPU inference on the first test image predicted apple black rot with probability 0.711317.
+
+The subsequent 20:23 submission build contains 53 executed code cells with no saved error outputs. The hosted run above covers the earlier build. [Saved Colab run](https://colab.research.google.com/drive/1HKPDW_WcHSp7q5cR4iVzDv4dEOi_uHFj)
 
 ## Required human completion
 
-Names, student identifiers and actual contributions remain blank as requested. The required <=3-minute video must still be recorded by the member(s), with their faces visible during narration. The video script is ready; it is not a completed video. No course-platform submission was made.
+The notebook and report identify all three team members. Each member's actual contributions and the required video still need to be supplied by the team. Every member must appear in the video, with the speaker's face visible during narration.

@@ -1,0 +1,39 @@
+{
+  "train_test_pairs": 50,
+  "val_test_pairs": 8,
+  "train_val_pairs": 35,
+  "unique_test_match_train": 46,
+  "unique_test_match_any": 50,
+  "unique_test_conflict_train": 6,
+  "unique_val_match_train": 29,
+  "unique_test_url_overlap": 77,
+  "cohorts": [
+    {
+      "cohort": "Official test split",
+      "n_test": 853,
+      "majority": 0.003293306986877438,
+      "frozen": 0.5464537485974509,
+      "finetune": 0.6468351553197776,
+      "weighted": 0.6414127847449783,
+      "augmented": 0.6904452007858979
+    },
+    {
+      "cohort": "Excl. near-duplicates",
+      "n_test": 803,
+      "majority": 0.0034333842976315013,
+      "frozen": 0.5295498396580054,
+      "finetune": 0.6312953477244531,
+      "weighted": 0.625716897141286,
+      "augmented": 0.6789969260285463
+    },
+    {
+      "cohort": "Excl. shared train URL",
+      "n_test": 776,
+      "majority": 0.002921020110099989,
+      "frozen": 0.5280874737589848,
+      "finetune": 0.6302690725339649,
+      "weighted": 0.6282798002615979,
+      "augmented": 0.6816678592016341
+    }
+  ]
+}

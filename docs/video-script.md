@@ -1,6 +1,6 @@
 # Coursework video: recording plan (target 2 minutes 45 seconds)
 
-Record a real presenter with their face visible during narration, using a webcam overlay if preferred. Every team member must appear. The video is a remaining human deliverable; this script is not a substitute for it. Names and student identifiers are intentionally blank until supplied.
+Each team member should appear on camera, with the speaker's face visible during narration. A webcam overlay can keep the speaker and the notebook on screen together.
 
 ## Prepare the live demonstration
 
@@ -11,7 +11,7 @@ Record a real presenter with their face visible during narration, using a webcam
 
 ## 0:00-0:20 - Identity and task
 
-> Hello, my name is __________, student ID __________. This is AIP304 Coursework 2, Option 1. Our task is to classify a plant photograph into its host and disease category using only RGB pixels. We used the prescribed nine-host subset of PlantSeg version seven and kept the supplied training, validation and test partitions.
+> We are Chenrui Zhu, Yize Zheng and Qi Chen. For Option 1, we classify a plant photograph into its host and disease category using only RGB pixels. We used the prescribed nine-host subset of PlantSeg version seven and kept the supplied training, validation and test partitions.
 
 For a team, introduce each member and show each face; shorten later narration if necessary.
 
