@@ -22,7 +22,16 @@ python scripts/execute_notebook.py
 
 The report is authored in **LaTeX**, with editable prose in `reports/latex/main.tex` and references in `references.bib`. Install pdfLaTeX and BibTeX (TeX Live or TinyTeX), then run `python scripts/build_report.py` to regenerate it from the frozen results without training. On Colab/Kaggle, the notebook always exports the complete LaTeX source ZIP; it compiles the PDF when these TeX tools are available. Without them, upload `submission/aip304-cw2-latex.zip` to Overleaf and compile `main.tex`. `--source-only` exports measured inputs and figures without compiling. Edit the name, identifier and contribution fields directly in `main.tex`; generated numbers and tables remain linked to experiment outputs.
 
-The standalone notebook follows the experiment from the official splits and majority baseline through fine-tuning, validation selection, held-out errors and single-image inference. In full mode, extract `reproduction-assets.zip` before **Run All** to verify the recorded A800 checkpoints, recalculate metrics from per-image predictions and regenerate the report. Without the assets, or with `RUN_SOURCE = 'train'`, it trains all four CNNs in a new `notebook-runs/` directory. Set `MODE = 'demo'` for one epoch and at most four training images per class. The notebook uses the installed PyTorch stack and prints its package versions. The recorded training versions are in `requirements.txt` and `artifacts/results/full/environment.json`.
+### Reproduce the A800 results from the notebook
+
+Download `aip304-cw2.ipynb` and `reproduction-assets.zip` from the submission or release. Keep the ZIP intact.
+
+- **Local Jupyter** · Put both files in the same folder, open the notebook there and select **Run All**.
+- **Google Colab** · Open the notebook, use **Files → Upload** to put `reproduction-assets.zip` in `/content/`, then select **Runtime → Run all**.
+
+With the default `MODE = 'full'` and `RUN_SOURCE = 'auto'`, the notebook reads the supplied ZIP, verifies the four A800 checkpoints, recalculates test metrics from the recorded predictions and uses the validation-selected model for live inference. The first run downloads the public PlantSeg dataset and the runtime can use the attached ZIP without a GitHub login.
+
+Full mode also accepts previously extracted assets. If both the ZIP and the unpacked checkpoints are absent, it trains four CNNs in a new `notebook-runs/` directory. Set `RUN_SOURCE = 'train'` to request fresh training with the assets present, or `MODE = 'demo'` for a one-epoch demonstration using at most four training images per class. The notebook prints its installed package versions. The recorded training versions are in `requirements.txt` and `artifacts/results/full/environment.json`.
 
 ## Files
 

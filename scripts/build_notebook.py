@@ -2,6 +2,7 @@
 
 import ast
 import hashlib
+import inspect
 import json
 import textwrap
 from pathlib import Path
@@ -56,6 +57,53 @@ class Notebook:
         self.code('\n\n\n'.join(self.get_source(module, name) for name in names), hidden, title)
 
 
+def recorded_asset_digests(root):
+    results = root / 'artifacts/results/full'
+    models = json.loads((results / 'selection.json').read_text())['models']
+    names = ['protocol.json', 'selection.json', 'environment.json', 'test_summary.json',
+             'majority/test_predictions.csv']
+    for name in models:
+        names.extend(f'{name}/{split}_predictions.csv' for split in ('val', 'test'))
+    digests = {f'results/full/{name}': hashlib.sha256((results / name).read_bytes()).hexdigest()
+               for name in names}
+    digests.update({f'checkpoints/full/{name}.pt': model['checkpoint_sha256']
+                    for name, model in models.items()})
+    return digests
+
+
+def unpack_recorded_assets(archive_path, expected):
+    """Restore only the experiment files named in the notebook into a private temporary directory."""
+    import hashlib
+    import tempfile
+    import zipfile
+    from pathlib import Path
+
+    workspace = tempfile.TemporaryDirectory(prefix='aip304-checkpoints-')
+    try:
+        with zipfile.ZipFile(archive_path) as archive:
+            members = archive.namelist()
+            for relative, digest in expected.items():
+                name = 'aip304-cw2/artifacts/' + relative
+                if members.count(name) != 1:
+                    raise ValueError(f'Expected exactly one copy of {name} in {archive_path.name}')
+                info = archive.getinfo(name)
+                if info.file_size > 64 * 1024**2:
+                    raise ValueError(f'Unexpected size for {name} in {archive_path.name}')
+                target = Path(workspace.name) / relative
+                target.parent.mkdir(parents=True, exist_ok=True)
+                hasher = hashlib.sha256()
+                with archive.open(info) as source, target.open('xb') as output:
+                    while block := source.read(1024 * 1024):
+                        hasher.update(block)
+                        output.write(block)
+                if hasher.hexdigest() != digest:
+                    raise ValueError(f'SHA-256 mismatch for {name} in {archive_path.name}')
+    except BaseException:
+        workspace.cleanup()
+        raise
+    return workspace
+
+
 def add_setup(nb):
     nb.md("""# Plant disease recognition in field photographs
 
@@ -74,11 +122,14 @@ macro-F1 chooses the model before we open its test results.""")
 Use **Run All** in a Python 3.12+ Colab or Kaggle runtime with internet access.
 The approximately 1.1 GB dataset is downloaded on first use. A GPU speeds up training.
 
-- **Full experiment** · The default uses all retained images and eight epochs per CNN.
-  With the supplied `reproduction-assets.zip` extracted in the working directory,
-  it verifies the recorded run, reproduces the results and runs live inference.
-  Without the checkpoints it trains all four CNNs. Set `RUN_SOURCE = 'train'` to
-  train with your own changes even when the assets are present.
+- **Reproduce the submitted results** · In Colab, open this notebook, choose **Files →
+  Upload** and upload `reproduction-assets.zip` to `/content`. In local Jupyter, place
+  the ZIP in the notebook's working directory. Keep the default settings and select
+  **Run All**. Setup verifies and unpacks the four A800 checkpoints and prediction
+  records automatically. Look for `Verified checkpoint ZIP` in the setup output.
+- **Train the full experiment** · Set `RUN_SOURCE = 'train'` to train all four CNNs
+  for eight epochs each. With no ZIP or extracted checkpoints available, the default
+  `'auto'` setting also starts fresh training.
 - **Short demonstration** · Set `MODE = 'demo'` for one epoch per configuration,
   using at most four training and two evaluation images per class.
   The full archive is still needed for the data audit.
@@ -90,7 +141,8 @@ under `notebook-runs/`.""")
 
     nb.code("""MODE = 'full'        # 'full' or 'demo'
 RUN_SOURCE = 'auto'  # 'auto' or 'train'
-DEVICE = 'auto'      # 'auto', 'cuda', 'mps' or 'cpu'""")
+DEVICE = 'auto'      # 'auto', 'cuda', 'mps' or 'cpu'
+ASSETS_ZIP = None    # Optional path if the ZIP is elsewhere, e.g. a Kaggle input.""")
 
     requirements = (nb.root / 'requirements.txt').read_text().splitlines()
     runtime_packages = {'torch', 'torchvision', 'numpy', 'pandas', 'Pillow', 'matplotlib', 'pypdf'}
@@ -124,7 +176,10 @@ print('Notebook runtime:', ', '.join(f'{p} {importlib.metadata.version(p)}' for 
 
     nb.md("""Check the `Run` message below. It tells you whether this session will read the
 saved training results or fit four models, and where to find the outputs afterwards.""")
-    nb.code("""NOTEBOOK_START_DIR = Path.cwd().resolve()
+    nb.code("expected_assets = " + json.dumps(recorded_asset_digests(nb.root), indent=4)
+            + "\n\n" + inspect.getsource(unpack_recorded_assets)
+            + """
+NOTEBOOK_START_DIR = Path.cwd().resolve()
 def is_project(path):
     return ((path / '.aip304-cw2-workspace').is_file()
             or (path / 'data/manifests/manifest.sha256').is_file())
@@ -142,13 +197,29 @@ os.environ['TORCH_HOME'] = str(ROOT / 'artifacts/torch')
 os.environ['MPLCONFIGDIR'] = str(ROOT / '.work/matplotlib')
 os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
 
-saved_checkpoints = ROOT / 'artifacts/checkpoints/full'
-USE_SAVED = MODE == 'full' and RUN_SOURCE == 'auto' and any(saved_checkpoints.glob('*.pt'))
+saved_artifacts = ROOT / 'artifacts'
+USE_SAVED = False
+if MODE == 'full' and RUN_SOURCE == 'auto':
+    if ASSETS_ZIP is not None:
+        bundle = NOTEBOOK_START_DIR / Path(ASSETS_ZIP).expanduser()
+        if not bundle.is_file():
+            raise FileNotFoundError(f'Cannot find the specified checkpoint ZIP: {bundle}')
+    else:
+        locations = [NOTEBOOK_START_DIR, ROOT, ROOT / 'submission']
+        if ROOT.name == 'aip304-cw2':
+            locations.append(ROOT.parent)
+        bundle = next((folder / 'reproduction-assets.zip' for folder in locations
+                       if (folder / 'reproduction-assets.zip').is_file()), None)
+    if bundle is not None:
+        checkpoint_workspace = unpack_recorded_assets(bundle, expected_assets)
+        saved_artifacts = Path(checkpoint_workspace.name)
+        print('Verified checkpoint ZIP:', bundle.name)
+    USE_SAVED = any((saved_artifacts / 'checkpoints/full').glob('*.pt'))
 run_parent = ROOT / 'notebook-runs'
 run_parent.mkdir(exist_ok=True)
 if USE_SAVED:
     run_dir = run_parent / 'recorded'
-    RESULTS, CHECKPOINTS = ROOT / 'artifacts/results/full', saved_checkpoints
+    RESULTS, CHECKPOINTS = saved_artifacts / 'results/full', saved_artifacts / 'checkpoints/full'
 else:
     run_dir = Path(tempfile.mkdtemp(prefix=MODE + '-', dir=run_parent))
     RESULTS, CHECKPOINTS = run_dir / 'results', run_dir / 'checkpoints'
@@ -190,21 +261,11 @@ from torchvision import models, transforms""", hidden=True, title="Import the ex
 
 
 def add_record_check(nb):
-    # The frozen results are versioned. Bind the notebook to the specific evidence it presents.
-    source_dir = nb.root / 'artifacts/results/full'
-    result_files = ['protocol.json', 'selection.json', 'environment.json', 'test_summary.json']
-    for model in ('frozen', 'finetune', 'weighted', 'augmented'):
-        result_files.extend(f'{model}/{split}_predictions.csv' for split in ('val', 'test'))
-    result_files.append('majority/test_predictions.csv')
-    digests = {name: hashlib.sha256((source_dir / name).read_bytes()).hexdigest()
-               for name in result_files}
     nb.md("""For a replay, the file checksums link the four saved checkpoints and their
 predictions to the exact image list audited above. A fresh run will produce its own checkpoints.""")
-    nb.code("recorded_files = " + json.dumps(digests, indent=4) + '''
-
-if USE_SAVED:
-    for name, expected in recorded_files.items():
-        if file_hash(RESULTS / name) != expected:
+    nb.code('''if USE_SAVED:
+    for name, expected in expected_assets.items():
+        if file_hash(saved_artifacts / name) != expected:
             raise ValueError(f'Recorded result differs from this notebook: {name}')
     recorded_protocol = json.loads((RESULTS / 'protocol.json').read_text())
     recorded_selection = json.loads((RESULTS / 'selection.json').read_text())
@@ -212,9 +273,6 @@ if USE_SAVED:
         raise ValueError('The data audit produced a different manifest from the recorded run.')
     if recorded_selection['protocol_sha256'] != file_hash(RESULTS / 'protocol.json'):
         raise ValueError('The selected checkpoints belong to a different training protocol.')
-    for name, row in recorded_selection['models'].items():
-        if file_hash(CHECKPOINTS / f'{name}.pt') != row['checkpoint_sha256']:
-            raise ValueError(f'The recorded checkpoint differs: {name}')
     print('Verified the recorded protocol, manifest, prediction files and four checkpoints.')''',
             hidden=True, title="Verify the recorded experiment when reusing its checkpoints")
 

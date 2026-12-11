@@ -27,6 +27,8 @@ On 11 December 2026 the experiment-ordered notebook completed all 54 code cells 
 
 A second Run All used demo mode in a separate workspace containing the public dataset archive and ImageNet weights, with no project source, coursework checkpoints or prior results. It trained all four variants for one epoch, evaluated all five methods and ran live inference. It used 172 training, 86 validation and 86 test photographs. Both runs saved the inline plots and completed without cell errors. Execution on hosted Colab or Kaggle remains unverified.
 
+The two-file release was also tested in a fresh local kernel. The working directory contained the notebook, the companion ZIP and a cached copy of the public PlantSeg archive. Setup restored four checkpoints from the ZIP and their SHA-256 checksums matched the A800 selection record. All 54 code cells completed, the selected model reproduced 69.04% test macro-F1, and live inference returned apple black rot as the top prediction. The seven CSV tables and measured LaTeX values matched the archived results byte for byte.
+
 ## Required human completion
 
 Names, student identifiers and actual contributions remain blank as requested. The required <=3-minute video must still be recorded by the member(s), with their faces visible during narration. The video script is ready; it is not a completed video. No course-platform submission was made.
