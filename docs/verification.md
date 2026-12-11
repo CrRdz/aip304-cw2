@@ -23,9 +23,9 @@ A800 experiment record. XJTLU SIP Slurm job `3320326` (partition `aiaca800`, ela
 
 ## Notebook and report
 
-Independent review checked notebook setup, imports, embedded source, repeat-run working-directory handling and Python version requirements. Execution in a fresh remote Colab or Kaggle runtime remains unverified. Exact cached-run reuse requires matching library build identifiers.
+On 11 December 2026 the experiment-ordered notebook completed all 54 code cells on the local Mac. It verified the original A800 assets, recalculated all five methods' test metrics from 853 per-image predictions, regenerated the seven analysis CSVs and measured LaTeX tables, and compiled the five-page report. The CSVs and measured LaTeX tables matched the archived versions byte for byte. The notebook's single-image prediction used the selected A800 checkpoint on Apple MPS.
 
-A800 notebook and PDF. The saved notebook contains 14 executed code cells and no error outputs. Its recorded RGB inference on `apple_black_rot_143.jpg` used `cuda` and predicted apple black rot (softmax score 0.711). The report was compiled locally from the downloaded LaTeX tables and figures. The five-page PDF identifies the A800 and CUDA version. The packaged report, executed notebook, editable sources, frozen data manifests and four checkpoints were checked against their source files.
+A second Run All used demo mode in a separate workspace containing the public dataset archive and ImageNet weights, with no project source, coursework checkpoints or prior results. It trained all four variants for one epoch, evaluated all five methods and ran live inference. It used 172 training, 86 validation and 86 test photographs. Both runs saved the inline plots and completed without cell errors. Execution on hosted Colab or Kaggle remains unverified.
 
 ## Required human completion
 

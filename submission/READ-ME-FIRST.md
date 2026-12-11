@@ -15,6 +15,6 @@ To use checkpoint assets, unzip reproduction-assets.zip in the working directory
 
 Replace SELECTED with selected_model from artifacts/results/full/selection.json. This loads the exact checkpoint and accepts only RGB pixels. No dataset download is needed for a user-supplied image.
 
-The full notebook can train from scratch without assets. Cached training reuse requires the recorded implementation and library versions to match, including PyTorch build identifiers; on a different CUDA build, keep the supplied assets separately and perform full reproduction in a clean directory, or use predict.py for inference-only loading.
+Open the notebook and Run All after extracting the assets to reproduce the recorded A800 results and try live inference. Full mode verifies the files, recomputes the test metrics from per-image predictions and regenerates the report. Without the assets, or with RUN_SOURCE = 'train', the notebook trains four CNNs in a new notebook-runs/ directory. Set MODE = 'demo' for a one-epoch training demonstration.
 
 Do not submit this package without the video: the task sheet treats an incomplete submission as zero marks.
