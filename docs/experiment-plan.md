@@ -1,6 +1,6 @@
 # Frozen experiment plan — Option 1
 
-Option 1 and Option 2 are each eligible for 100 marks. Option 1 was selected to concentrate effort on controlled comparisons, reproducibility and interpretation. Student names and identifiers are intentionally left blank at the user's request.
+Option 1 and Option 2 are each eligible for 100 marks. Option 1 was selected to concentrate effort on controlled comparisons, reproducibility and interpretation.
 
 Use only PlantSeg v7, Zenodo record 17719108, and the nine prescribed hosts. Preserve official partitions; freeze an audited manifest before training. No dataset filenames or host metadata are model inputs. Duplicate exclusions are determined before modelling.
 

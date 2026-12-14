@@ -1157,12 +1157,8 @@ def _tex(value):
 def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
                  audit_path=None, *, compile_pdf=True):
     """Regenerate measured LaTeX macros/figures and optionally compile the 5-page report."""
-    import shutil
-    import subprocess
-    from pypdf import PdfReader
-
     manifest, protocol, selection, summary = _inputs(manifest_csv, result_dir)
-    paths = generate_figures(manifest_csv, image_root, result_dir, figure_dir)
+    generate_figures(manifest_csv, image_root, result_dir, figure_dir)
     audit = _json(audit_path or Path(manifest_csv).parent / "data_audit.json")
     environment = _json(Path(result_dir) / "environment.json")
     training_counts = _json(Path(result_dir) / "training_counts.json")
@@ -1231,9 +1227,6 @@ def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
         if not (source / name).is_file():
             raise FileNotFoundError(f"Missing report source: {source / name}. Restore the bundled LaTeX template.")
     (source / "generated").mkdir(parents=True, exist_ok=True)
-    (source / "figures").mkdir(exist_ok=True)
-    for key in ["dataset_overview", "learning_curves", "support_and_hosts", "confusion_focus", "prediction_gallery", "host_frequencies"]:
-        shutil.copy2(paths[key], source / "figures" / f"{key}.png")
 
     differences = _csv(Path(figure_dir) / "controlled_differences.csv")
     test_delta = {row["variant"]: 100 * float(row["test_macro_f1_difference"]) for row in differences}
@@ -1418,31 +1411,37 @@ def build_report(manifest_csv, image_root, result_dir, figure_dir, output_pdf,
 
     if not compile_pdf:
         return source / "main.tex"
+    return compile_report(source, figure_dir, output_pdf)
+
+
+def compile_report(source, figure_dir, output_pdf):
+    """Compile the existing sources and shared figures without copying the source tree."""
+    import os
+    import shutil
+    import subprocess
+    import tempfile
+    from pypdf import PdfReader
+
+    source, output_pdf = Path(source), Path(output_pdf)
     pdflatex, bibtex = shutil.which("pdflatex"), shutil.which("bibtex")
     if not pdflatex or not bibtex:
         raise RuntimeError(
             "LaTeX sources are ready in reports/latex. Install pdfLaTeX and BibTeX, "
             "or use compile_pdf=False and compile main.tex in Overleaf."
         )
-    build = source / "build"
-    build.mkdir(exist_ok=True)
-    for name in ["main.tex", "references.bib"]:
-        shutil.copy2(source / name, build / name)
-    for name in ["generated", "figures"]:
-        shutil.copytree(source / name, build / name, dirs_exist_ok=True)
-    latex_cmd = [pdflatex, "-no-shell-escape", "-interaction=nonstopmode", "-halt-on-error", "main.tex"]
-    transcript = []
-    for command in [latex_cmd, [bibtex, "main"], latex_cmd, latex_cmd]:
-        result = subprocess.run(command, cwd=build, capture_output=True, text=True, timeout=120)
-        transcript.append(result.stdout + result.stderr)
-        (build / "compile-output.log").write_text("\n".join(transcript))
-        if result.returncode:
-            raise RuntimeError(
-                f"LaTeX compilation failed; inspect {build / 'compile-output.log'}\n"
-                + (result.stdout + result.stderr)[-2500:]
-            )
-    pages = len(PdfReader(build / "main.pdf").pages)
-    if pages > 5:
-        raise RuntimeError(f"LaTeX report has {pages} pages; the coursework limit is five.")
-    shutil.copy2(build / "main.pdf", output_pdf)
+    env = os.environ.copy()
+    env["TEXINPUTS"] = str(Path(figure_dir).resolve()) + os.pathsep + env.get("TEXINPUTS", "")
+    with tempfile.TemporaryDirectory(dir=source, prefix="build-") as tmp:
+        build = Path(tmp)
+        latex_cmd = [pdflatex, "-no-shell-escape", "-interaction=nonstopmode", "-halt-on-error",
+                     f"-output-directory={build.name}", "main.tex"]
+        for command in [latex_cmd, [bibtex, f"{build.name}/main"], latex_cmd, latex_cmd]:
+            result = subprocess.run(command, cwd=source, env=env, capture_output=True, text=True, timeout=120)
+            if result.returncode:
+                raise RuntimeError("LaTeX compilation failed\n" + (result.stdout + result.stderr)[-2500:])
+        pdf = build / "main.pdf"
+        pages = len(PdfReader(pdf).pages)
+        if pages > 5:
+            raise RuntimeError(f"LaTeX report has {pages} pages. The coursework limit is five.")
+        shutil.move(pdf, output_pdf)
     return output_pdf

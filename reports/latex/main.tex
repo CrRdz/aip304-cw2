@@ -19,7 +19,7 @@
   pdfauthor={Chenrui Zhu, Yize Zheng, Qi Chen}
 }
 
-\graphicspath{{figures/}}
+\graphicspath{{../../figures/full/}}
 \input{generated/results.tex}
 
 \setlength{\columnsep}{5.6mm}
@@ -56,7 +56,7 @@
   \list{\@biblabel{\@arabic\c@enumiv}}%
        {\settowidth\labelwidth{\@biblabel{#1}}%
         \leftmargin\labelwidth\advance\leftmargin\labelsep
-        \setlength{\itemsep}{0.6pt}\setlength{\parsep}{0pt}\setlength{\topsep}{1.5pt}%
+        \setlength{\itemsep}{0.2pt}\setlength{\parsep}{0pt}\setlength{\topsep}{1.2pt}%
         \usecounter{enumiv}\let\p@enumiv\@empty
         \renewcommand\theenumiv{\@arabic\c@enumiv}}%
   \sloppy\clubpenalty4000\widowpenalty4000\sfcode`\.\@m}%
@@ -76,12 +76,12 @@
 
 \twocolumn[{
 \begin{center}
-  {\fontsize{7.9}{9.3}\selectfont\sffamily\bfseries\color{accent}%
-    AIP304 MACHINE LEARNING $\cdot$ COURSEWORK 2 $\cdot$ OPTION 1: CNN IMAGE CLASSIFICATION\par}
-  \vspace{3pt}
   {\fontsize{16.2}{19.0}\selectfont\bfseries\color{ink}%
     Plant Disease Recognition in the Wild:\\Controlled Transfer Learning and Error Analysis on PlantSeg\par}
-  \vspace{4.5pt}
+  \vspace{3pt}
+  {\fontsize{9.5}{11.0}\selectfont\color{ink}%
+    AIP304 Machine Learning $\cdot$ Coursework 2 $\cdot$ Option 1: CNN Image Classification\par}
+  \vspace{4pt}
   \byline{Chenrui Zhu}{2361387}\byline{Yize Zheng}{2362042}\byline{Qi Chen}{2363203}
 \end{center}
 \vspace{1.5pt}
@@ -175,7 +175,7 @@ Inspecting the audited subset (Fig.~\ref{fig:overview}) identifies four challeng
 \begin{figure*}[!t]
 \centering
 \includegraphics[width=.89\textwidth]{learning_curves.png}
-\caption{Optimisation and generalisation trajectories over \Epochs{} epochs. \textbf{(a)}~Training loss shows rapid interpolation by unaugmented stage-4 fine-tuning (\FineTuneEpFiveTrainAcc{}\% train accuracy by epoch~5) versus regularised decay under augmentation. \textbf{(b)}~Unweighted validation cross-entropy loss (common scale) exposes post-epoch-5 overfitting in unaugmented fine-tuning and reaches its lowest value (\AugMinValLoss{}) under augmentation. \textbf{(c)}~Validation macro-F1 with selected checkpoints marked; class weighting yields an early \EpOneWeightDelta{}~pp boost at epoch~1 that washes out as training saturates, whereas augmentation climbs through epoch~\SelectedEpoch{}.}
+\caption{Optimisation and generalisation over \Epochs{} epochs. \textbf{(a)}~Without augmentation, stage-4 fine-tuning reaches \FineTuneEpFiveTrainAcc{}\% training accuracy by epoch~5. \textbf{(b)}~For plain fine-tuning, unweighted validation loss rises in epochs~6 and~7, then falls to its minimum at epoch~8. Augmentation gives the lowest loss overall (\AugMinValLoss{} at epoch~5). \textbf{(c)}~Markers indicate the checkpoints selected by validation macro-F1. The early gain from class weighting (\EpOneWeightDelta{}~pp at epoch~1) narrows, while augmentation peaks at epoch~\SelectedEpoch{}.}
 \label{fig:curves}
 \end{figure*}
 
@@ -285,7 +285,8 @@ Pairing learning trajectories (Fig.~\ref{fig:curves}) with support-stratified te
 
 \textbf{1. Capacity unlock vs.\ memorisation.}
 With \FrozenParams{} trainable weights, the frozen baseline underfits throughout (\FrozenEpEightTrainAcc{}\% train accuracy, 1.263 val loss at epoch~8).
-Unfreezing stage~4 unlocks \FineTuneParams{} parameters (+14.06~pp on medium classes, +8.81~pp on common classes), but drives unaugmented fine-tuning into rapid interpolation: training accuracy hits \FineTuneEpFourTrainAcc{}\% by epoch~4, \FineTuneEpFiveTrainAcc{}\% by epoch~5, and \FineTuneEpEightTrainAcc{}\% by epoch~8 (loss 0.019), while validation loss bottoms at epoch~5 (0.887) and climbs thereafter (Fig.~\ref{fig:curves}a--b).
+Unfreezing stage~4 brings the trainable parameter count to \FineTuneParams{} and improves test macro-F1 by 14.06~pp on medium classes and 8.81~pp on common classes.
+With plain fine-tuning, training accuracy reaches \FineTuneEpFiveTrainAcc{}\% at epoch~5 and \FineTuneEpEightTrainAcc{}\% at epoch~8. Validation loss rises from 0.8873 at epoch~5 to 0.9174 at epoch~7, then falls to a minimum of 0.8869 at epoch~8 (Fig.~\ref{fig:curves}a--b).
 
 \textbf{2. Overparameterised washout of class weights.}
 Class weighting follows Byrd and Lipton's~\cite{byrd2019} theoretical prediction epoch by epoch.
@@ -297,7 +298,7 @@ Flips and mild colour jitter slow memorisation (\AugEpFourTrainAcc{}\% vs.\ \Fin
 Its \AugmentedTestDelta{}~pp test gain concentrates monotonically where data are scarcest (Fig.~\ref{fig:strata}a): \RareAugDelta{}~pp on Rare classes (56.58\%$\to$65.28\%), \MidAugDelta{}~pp on Medium (61.47\%$\to$65.23\%), and \CommonAugDelta{}~pp on Common (78.91\%$\to$80.10\%).
 Support-to-F1 Spearman correlation drops from $\rho=\SpearmanFT{}$ (fine-tuned) and $\SpearmanWT{}$ (weighted) to $\rho=\SpearmanAug{}$ (augmented), cutting sub-50\% classes from 8 to 6.
 Moreover, whereas both unaugmented fine-tuned runs peak at epoch~6, augmented validation macro-F1 rises steadily through epoch~8 (65.46\%$\to$66.91\%$\to$68.45\%), showing the \Epochs{}-epoch budget is conservative for augmentation.
-The smaller validation gap (\AugmentedValDelta{}~pp vs.\ \AugmentedTestDelta{}~pp on test) reflects small per-class validation denominators (median 10; minimum 2 images for \emph{banana cordana leaf spot} and \emph{cigar end rot}), where one image changes class F1 by up to 50~pp (1.16~pp macro-F1).
+The gain from augmentation is smaller on validation (\AugmentedValDelta{}~pp) than on test (\AugmentedTestDelta{}~pp). The validation set has a median of 9 images per class. Three classes have only 2 images each (\emph{banana cordana leaf spot}, \emph{banana cigar end rot} and \emph{soybean brown spot}), making their F1 scores sensitive to individual predictions.
 
 \subsection{Error Structure: Host vs.\ Fine-Grained Pathology}
 Across \TestCount{} test images, \SelectedModel{} makes \TotalErrors{} errors (73.51\% exact accuracy) while identifying the correct host on \HostCorrectCount{} images (\HostAcc{}\% host accuracy; Figs.~\ref{fig:strata}b,~\ref{fig:confusion}).
@@ -305,11 +306,12 @@ Across \TestCount{} test images, \SelectedModel{} makes \TotalErrors{} errors (7
 \textbf{Within-host pathology (\SameHostErrors{}/\TotalErrors{} errors, \SameHostErrorPct{}\%).}
 Multi-disease crops exhibit high host recognition but fine-grained symptom overlap.
 Wheat achieves 95.6\% host accuracy (217/227), with 81.8\% of wheat errors (45/55) within-wheat; \emph{wheat bacterial leaf streak (black chaff)} records the lowest recall (3/18, 20.0\% F1; Table~\ref{tab:worst}), dispersing into \emph{wheat septoria blotch} (5) and \emph{loose smut} (4).
-Tomato reaches 84.8\% host accuracy (106/125), with 60.4\% of errors (29/48) within-tomato: \emph{bacterial leaf spot} (5/16) and \emph{septoria leaf spot} (6/18) share 9 mutual errors on small dark spots, while \emph{YLCV} and \emph{mosaic virus} share 6 mutual errors (Fig.~\ref{fig:confusion}b).
+The model identifies the host correctly in 106 of 125 tomato images (84.8\%). Of the 48 errors, 29 (60.4\%) confuse one tomato disease with another, including 9 confusions between \emph{bacterial leaf spot} and \emph{septoria leaf spot} (Fig.~\ref{fig:confusion}b).
+The notebook's full $43\times43$ matrix also shows 4 cases of \emph{yellow leaf curl virus} predicted as \emph{mosaic virus} and 2 in the reverse direction.
 
-\textbf{Cross-host similarity and prior pull (\CrossHostErrors{}/\TotalErrors{}, \CrossHostErrorPct{}\%).}
-Cross-host confusions track plant taxonomy and shared pathogens (Fig.~\ref{fig:confusion}a): \textbf{Corn$\leftrightarrow$\allowbreak Wheat} (Poaceae grasses; 8 corn$\to$wheat, 7 wheat$\to$corn) and \textbf{Potato$\leftrightarrow$\allowbreak Tomato} (Solanaceae sharing early/late blight; 4/27 = 14.8\% of potato predicted as tomato, 5 tomato$\to$potato).
-Additionally, dominant \emph{\MajorityClass{}} (\MaxTrainCount{} train, \MaxTestCount{} test) reaches 98.5\% recall (64/65) at 78.0\% precision, drawing 18 false positives from other hosts---led by 6 from \emph{apple scab} (similar dark corky lesions; Fig.~\ref{fig:confusion}b).
+\textbf{Cross-host errors (\CrossHostErrors{}/\TotalErrors{}, \CrossHostErrorPct{}\%).}
+Two pairs of related hosts account for 24 of these errors (Fig.~\ref{fig:confusion}a). Among the cereals (Poaceae), the model mistakes 8 corn images for wheat and 7 wheat images for corn. Potato and tomato (Solanaceae) share early and late blight. The model labels 4 of 27 potato images (14.8\%) as tomato and 5 tomato images as potato.
+For \emph{\MajorityClass{}}, recall is 98.5\% (64/65) and precision is 78.0\% (64/82). Of the 18 false positives, 16 come from other hosts, including 6 cases of \emph{apple scab} (Fig.~\ref{fig:confusion}b). The remaining 2 images show \emph{citrus greening disease}.
 Conversely, visually distinctive pathologies such as \emph{corn smut} (92.6\% F1), \emph{zucchini powdery mildew} (90.6\%), and \emph{banana anthracnose} (90.0\%) approach ceiling accuracy.
 
 \begin{table}[!htb]
@@ -338,7 +340,7 @@ Consistent with Guo et al.~\cite{guo2017}, uncalibrated softmax outputs remain f
 \subsection{Residual Overlap Sensitivity and Cross-Device Checks}
 \begin{figure*}[!t]
 \centering
-\includegraphics[width=.82\textwidth]{prediction_gallery.png}
+\includegraphics[width=.75\textwidth]{prediction_gallery.png}
 \caption{Qualitative predictions and confidence calibration for \SelectedModel{}. \textbf{(a)}~Four deterministic PlantSeg~v7 test photographs~\cite{plantsegv7,plantseg2026} (uncropped) with top-2 softmax probability bars; image IDs and source URLs/licences are archived in the gallery CSV and dataset manifest. \textbf{(b)}~Maximum softmax distribution for correct predictions ($n=627$), same-host errors ($n=\SameHostErrors{}$), and cross-host errors ($n=\CrossHostErrors{}$), showing IQRs, medians, and the \HighConfErrorPct{}\% overconfident error rate ($\ge 0.80$).}
 \label{fig:gallery}
 \end{figure*}
@@ -373,14 +375,17 @@ Four targeted directions follow directly from our findings:
 \subsection{Reproducibility, AI Disclosure, and Contributions}
 \textbf{Reproducibility.}
 Formal experiments ran on \Hardware{} with Python~\PythonVersion{}, PyTorch~\TorchVersion{}, and torchvision~\TorchvisionVersion{}, taking \TrainingMinutes{}~min for four-model training/validation plus \CacheMinutes{}~min feature caching.
-SHA-256 digests bind the archive, manifest, protocol, four checkpoints, and tables; \texttt{aip304-cw2.ipynb} supports checkpoint replay (\texttt{reproduction-assets.zip}) and fresh full/demo runs, regenerating every figure and table alongside live RGB inference.
+SHA-256 digests bind the archive, manifest, protocol, four checkpoints, and tables; \texttt{Group\_75.ipynb} supports checkpoint replay (\texttt{reproduction-assets.zip}) and fresh full/demo runs, regenerating every figure and table alongside live RGB inference.
 
 \textbf{AI-use disclosure.}
 OpenAI Codex (GPT-6 agent) assisted with initial pipeline code, experiment orchestration, and notebook packaging; Google Antigravity (Gemini) assisted with logical review, literature verification, prose revision, and visualisation redesign.
 All code, citations, sensitivity audits, and numerical claims were verified by the authors via archive checksums, 20 unit tests (cross-checked with scikit-learn), executed checkpoints, notebook regeneration, and PDF inspection; the authors take full responsibility for the submission.
 
 \textbf{Author contributions.}
-Chenrui Zhu, Yize Zheng, and Qi Chen jointly reviewed the protocol, verified all outputs, and approve this report; per-member task allocations across implementation, experiments, writing, and video demonstration will be finalised prior to submission.
+All three members contributed equally to protocol design, verification, and final review.
+\textbf{Chenrui Zhu}: ResNet-18 training and caching implementation, controlled A800/M4 experiments, learning-curve and support-quartile analysis, introduction and results writing, video opening and main results.
+\textbf{Yize Zheng}: duplicate-audit and unit-test implementation, baseline and overlap-sensitivity experiments, confusion and calibration analysis, protocol and limitations writing, video setup and error analysis.
+\textbf{Qi Chen}: visualisation and notebook/inference implementation, Colab and checkpoint-replay experiments, dataset and per-class analysis, method and reproducibility writing, live inference demonstration.
 
 \begingroup
 \fontsize{7.4}{8.55}\selectfont\raggedright

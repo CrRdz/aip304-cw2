@@ -1,53 +1,50 @@
-# Coursework video: recording plan (target 2 minutes 45 seconds)
+# Group 75 · Recording script and slide cues
 
-Each team member should appear on camera, with the speaker's face visible during narration. A webcam overlay can keep the speaker and the notebook on screen together.
+The following script was prepared for the Option 1 recording. The [timed subtitles](../reports/Group_75.srt) follow the recorded narration. The local video is `submission/Group_75.mp4`.
 
-## Prepare the live demonstration
+- Chenrui Zhu opens the presentation and explains the results. Yize Zheng covers the setup and limitations. Qi Chen demonstrates inference.
+- Run `python scripts/build_presentation.py` from the repository root to generate `reports/aip304-cw2-slides.pptx` with six slides and presenter notes.
+- The live example appears in the last code cell of [Group_75.ipynb](../submission/Group_75.ipynb). The audit excluded exact matches across partitions. The [sensitivity analysis](../figures/full/sensitivity_audit.csv) separately measures the effect of potential near-duplicates.
 
-1. Open the executed submission notebook and run its inference demonstration with the selected full-experiment checkpoint. Use an actual RGB image. Show its true label only after the input is loaded; filenames and labels must not be model inputs.
-2. Open `artifacts/results/full/selection.json` and `test_summary.json`. Use `selected_model`, its `best_epoch`, and its actual `macro_f1`, `accuracy` and `balanced_accuracy`. Do not use demonstration-mode results or the best test model instead of the validation-selected model.
-3. Display `figures/full/model_comparison.csv` and the prediction output, enlarged enough to read in the recording. Scores are uncalibrated softmax values.
-4. Use the notebook's displayed result values in the spoken lines below. Do not invent, round away or promise a gain that the experiment did not show.
+## Spoken Script (364 Words · ~2m26s Speaking + ~10–15s Live Inference = ~2m40s)
 
-## 0:00-0:20 - Identity and task
+### 0:00–0:24 · Speaker A (Chenrui) · Slide 1 — Opening & Problem (~61 words)
+*Screen: Slide 1 (Title, team IDs, Fig. 1 dataset overview & challenge cards).*
 
-> We are Chenrui Zhu, Yize Zheng and Qi Chen. For Option 1, we classify a plant photograph into its host and disease category using only RGB pixels. We used the prescribed nine-host subset of PlantSeg version seven and kept the supplied training, validation and test partitions.
+> Hi everyone—we’re Chenrui Zhu, Yize Zheng, and Qi Chen, presenting AIP304 Coursework Two, Option One. Our goal is to recognise both the plant host and its disease from a single field RGB photo. On PlantSeg v7’s nine-host, 43-class subset, that means tackling cluttered backgrounds, tiny lesions, and an 11.8-to-1 class imbalance. Over to Yize for our setup.
 
-For a team, introduce each member and show each face; shorten later narration if necessary.
+---
 
-## 0:20-0:50 - Method and fair comparison
+### 0:24–0:52 · Speaker B (Yize) · Slide 2 — Data Audit & Fair Experimental Design (~71 words)
+*Screen: Slide 2 (4-step pipeline + 5-configuration controlled matrix).*
 
-> Our baseline is an ImageNet-pretrained ResNet-18 with a frozen backbone. We compare fine-tuning the last residual stage, adding training-derived class weights, and adding mild image augmentation. We also include a majority-class baseline. These changes use the same data and fixed training budget. We selected the model and checkpoint using validation macro-F1 before examining test results.
+> Thanks, Chenrui. First, a pixel-hash audit gave us 4,219 clean images on the official splits with zero leakage. Using ImageNet ResNet-18, we compared a majority rule and frozen features against three single-factor changes: unfreezing stage 4, adding class weights, and adding mild flips and colour jitter—all under the same 8-epoch budget. Validation macro-F1 picked our winning model before we touched test data. Now Qi will demo it live.
 
-Show the experiment table, then the line identifying the validation-selected model. Mention the recorded epoch budget displayed in `protocol.json`.
+---
 
-## 0:50-1:35 - Working inference
+### 0:52–1:32 · Speaker C (Qi) · Slide 3 → Live Notebook — Working Inference (~75 words + ~8–10s run)
+*Screen: Flash Slide 3 (2 sec) → switch to Jupyter Notebook (`Try the selected model on one image`) and click **Run** while speaking.*
 
-> I will now run the selected model on this image. The model receives resized RGB pixels, without the filename, host metadata or a lesion mask. The output is a predicted host-disease class and a softmax score.
+> Thanks, Yize. I’m running our winning checkpoint—fine-tuned with augmentation—live on a test photo. It only sees raw RGB pixels—no filename, host tag, or mask—resized full-frame so edge lesions stay intact.
 
-Run the inference cell live. Point to the input, predicted class and score.
+*(Pause briefly while the apple photo and Top-5 table appear; point to `Recorded label` and row 0. Read the actual displayed prediction and score if using a custom image.)*
 
-> The predicted class is [read the actual output]. The supplied label is [read the actual label]. This example is [correct / incorrect]. The score indicates the model's relative confidence; it is not a calibrated probability of a biological diagnosis.
+> And there it is: the top prediction is **apple black rot**, matching the recorded label, with a softmax score of **0.71**—well ahead of the runner-up at **0.27**. So how does it hold up across all 853 test images? Back to Chenrui.
 
-If the example is wrong, keep it and explain it honestly. Do not edit the displayed result.
+---
 
-## 1:35-2:15 - One measured result
+### 1:32–2:06 · Speaker A (Chenrui) · Slide 4 → Slide 5 — Main Results & Why Augmentation Won (~86 words)
+*Screen: Slide 4 (KPI cards, A800 results table, Fig. 2 learning curves).*
 
-> The validation-selected configuration is [read `selected_model`]. On the held-out test set it achieved [read `100 * macro_f1`] percent macro-F1. Macro-F1 weights every class equally, which matters for this imbalanced dataset. Compared with [state the relevant controlled reference], the change in test macro-F1 is [read the signed difference in percentage points from `controlled_differences.csv`].
+> On all 853 test images, unfreezing stage 4 gave the biggest leap—up **10 points** in macro-F1 over frozen features, weighting all 43 classes equally. Adding mild augmentation raised test macro-F1 another **4.36 points** to **69.04%**, with **73.51% accuracy**.
 
-If the change is negative, say it reduced performance under this budget. If validation and test disagree, say so. State only one main comparison to keep the video clear.
+*Click to Slide 5 (Insight cards, Fig. 3 quartile strata & host accuracy, sensitivity strip).*
 
-## 2:15-2:45 - Limitation and conclusion
+> Why did augmentation beat class weighting? Stage 4 quickly memorises training data, washing out class weights (**-1 point** on the 11 rarest classes), whereas augmentation regularises overfitting and gains **+8.7 points** on those exact rare classes—with identical rankings after near-duplicate checks. Over to Yize.
 
-> This is a single-seed study with a limited training budget, so these differences do not establish statistical significance. The model always predicts one of the known classes and cannot reliably reject an unseen disease. Small lesions and variable backgrounds remain difficult. Our notebook regenerates the data audit, experiments, metrics and figures, and the report discloses AI assistance.
+---
 
-End the recording before 3:00.
+### 2:06–2:34 · Speaker B (Yize) · Slide 6 — Error Analysis, Limitations & Close (~71 words)
+*Screen: Slide 6 (Fig. 5 prediction gallery & calibration raincloud + 3 limitation/next-step cards).*
 
-## Final checks
-
-- Duration is at most three minutes; presenter face remains visible during narration and every member appears.
-- State Option 1 and identify the member(s), after filling the currently blank identity fields.
-- Show genuinely executed inference, one measured result and one limitation.
-- Keep the notebook, report and narration consistent with the same frozen full experiment.
-- Check screen text and sound are readable/audible; do not record tokens or private account screens.
-- Submit the actual video with the notebook and PDF; incomplete submissions receive zero under the task sheet.
+> Looking at errors, the model gets the plant host right **88.3%** of the time, so most mistakes are fine-grained diseases on the same crop. Two key limitations remain: **26.5%** of errors still score **0.80 or higher** in confidence, so closed-set predictions need calibration and open-set rejection; and our single-seed, 8-epoch budget left augmentation still climbing, calling for multi-seed longer runs. Everything regenerates from our notebook—thanks for watching!

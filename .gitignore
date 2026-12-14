@@ -1,18 +1,39 @@
+# Local environment, scratch runs and caches
 .venv/
 .work/
 notebook-runs/
+.ipynb_checkpoints/
 __pycache__/
 .pytest_cache/
 *.py[cod]
 .DS_Store
 .aip304-cw2-workspace
-data/raw/*
-data/extracted/
-data/cache/
-artifacts/checkpoints/*
-artifacts/torch/
 *.part
 *.log
-submission/*.zip
-reports/latex/build/
-reports/*.zip
+
+# Raw data, pretrained weights and local experiments
+/data/raw/
+/data/extracted/
+/data/cache/
+/data/processed/
+/artifacts/checkpoints/
+/artifacts/torch/
+/artifacts/results/demo/
+*.pt
+*.pth
+
+# Generated builds, local notes and large deliverables
+/notebooks/aip304-cw2.ipynb
+/reports/aip304-cw2-report.pdf
+/reports/aip304-cw2-slides.pptx
+/reports/latex/build/
+/reports/latex/build-*/
+/reports/latex/figures/
+/docs/local/
+/output/
+/Group_75/
+/Group_75.*
+/submission/aip304-cw2*
+*.mp4
+*.mov
+*.zip

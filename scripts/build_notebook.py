@@ -14,6 +14,7 @@ from notebook_training import add_training
 from notebook_evaluation import add_evaluation
 
 ROOT = Path(__file__).resolve().parents[1]
+DRIVE_FILE_ID = '1QLa7KRn1yGXazyAevkV2HII2ipNFSOD5'
 
 
 class Notebook:
@@ -118,32 +119,36 @@ then compare last-stage fine-tuning, class weighting and mild augmentation. Each
 comparison uses the same PlantSeg images and a fixed training budget. Validation
 macro-F1 chooses the model before we open its test results.""")
 
-    nb.md("""## Run the experiment
+    nb.md(f"""## Run the experiment
 
-Use **Run All** in a Python 3.12+ Colab or Kaggle runtime with internet access.
-The approximately 1.1 GB dataset is downloaded on first use. A GPU speeds up training.
+Open this notebook in **Google Colab** or **Kaggle** with Python 3.12+ and internet
+access, then select **Run all**. The default run downloads the
+[checkpoints and experiment records](https://drive.google.com/file/d/{DRIVE_FILE_ID}/view?usp=drivesdk) (167 MB) and
+[PlantSeg v7](https://zenodo.org/records/17719108) (1.1 GB). No Drive mount, private
+credentials or manual file upload is required. A CPU is sufficient for replay.
 
-- **Reproduce the submitted results** · In Colab, open this notebook, choose **Files →
-  Upload** and upload `reproduction-assets.zip` to `/content`. In local Jupyter, place
-  the ZIP in the notebook's working directory. Keep the default settings and select
-  **Run All**. Setup verifies and unpacks the four A800 checkpoints and prediction
-  records automatically. Look for `Verified checkpoint ZIP` in the setup output.
-- **Train the full experiment** · Set `RUN_SOURCE = 'train'` to train all four CNNs
-  for eight epochs each. With no ZIP or extracted checkpoints available, the default
-  `'auto'` setting also starts fresh training.
-- **Short demonstration** · Set `MODE = 'demo'` for one epoch per configuration,
-  using at most four training and two evaluation images per class.
-  The full archive is still needed for the data audit.
+- **Reproduce the report** · Keep `MODE = 'full'` and `RUN_SOURCE = 'auto'`.
+  Setup checks the four A800 checkpoints and 17 experiment files against their
+  SHA-256 hashes. The notebook audits the images, recomputes the test metrics
+  from saved predictions, regenerates the figures and tables, and runs live
+  inference with the validation-selected model.
+- **Train new models from ImageNet weights** · Set `RUN_SOURCE = 'train'`
+  to fit all four CNN variants for eight epochs each. The A800 run took 5.74 minutes
+  for training and validation plus 0.67 minutes for feature caching. Allow extra
+  time for downloads and the image audit. Results can vary across devices.
+- **Short demonstration** · Set `MODE = 'demo'` for one epoch per model with at
+  most four training and two evaluation images per class. Both training modes
+  skip the checkpoint download and use the complete dataset for the audit.
 
-The submitted full run used an NVIDIA A800. Training and validation took about
-six minutes, plus about one minute for feature caching. Download and audit time
-are additional. Each analysis cell saves its figures and tables in the run's
-`figures/` directory under `notebook-runs/`.""")
+If Drive limits automatic downloads, use the link above to download
+`reproduction-assets.zip`, place it in the runtime's working directory or set
+`ASSETS_ZIP` to its path, and select **Run all** again. Keep the ZIP intact.
+Figures and tables are saved under `notebook-runs/` in the run's `figures/` folder.""")
 
     nb.code("""MODE = 'full'        # 'full' or 'demo'
-RUN_SOURCE = 'auto'  # 'auto' or 'train'
+RUN_SOURCE = 'auto'  # 'auto' replays the A800 run, 'train' fits new models
 DEVICE = 'auto'      # 'auto', 'cuda', 'mps' or 'cpu'
-ASSETS_ZIP = None    # Optional path if the ZIP is elsewhere, e.g. a Kaggle input.""")
+ASSETS_ZIP = None    # Optional local path to reproduction-assets.zip""")
 
     requirements = (nb.root / 'requirements.txt').read_text().splitlines()
     runtime_packages = {'torch', 'torchvision', 'numpy', 'pandas', 'Pillow', 'matplotlib'}
@@ -175,11 +180,52 @@ if missing:
 print('Notebook runtime:', ', '.join(f'{p} {importlib.metadata.version(p)}' for p in recorded_versions))""",
             hidden=True, title="Check the Python environment and install any missing dependencies")
 
-    nb.md("""Check the `Run` message below. It tells you whether this session will read the
-saved training results or fit four models, and where to find the outputs afterwards.""")
+    nb.md("""The setup cell reports the run mode and output folder. In the default mode,
+look for **Verified checkpoint ZIP** or **Verified local experiment files**.
+If verification fails, setup stops so a new training run cannot silently replace the recorded results.""")
     nb.code("expected_assets = " + json.dumps(recorded_asset_digests(nb.root), indent=4)
             + "\n\n" + inspect.getsource(unpack_recorded_assets)
-            + """
+            + f"\n\nDRIVE_FILE_ID = {DRIVE_FILE_ID!r}\n"
+            + '''ASSET_BYTES = 167226173
+ASSET_SHA256 = '9031409576cc2d3e424bd8737560ce4ccffda5fb91095e931caf3ae24bf837d1'
+
+import hashlib
+import time
+import urllib.request
+
+
+def download_checkpoints(destination):
+    """Cache only a complete, verified download. Do not use account credentials."""
+    url = f'https://drive.usercontent.google.com/download?id={DRIVE_FILE_ID}&export=download&confirm=t'
+    print('Downloading the four A800 checkpoints and experiment records from Google Drive (167 MB).')
+    for attempt in range(3):
+        try:
+            with tempfile.TemporaryDirectory(dir=destination.parent) as tmpdir:
+                partial = Path(tmpdir) / 'assets.part'
+                digest = hashlib.sha256()
+                request = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+                with urllib.request.urlopen(request, timeout=90) as response, partial.open('wb') as stream:
+                    if response.headers.get_content_type() == 'text/html':
+                        raise ValueError('Drive returned a web page instead of the archive.')
+                    while block := response.read(1024 * 1024):
+                        if stream.tell() + len(block) > ASSET_BYTES:
+                            raise ValueError('Unexpected download size.')
+                        stream.write(block)
+                        digest.update(block)
+                if partial.stat().st_size != ASSET_BYTES or digest.hexdigest() != ASSET_SHA256:
+                    raise ValueError('Incomplete download or SHA-256 mismatch.')
+                partial.replace(destination)
+                return destination
+        except (OSError, ValueError) as error:
+            if attempt == 2:
+                raise RuntimeError(
+                    'Could not retrieve a verified checkpoint archive. Use the Drive link in '
+                    'Run the experiment, upload reproduction-assets.zip to the working directory '
+                    "and retry, or select RUN_SOURCE = 'train' for a fresh experiment."
+                ) from error
+            time.sleep(2 ** attempt)
+
+
 NOTEBOOK_START_DIR = Path.cwd().resolve()
 def is_project(path):
     return ((path / '.aip304-cw2-workspace').is_file()
@@ -198,9 +244,10 @@ os.environ['TORCH_HOME'] = str(ROOT / 'artifacts/torch')
 os.environ['MPLCONFIGDIR'] = str(ROOT / '.work/matplotlib')
 os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
 
+
 saved_artifacts = ROOT / 'artifacts'
-USE_SAVED = False
-if MODE == 'full' and RUN_SOURCE == 'auto':
+USE_SAVED = MODE == 'full' and RUN_SOURCE == 'auto'
+if USE_SAVED:
     if ASSETS_ZIP is not None:
         bundle = NOTEBOOK_START_DIR / Path(ASSETS_ZIP).expanduser()
         if not bundle.is_file():
@@ -211,11 +258,18 @@ if MODE == 'full' and RUN_SOURCE == 'auto':
             locations.append(ROOT.parent)
         bundle = next((folder / 'reproduction-assets.zip' for folder in locations
                        if (folder / 'reproduction-assets.zip').is_file()), None)
+        if bundle is None and not all((saved_artifacts / name).is_file() for name in expected_assets):
+            bundle = download_checkpoints(ROOT / 'reproduction-assets.zip')
     if bundle is not None:
         checkpoint_workspace = unpack_recorded_assets(bundle, expected_assets)
         saved_artifacts = Path(checkpoint_workspace.name)
         print('Verified checkpoint ZIP:', bundle.name)
-    USE_SAVED = any((saved_artifacts / 'checkpoints/full').glob('*.pt'))
+    else:
+        for name, digest in expected_assets.items():
+            with (saved_artifacts / name).open('rb') as stream:
+                if hashlib.file_digest(stream, 'sha256').hexdigest() != digest:
+                    raise ValueError(f'Invalid local experiment file: {name}')
+        print('Verified local experiment files.')
 run_parent = ROOT / 'notebook-runs'
 run_parent.mkdir(exist_ok=True)
 if USE_SAVED:
@@ -227,7 +281,7 @@ else:
 FIGURES = run_dir / 'figures'
 FIGURES.mkdir(parents=True, exist_ok=True)
 print('Run:', 'reproduce the recorded full experiment' if USE_SAVED else f'train four CNNs ({MODE})')
-print('Notebook outputs:', run_dir.relative_to(ROOT))""", hidden=True, title="Set up data, checkpoint and output paths")
+print('Notebook outputs:', run_dir.relative_to(ROOT))''', hidden=True, title="Set up data, checkpoint and output paths")
 
     nb.md("""Pillow reads each photograph as RGB pixels, PyTorch runs the classifier, and
 pandas and Matplotlib turn its predictions into tables and figures. The plots share
@@ -312,9 +366,15 @@ All code, citations, sensitivity audits, and numerical claims were verified by t
 via archive checksums, 20 unit tests (cross-checked with scikit-learn), executed checkpoints,
 notebook regeneration, and PDF inspection; the authors take full responsibility for the submission.
 
-**Author contributions.** Chenrui Zhu, Yize Zheng, and Qi Chen jointly reviewed the protocol,
-verified all outputs, and approve this work; per-member task allocations will be finalised
-prior to submission.
+**Author contributions.** All three members contributed equally to protocol design,
+verification, and final review. **Chenrui Zhu**: ResNet-18 training and caching
+implementation, controlled A800/M4 experiments, learning-curve and support-quartile
+analysis, introduction and results writing, video opening and main results.
+**Yize Zheng**: duplicate-audit and unit-test implementation, baseline and
+overlap-sensitivity experiments, confusion and calibration analysis, protocol and
+limitations writing, video setup and error analysis. **Qi Chen**: visualisation and
+notebook/inference implementation, Colab and checkpoint-replay experiments, dataset and
+per-class analysis, method and reproducibility writing, live inference demonstration.
 
 ### References
 
@@ -332,7 +392,7 @@ prior to submission.
 12. Yosinski, J., Clune, J., Bengio, Y. & Lipson, H. How transferable are features in deep neural networks? *NeurIPS* 27, 3320–3328 (2014).""")
 
 
-def build():
+def make_notebook():
     nb = Notebook(ROOT)
     add_setup(nb)
     add_data(nb)
@@ -344,6 +404,11 @@ def build():
         'kernelspec': {'display_name': 'Python 3', 'language': 'python', 'name': 'python3'},
         'language_info': {'name': 'python', 'version': '3.12'}})
     nbf.validate(notebook)
+    return notebook
+
+
+def build():
+    notebook = make_notebook()
     destination = ROOT / 'notebooks/aip304-cw2.ipynb'
     destination.parent.mkdir(parents=True, exist_ok=True)
     nbf.write(notebook, destination)

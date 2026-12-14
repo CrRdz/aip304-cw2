@@ -1,83 +1,58 @@
-# AIP304 CW2 — Plant disease recognition
+# AIP304 CW2 · Plant disease recognition
 
-Option 1: RGB classification of the prescribed nine-host PlantSeg v7 subset. The project compares a majority predictor, an ImageNet ResNet-18 frozen feature extractor, last-stage fine-tuning, class weighting and conservative augmentation. Both coursework options are eligible for 100 marks; Option 1 concentrates the work on controlled experiments and reproducibility.
+Group 75 studied how fine-tuning, class weighting and mild augmentation affect ResNet-18 on 43 host–disease classes from PlantSeg v7. Validation macro-F1 selected fine-tuning with augmentation at epoch 8. On 853 test images it reached **69.04% macro-F1** and **73.51% accuracy**.
 
-## Run
+[Notebook](submission/Group_75.ipynb) · [Report](submission/Group_75.pdf) · [Submission files](submission/) · [Verification record](docs/verification.md)
+
+## Reproduce the recorded experiment
+
+Open the [executed notebook](submission/Group_75.ipynb) in Google Colab with Python 3.12 or later and select **Runtime → Run all**. The default settings use a CPU or GPU to verify the recorded A800 run, recompute metrics from saved predictions, regenerate plots and run single-image inference.
+
+The notebook downloads PlantSeg v7 (1.1 GB) and the checkpoint archive (167 MB) when needed. It verifies the files before use. If Drive limits downloads, follow the [manual download instructions](submission/README.md) and place the intact ZIP beside the notebook. No Drive mount is required.
+
+For fresh training, set `RUN_SOURCE = 'train'` for eight epochs per CNN or `MODE = 'demo'` for a one-epoch demonstration. The notebook writes new runs under `notebook-runs/` and leaves the recorded results intact.
+
+## Results
+
+| Method | Validation macro-F1 | Test macro-F1 | Test accuracy | Test balanced accuracy |
+|---|---:|---:|---:|---:|
+| Majority | 0.31% | 0.33% | 7.62% | 2.33% |
+| Frozen CNN | 56.22% | 54.65% | 60.14% | 54.86% |
+| Fine-tuning | 67.84% | 64.68% | 70.69% | 64.48% |
+| Fine-tuning + weights | 68.17% | 64.14% | 70.46% | 64.44% |
+| Fine-tuning + augmentation | **68.45%** | **69.04%** | **73.51%** | **68.39%** |
+
+The [data audit](data/manifests/data_audit.json) excluded 70 conflicting-label images and 60 lower-priority cross-split duplicates. The original partitions retained 2,906 training, 460 validation and 853 test images across nine hosts. No exact duplicates crossed the retained splits.
+
+The [sensitivity analysis](figures/full/sensitivity_audit.csv) excluded 50 potential near-duplicates from the test set. Macro-F1 for the selected model fell to 67.90%, with the same ranking across all five methods. This single-seed comparison used seed 42, 224-pixel RGB inputs and batches of 32. Softmax scores are uncalibrated.
+
+## Local checks and rebuilds
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python scripts/run_experiment.py --report
-```
-
-The pinned dependencies require Python 3.12 or newer. The script downloads the official 1.1 GB archive, verifies its checksum, audits images, freezes the manifest, trains four models, selects using validation macro-F1, evaluates the frozen configurations and generates the report.
-
-```bash
-python scripts/run_experiment.py --mode demo
 python -m pytest -q
-python scripts/build_notebook.py
-python scripts/execute_notebook.py
+python scripts/verify_submission.py
 ```
 
-The notebook displays and saves figures and CSV tables as the analysis runs. For the recorded A800 experiment, find them in `notebook-runs/recorded/figures/`. The report is authored separately in `reports/latex/main.tex`, with references in `references.bib`. Edit the prose, names and contributions there. To rebuild the PDF locally from the frozen experiment, install pdfLaTeX and BibTeX and run `python scripts/build_report.py`. The `--source-only` option regenerates the measured inputs and figures. For Overleaf, upload `submission/aip304-cw2-latex.zip` and compile `main.tex`.
+| Task | Command | Local output |
+|---|---|---|
+| Create a working notebook | `python scripts/build_notebook.py` | `notebooks/aip304-cw2.ipynb` |
+| Run that working copy | `python scripts/execute_notebook.py` | Cell outputs and `notebook-runs/` |
+| Compile the saved figures and tables with pdfLaTeX and BibTeX | `python scripts/build_report.py --compile-only` | `reports/aip304-cw2-report.pdf` |
+| Rebuild the six slides and presenter notes | `python scripts/build_presentation.py` | `reports/aip304-cw2-slides.pptx` |
 
-### Reproduce the A800 results from the notebook
+To regenerate the measured tables and plots from the original images, run `python src/aip304/data.py --download --output data/manifests` and then `python scripts/build_report.py --source-only`. This refreshes `figures/full/` and `reports/latex/generated/`. Omit `--source-only` to also compile a PDF. The final submission stays separate from these builds.
 
-Download `aip304-cw2.ipynb` and `reproduction-assets.zip` from the submission or release. Keep the ZIP intact.
+## Repository layout
 
-- **Local Jupyter** · Put both files in the same folder, open the notebook there and select **Run All**.
-- **Google Colab** · Open the notebook, use **Files → Upload** to put `reproduction-assets.zip` in `/content/`, then select **Runtime → Run all**.
-
-With the default `MODE = 'full'` and `RUN_SOURCE = 'auto'`, the notebook reads the supplied ZIP, verifies the four A800 checkpoints, recalculates test metrics from the recorded predictions and uses the validation-selected model for live inference. The first run downloads the public PlantSeg dataset and the runtime can use the attached ZIP without a GitHub login.
-
-Full mode also accepts previously extracted assets. If both the ZIP and the unpacked checkpoints are absent, it trains four CNNs in a new `notebook-runs/` directory. Set `RUN_SOURCE = 'train'` to request fresh training with the assets present, or `MODE = 'demo'` for a one-epoch demonstration using at most four training images per class. The notebook prints its installed package versions. The recorded training versions are in `requirements.txt` and `artifacts/results/full/environment.json`.
-
-## Files
-
-| Directory | Contents |
-|---|---|
-| `docs/` | Original task sheet, injection audit, experiment plan, video script |
-| `src/aip304/` | Data audit, PyTorch models, experiments, figure/report generation |
-| `tests/` | Data integrity and independently checked metric tests |
-| `scripts/` | Reproduction, notebook construction/execution and packaging |
-| `data/manifests/` | Frozen labels/splits, exact counts, hashes and exclusions |
-| `data/raw/`, `data/extracted/` | Local dataset; excluded from Git |
-| `artifacts/results/full/` | Output destination for the protocol, training histories and predictions |
-| `artifacts/checkpoints/full/` | Output destination for model checkpoints, excluded from Git |
-| `notebooks/` | Self-contained coursework notebook |
-| `figures/full/`, `reports/` | Output destinations for figures, tables and the PDF report |
-| `reports/latex/` | Editable main.tex, BibTeX references, generated result macros and report figures |
-| `submission/` | Submission instructions and destination for packaged deliverables |
-| `.work/`, `.venv/` | Ignored temporary files, feature cache and isolated environment |
-
-## Protocol and evidence
-
-- Dataset: [PlantSeg v7](https://zenodo.org/records/17719108), MD5 `9358a66dff88cdd15c4fe009763c40a3`. Preserve the original partitions and labels. Individual image source URLs/licences remain in the manifest; the dataset is CC BY-NC 4.0.
-- The original nine-host subset has 4,349 images across 43 classes. Audit excludes 70 conflicting-label duplicate images and 60 lower-priority cross-partition duplicates, leaving 2,906 train / 460 validation / 853 test images; no unreadable files. All classes retain support in every split.
-- Same-partition duplicates remain by the predeclared policy. The test partition has 853 filenames and 847 unique decoded RGB hashes. Near duplicates remain unresolved.
-- Same seed 42, 224-pixel whole-frame inputs, batch 32 and eight epochs for each CNN. Selection uses validation macro-F1 only; test inference follows frozen selection. All planned models are reported, including negative changes.
-- This is a single-seed modest-budget comparison. Numerical differences do not establish statistical significance. Softmax scores are uncalibrated; Option 1 has no unknown-disease rejection.
-
-## A800 experiment
-
-XJTLU SIP Slurm job `3320326` (partition `aiaca800`, elapsed 00:08:49, finished 2026-12-10T18:51:16) ran the full experiment on NVIDIA A800 80GB PCIe with CUDA 12.6, PyTorch 2.7.1+cu126 and torchvision 0.22.1+cu126. All five methods used the same 853 held-out test images.
-
-| Method | Validation macro-F1 | Test macro-F1 | Test accuracy | Test balanced accuracy |
-|---|---:|---:|---:|---:|
-| Majority | — | 0.33% | 7.62% | 2.33% |
-| Frozen CNN | 56.22% | 54.65% | 60.14% | 54.86% |
-| Fine-tuning | 67.84% | 64.68% | 70.69% | 64.48% |
-| Fine-tuning + weights | 68.17% | 64.14% | 70.46% | 64.44% |
-| Fine-tuning + augmentation (selected) | 68.45% | 69.04% | 73.51% | 68.39% |
-
-Validation macro-F1 selected Fine-tuning + augmentation at epoch 8 (68.45%). Training and validation across the four CNNs took 5.74 minutes, with 0.67 additional minutes for feature-cache preparation.
-
-## Before submission
-
-Complete the contribution statement for each team member in the notebook and report. Record a video of at most three minutes with every member's face visible during narration and show inference with the selected checkpoint. Follow `docs/video-script.md`. Submit the notebook, PDF and video together. If checkpoints are used for rapid reproduction, include the assets and loading instructions so the marker can access them. No course-platform submission has been made.
-
-AI assistance is disclosed in the notebook and report. Review and understand the code, results and claims before submission.
+- [submission/](submission/) holds the final files and their checksums. Keep the repository private because the coursework includes student identifiers.
+- [src/aip304/](src/aip304/), [scripts/](scripts/) and [tests/](tests/) contain the experiment implementation, build tools and checks.
+- [data/manifests/](data/manifests/) records labels, original partitions, licences and hashes. [PlantSeg v7](https://zenodo.org/records/17719108) is licensed under CC BY-NC 4.0.
+- [artifacts/results/full/](artifacts/results/full/) records the A800 protocol, model selection, histories and predictions.
+- [figures/full/](figures/full/) holds the plots and tables used by the [LaTeX report](reports/latex/main.tex) and slides.
+- [docs/](docs/) contains the task sheet, experiment plan, audits and [recording script](docs/video-script.md). The timed [subtitles](reports/Group_75.srt) accompany the recording.
 
 ## References
 

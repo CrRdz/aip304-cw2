@@ -1,0 +1,219 @@
+1
+00:00:00,200 --> 00:00:03,833
+Hi, everyone. We are Chenrui Zhu,
+Yize Zheng and Qi Chen,
+
+2
+00:00:03,833 --> 00:00:07,700
+presenting AIP304 Coursework Two, Option One.
+
+3
+00:00:07,967 --> 00:00:11,133
+Our goal is to recognise both the plant host
+
+4
+00:00:11,133 --> 00:00:14,733
+and its disease from a single field RGB photo.
+
+5
+00:00:14,733 --> 00:00:19,800
+On PlantSeg v7's nine-host, 43-class subset,
+
+6
+00:00:20,000 --> 00:00:24,200
+that means tackling cluttered backgrounds, tiny lesions
+
+7
+00:00:24,200 --> 00:00:28,533
+and an 11.8-to-1 class imbalance.
+
+8
+00:00:28,700 --> 00:00:31,600
+Over to Yize for our setup.
+
+9
+00:00:32,700 --> 00:00:33,800
+Thanks, Chenrui.
+
+10
+00:00:33,800 --> 00:00:37,933
+First, a pixel-hash audit gave us 4,219 clean images
+
+11
+00:00:37,933 --> 00:00:40,733
+on the official splits with zero leakage.
+
+12
+00:00:40,800 --> 00:00:42,733
+Using ImageNet ResNet-18,
+
+13
+00:00:42,733 --> 00:00:45,700
+we compared a majority rule and frozen features
+
+14
+00:00:45,700 --> 00:00:48,033
+against three single-factor changes—
+
+15
+00:00:48,033 --> 00:00:50,500
+unfreezing stage 4, adding class weights
+
+16
+00:00:50,500 --> 00:00:52,900
+and adding mild flips and colour jitter,
+
+17
+00:00:52,900 --> 00:00:55,000
+all under the same 8-epoch budget.
+
+18
+00:00:55,000 --> 00:00:57,633
+Validation macro-F1 picked our winning model
+
+19
+00:00:57,633 --> 00:00:59,633
+before we touched test data.
+
+20
+00:00:59,633 --> 00:01:01,233
+Now Qi will demo it live.
+
+21
+00:01:01,333 --> 00:01:02,433
+Thanks, Yize.
+
+22
+00:01:02,433 --> 00:01:07,233
+I will run our fine-tuned model
+with augmentation on this test photo.
+
+23
+00:01:07,367 --> 00:01:12,400
+The model uses only RGB pixels from the whole image.
+
+24
+00:01:16,067 --> 00:01:19,167
+The top prediction is apple black rot,
+
+25
+00:01:19,167 --> 00:01:21,967
+which matches the recorded label.
+
+26
+00:01:21,967 --> 00:01:26,100
+Its softmax score is 0.711.
+
+27
+00:01:26,167 --> 00:01:28,300
+So how does the model perform
+
+28
+00:01:28,300 --> 00:01:32,733
+across all 853 test images?
+
+29
+00:01:32,967 --> 00:01:34,400
+Back to Chenrui.
+
+30
+00:01:34,500 --> 00:01:38,267
+On all 853 test images,
+
+31
+00:01:38,267 --> 00:01:41,333
+unfreezing stage 4 gave the biggest leap,
+
+32
+00:01:41,333 --> 00:01:45,733
+up 10 points in macro-F1 over frozen features,
+
+33
+00:01:45,733 --> 00:01:48,767
+weighting all 43 classes equally.
+
+34
+00:01:48,933 --> 00:01:52,367
+Adding mild augmentation raised test macro-F1
+
+35
+00:01:52,367 --> 00:01:58,800
+another 4.36 points to 69.04%,
+
+36
+00:01:58,800 --> 00:02:03,000
+with 73.51% accuracy.
+
+37
+00:02:03,433 --> 00:02:06,167
+Why did augmentation beat class weighting?
+
+38
+00:02:06,200 --> 00:02:09,667
+Stage 4 quickly memorises the training data.
+
+39
+00:02:09,667 --> 00:02:14,767
+Class weighting cost one point on the 11 rarest classes,
+
+40
+00:02:14,767 --> 00:02:18,167
+while mild augmentation helped limit overfitting
+
+41
+00:02:18,167 --> 00:02:22,967
+and gained 8.7 points on those same classes.
+
+42
+00:02:23,067 --> 00:02:25,667
+The model rankings stayed the same
+
+43
+00:02:25,667 --> 00:02:28,600
+after the near-duplicate checks.
+
+44
+00:02:28,700 --> 00:02:29,867
+Over to Yize.
+
+45
+00:02:30,000 --> 00:02:33,667
+Looking at errors, the model gets the plant host right
+
+46
+00:02:33,667 --> 00:02:36,333
+88.3% of the time,
+
+47
+00:02:36,500 --> 00:02:40,667
+so most mistakes are
+fine-grained diseases on the same crop.
+
+48
+00:02:40,967 --> 00:02:42,800
+Two key limitations remain.
+
+49
+00:02:42,967 --> 00:02:45,533
+26.5% of errors still score
+
+50
+00:02:45,533 --> 00:02:48,467
+0.80 or higher in confidence,
+
+51
+00:02:48,533 --> 00:02:52,967
+so closed-set predictions
+need calibration and open-set rejection.
+
+52
+00:02:53,133 --> 00:02:55,633
+And our single-seed, 8-epoch budget
+
+53
+00:02:55,633 --> 00:02:57,633
+left augmentation still climbing,
+
+54
+00:02:57,633 --> 00:02:59,833
+calling for multi-seed longer runs.

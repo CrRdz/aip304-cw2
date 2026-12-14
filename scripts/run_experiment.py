@@ -35,9 +35,8 @@ def main():
                           checkpoint_dir, device=args.device)
     print("Final test examples:", final["n_test"], flush=True)
     if args.report and args.mode == "full":
-        from aip304.presentation import generate_figures, build_report
+        from aip304.presentation import build_report
         figures = Path("figures") / args.mode
-        generate_figures(data.manifest_path, data.image_root, result_dir, figures)
         build_report(data.manifest_path, data.image_root, result_dir, figures,
                      "reports/aip304-cw2-report.pdf",
                      audit_path="data/manifests/data_audit.json")
